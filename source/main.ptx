@@ -16,9 +16,6 @@
         <title>Calculus</title>
         <subtitle>Cameron Geisler</subtitle>
 
-        <introduction>
-            My calculus notes.
-        </introduction>
         <!-- Now we include files containing each main devision.       -->
 
         <!-- First a frontmatter for prefaces and such. Maybe comment  -->
