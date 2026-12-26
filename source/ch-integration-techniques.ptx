@@ -3,10 +3,6 @@
 <chapter xml:id="ch-integration-techniques" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Integration Techniques</title>
 
-  <introduction>
-    <p> </p>
-  </introduction>
-
   <!-- include sections -->
   <xi:include href="sec-reverse-chain-rule.ptx"/>
   <xi:include href="sec-integration-by-substitution.ptx"/>

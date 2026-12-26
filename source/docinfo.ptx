@@ -61,6 +61,23 @@
     \usetikzlibrary{shapes,decorations,shadows,fadings,patterns}
     \usetikzlibrary{decorations.markings}
     \usetikzlibrary{arrows.meta}
+    %% ---- House diagram style (v1, 2026-09). Same block goes in the PreTeXt book's &lt;latex-image-preamble>. ----
+    %% Clean look: sans-serif labels, soft tinted fills, thin colored outlines, gray notes and arrows.
+    %% Colorblind-safe palette; use at most 2-3 colors per diagram, and color should MEAN something.
+    \definecolor{niceblue}{RGB}{31,94,160}
+    \definecolor{niceorange}{RGB}{204,98,32}
+    \definecolor{nicegreen}{RGB}{40,125,80}
+    \definecolor{nicered}{RGB}{178,45,55}
+    \definecolor{nicegray}{RGB}{85,85,85}
+    \colorlet{catcolor}{niceblue}     % stats: categorical = blue
+    \colorlet{quantcolor}{niceorange} % stats: quantitative = orange
+    \tikzset{
+      nicebox/.style={draw=#1, fill=#1!9, semithick, rounded corners=3pt, align=center,
+                      inner sep=5pt, minimum height=2.6em, font=\sffamily},
+      nicebox/.default=nicegray,
+      nicenote/.style={font=\sffamily\footnotesize, text=black!60, align=center},
+      nicearrow/.style={-{Stealth[length=2.2mm]}, semithick, draw=black!55},
+    }
   </latex-image-preamble>
 
   <!-- It is possible to rename elements using the tags below -->

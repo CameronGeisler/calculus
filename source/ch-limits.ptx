@@ -7,6 +7,7 @@
     <p>We can evaluate limits using a variety of techniques.</p>
   </introduction>
 
+  <xi:include href="./sec-intro-to-limits.ptx" />
   <xi:include href="./sec-calculating-limits.ptx" />
 
 </chapter>

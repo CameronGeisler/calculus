@@ -1,0 +1,1134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-intro-to-limits" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Intro to Limits, Numerically and Graphically</title>
+
+  <introduction>
+    <p>It turns out that to find the equation of a tangent line, or the instantaneous velocity of an object, we need to understand the concept of a <em>limit</em>.</p>
+    <example>
+      <title>Motivational Example for Limits</title>
+      <p>Consider the function <m>f(x)=\frac{x^2-9}{x-3}</m>. At <m>x=3</m>, the function isn't defined (because the denominator is 0).</p>
+      <p>However, when <m>x</m> is near 3, consider what the <m>y</m>-values are. <url href="https://www.desmos.com/calculator/sbhehewbsy">Graph of <m>f(x)=\frac{x^2-9}{x-3}</m></url>. Observe that the <m>y</m>-values are near 6. Therefore, we say that the <em>limit</em> of <m>\frac{x^2-9}{x-3}</m> as <m>x</m> approaches 3 is 6. Or, in symbols, we write,
+      <md>\lim_{x \to 3} \frac{x^2-9}{x-3} = 6</md></p>
+      <image xml:id="img-limit-motivation" width="60%">
+        <shortdescription>Line y = f(x) with a hole at the point (3, 6). Arrows from both sides point toward the hole, over a gray strip at x = 3.</shortdescription>
+        <latex-image>
+          \begin{tikzpicture}[x=1cm,y=0.55cm,font=\sffamily\small]
+              \fill[black!10] (2.8,0) rectangle (3.2,9);
+              \draw[-&gt;,black!60] (-0.4,0)--(6.5,0) node[right] {$x$};
+              \draw[-&gt;,black!60] (0,-0.6)--(0,9.6) node[above] {$y$};
+              \draw[dashed,black!45] (3,0)--(3,6)--(0,6);
+              \draw[niceblue,thick] (0,3)--(6,9) node[right] {$y=f(x)$};
+              \draw[niceblue,thick,fill=white] (3,6) circle (2.6pt);
+              \draw[niceorange,thick,-&gt;] (1.1,4.9)--(2.6,6.4);
+              \draw[niceorange,thick,-&gt;] (4.9,7.1)--(3.4,5.6);
+              \node[below] at (3,0) {3};
+              \node[left] at (0,6) {6};
+          \end{tikzpicture}
+        </latex-image>
+      </image>
+    </example>
+    <p>Recall that we can <em>evaluate</em> a function <m>f(x)</m> at an <m>x</m>-value, by plugging that <m>x</m> value into the function, and calculating the result, which gives the <m>y</m>-value of the function. On the other hand, limits are used to describe the <m>y</m>-value of a function <m>f</m> <em>near</em> (or <em>around</em>) the <m>x</m>-value, rather than the <m>y</m>-value <em>exactly</em> at the <m>x</m>-value. This is especially important for functions that are undefined at that <m>x</m> value.</p>
+  </introduction>
+
+  <subsection xml:id="subsec-intro-limits-numerically">
+    <title>Finding Limits Numerically (Using a Table of Values)</title>
+
+    <p>The first and most basic way to find a limit is to plug in <m>x</m> values near the value that <m>x</m> is approaching, and see what the output values are approaching.</p>
+    <example>
+      <title>A Limit from a Table of Values</title>
+      <p>Consider the function <m>f(x) = \frac{\sqrt{x}-1}{x-1}</m>. Again, this function isn't defined at <m>x=1</m>, however, we want to know what happens to <m>f(x)</m> as <m>x</m> approaches 1. We can use a table of values, and plug in <m>x</m> values that are near 1, but not equal to 1. For example, we can use <m>x = 0.9, 0.99, 0.999, 1.001, 1.01, 1.1</m>.</p>
+      <tabular halign="center">
+        <col right="minor"/>
+        <col/>
+        <row bottom="minor">
+          <cell><m>x</m></cell>
+          <cell><m>f(x) = \frac{\sqrt{x}-1}{x-1}</m></cell>
+        </row>
+        <row>
+          <cell><m>0.9</m></cell>
+          <cell><m>0.513167</m></cell>
+        </row>
+        <row>
+          <cell><m>0.99</m></cell>
+          <cell><m>0.501256</m></cell>
+        </row>
+        <row>
+          <cell><m>0.999</m></cell>
+          <cell><m>0.500125</m></cell>
+        </row>
+        <row>
+          <cell><m>1.001</m></cell>
+          <cell><m>0.499875</m></cell>
+        </row>
+        <row>
+          <cell><m>1.01</m></cell>
+          <cell><m>0.498756</m></cell>
+        </row>
+        <row>
+          <cell><m>1.1</m></cell>
+          <cell><m>0.488088</m></cell>
+        </row>
+      </tabular>
+      <p>Observe that the output values get closer and closer to 0.5. Therefore, we can say that the limit of <m>f(x)</m> as <m>x</m> approaches 1 is 0.5, or,
+      <md>\lim_{x \to 1} \frac{\sqrt{x}-1}{x-1} = 0.5</md></p>
+    </example>
+    <example>
+      <title>Another Limit from a Table of Values</title>
+      <p>Consider,
+      <md>\lim_{x \to 0} \frac{x}{\sqrt{x+4}-2}</md>
+      Using a table of values with <m>x</m> values approaching 0 from both sides,</p>
+      <tabular halign="center">
+        <col right="minor"/>
+        <col/>
+        <row bottom="minor">
+          <cell><m>x</m></cell>
+          <cell><m>f(x) = \frac{x}{\sqrt{x+4}-2}</m></cell>
+        </row>
+        <row>
+          <cell><m>-1</m></cell>
+          <cell><m>3.732051</m></cell>
+        </row>
+        <row>
+          <cell><m>-0.1</m></cell>
+          <cell><m>3.974842</m></cell>
+        </row>
+        <row>
+          <cell><m>-0.01</m></cell>
+          <cell><m>3.997498</m></cell>
+        </row>
+        <row>
+          <cell><m>0.01</m></cell>
+          <cell><m>4.002498</m></cell>
+        </row>
+        <row>
+          <cell><m>0.1</m></cell>
+          <cell><m>4.024846</m></cell>
+        </row>
+        <row>
+          <cell><m>1</m></cell>
+          <cell><m>4.236068</m></cell>
+        </row>
+      </tabular>
+      <p>Observe that the output values approach 4. Therefore, <m>\lim_{x \to 0} \frac{x}{\sqrt{x+4}-2} = 4</m>.</p>
+    </example>
+    <remark>
+      <p>You can also find limits numerically with a table of values more easily, if you are able to use a suitable scientific calculator, like my recommended calculator (<url href="https://camerongeisler.com/blog/calculator-guide-for-students-how-to-buy-a-calculator/">Casio fx-991ES PLUS C 2nd edition</url>), or a graphing calculator, like the TI-84 Plus. There is a TABLE mode, which you can use to create a table of values for a function <m>f</m> near <m>x = a</m>. This is often faster than plugging in each value of <m>x</m> individually.</p>
+    </remark>
+    <p>When you are approaching a particular <m>x</m> value, you aren't always guaranteed that the output values will approach the same number from both sides. If they don't, the limit does not exist.</p>
+    <example>
+      <title>A Limit That Does Not Exist</title>
+      <statement>
+        <p>Evaluate <m>\lim_{x \to 3} \frac{x^2-4x+3}{|x-3|}</m> numerically.</p>
+      </statement>
+      <solution>
+        <p>Using a table of values with <m>x</m> values approaching 3 from both sides,</p>
+        <tabular halign="center">
+          <col right="minor"/>
+          <col/>
+          <row bottom="minor">
+            <cell><m>x</m></cell>
+            <cell><m>f(x) = \frac{x^2-4x+3}{|x-3|}</m></cell>
+          </row>
+          <row>
+            <cell><m>2.9</m></cell>
+            <cell><m>-1.9</m></cell>
+          </row>
+          <row>
+            <cell><m>2.99</m></cell>
+            <cell><m>-1.99</m></cell>
+          </row>
+          <row>
+            <cell><m>2.999</m></cell>
+            <cell><m>-1.999</m></cell>
+          </row>
+          <row>
+            <cell><m>3.001</m></cell>
+            <cell><m>2.001</m></cell>
+          </row>
+          <row>
+            <cell><m>3.01</m></cell>
+            <cell><m>2.01</m></cell>
+          </row>
+          <row>
+            <cell><m>3.1</m></cell>
+            <cell><m>2.1</m></cell>
+          </row>
+        </tabular>
+        <p>Observe that,</p>
+        <ul>
+          <li>
+            <p>For <m>x</m> values approaching 3 from numbers <em>less</em> than 3, the output values approach <m>-2</m>.</p>
+          </li>
+          <li>
+            <p>For <m>x</m> values approaching 3 from numbers <em>greater</em> than 3, the output values approach 2.</p>
+          </li>
+        </ul>
+        <p>Then, it is not clear what the limit should be. It turns out that when these two sides approach different values, we say that <em>the limit does not exist</em>, or <em>DNE</em> for short,
+        <md>\lim_{x \to 3} \frac{x^2-4x+3}{|x-3|} = DNE</md>
+        To communicate what value they approach from each side, we can use the notation,
+        <md>\lim_{x \to 3-} \frac{x^2-4x+3}{|x-3|} = -2 \qquad \text{and} \qquad \lim_{x \to 3+} \frac{x^2-4x+3}{|x-3|} = 2</md>
+        Notice the little <q>minus</q> and <q>plus</q> signs in the limit notation, where,</p>
+        <ul>
+          <li>
+            <p><m>\lim_{x \to 3-}</m> means <q>the limit as <m>x</m> approaches 3 from the left</q> (from numbers less than 3).</p>
+          </li>
+          <li>
+            <p><m>\lim_{x \to 3+}</m> means <q>the limit as <m>x</m> approaches 3 from the right</q> (from numbers greater than 3).</p>
+          </li>
+        </ul>
+      </solution>
+    </example>
+    <p>Intuitively,
+    <md>\boxed{\text{A limit exists if the }y\text{ values of the function approach the same number on both sides}}</md></p>
+  </subsection>
+
+  <subsection xml:id="subsec-intro-limits-from-a-graph">
+    <title>Finding Limits from a Graph</title>
+
+    <example>
+      <title>Limits from a Graph</title>
+      <p>Consider the graph of a function <m>f</m> below.</p>
+      <image xml:id="img-limits-from-graph" width="70%">
+        <shortdescription>Graph of f with a hole and separate dot at x = -3, a hole at x = -1, and a jump at x = 3.</shortdescription>
+        <latex-image>
+          \begin{tikzpicture}[scale=0.75]
+              \draw[step=1,gray!45,thin] (-5,-3) grid (6,4);
+              \draw[-&gt;,thick] (-5.5,0)--(6.8,0) node[right] {$x$};
+              \draw[-&gt;,thick] (0,-3.5)--(0,4.8) node[above] {$y$};
+              \foreach \x in {-5,-4,-3,-1,1,2,...,6} \draw (\x,0.08)--(\x,-0.08) node[below] {\small $\x$};
+              \draw (-2,0.08)--(-2,-0.08) node[below,xshift=-5pt] {\small $-2$};
+              \foreach \y in {-3,-2,-1,1,2,3,4} \draw (-0.08,\y)--(0.08,\y) node[right] {\small $\y$};
+              \draw[blue!80!black,thick] (-5,1)--(-3,3);
+              \draw[blue!80!black,thick,domain=-3:-1,samples=60] plot (\x,{0.5+2.5*cos(90*(\x+3))});
+              \draw[blue!80!black,thick,domain=0:2,samples=60] plot ({\x*\x-1},{2*\x-2});
+              \draw[blue!80!black,thick,domain=3:6,samples=60] plot (\x,{(\x-4)^2-2});
+              \draw[blue!80!black,fill=white] (-3,3) circle (3.5pt);
+              \draw[blue!80!black,fill=white] (-1,-2) circle (3.5pt);
+              \draw[blue!80!black,fill=white] (3,-1) circle (3.5pt);
+              \fill[blue!80!black] (-3,-2) circle (3.2pt);
+              \fill[blue!80!black] (3,2) circle (3.2pt);
+              \node[blue!80!black] at (1.8,2.6) {$y=f(x)$};
+          \end{tikzpicture}
+        </latex-image>
+      </image>
+      <p>We're going to consider limits as <m>x</m> approaches different values,
+      <md>\lim_{x \to -3} f(x) \quad \lim_{x \to -1} f(x) \quad \lim_{x \to 3} f(x) \quad \lim_{x \to 5} f(x)</md></p>
+      <ul>
+        <li>
+          <p><m>\lim_{x \to -3} f(x) = 3</m>, because as <m>x</m> approaches <m>-3</m> from both sides, the output values of <m>f(x)</m> approach 3. This is true, even though <m>f(-3) = -2</m>, because a limit doesn't care what the <m>y</m>-value is exactly at <m>x=-3</m>.</p>
+        </li>
+        <li>
+          <p><m>\lim_{x \to -1} f(x) = -2</m>, because as <m>x</m> approaches <m>-1</m> from both sides, the output values of <m>f(x)</m> approach <m>-2</m>. This is true, even though <m>f(-1)</m> is undefined, because again, a limit doesn't care what happens exactly at <m>x=-1</m>.</p>
+        </li>
+        <li>
+          <p><m>\lim_{x \to 3} f(x)</m> does not exist, because from the left of <m>x=3</m>, the <m>y</m>-values approach 2, whereas from the right, the <m>y</m>-values approach <m>-1</m>. In other words,
+          <md>\lim_{x \to 3-} f(x) = 2 \qquad \text{and} \qquad \lim_{x \to 3+} f(x) = -1</md>
+          If the left and right limits are not equal, then the (two-sided) limit does not exist.</p>
+        </li>
+        <li>
+          <p><m>\lim_{x \to 5} f(x) = -1</m>, because as <m>x</m> approaches 5 from both sides, the <m>y</m>-values approach <m>-1</m>. Here, <m>f(5) = -1</m> as well, but again, a limit doesn't care what happens exactly at <m>x=5</m>.</p>
+        </li>
+      </ul>
+    </example>
+    <remark>
+      <p>One intuitive way to think about limits is like looking at a function through a window, where there is a vertical strip through the middle that blocks the function's value at <m>x = a</m>.</p>
+      <image xml:id="img-limit-window" width="60%">
+        <shortdescription>Curve seen through a small window around x = a. A strip hides the curve at a, and a dashed line marks the height L.</shortdescription>
+        <latex-image>
+          \begin{tikzpicture}[font=\sffamily\small]
+              \draw[-&gt;,black!60] (-0.4,0)--(7.4,0) node[right] {$x$};
+              \draw[-&gt;,black!60] (0,-0.4)--(0,4.8) node[above] {$y$};
+              \fill[niceblue!7] (2.4,1.5) rectangle (4.6,3.7);
+              \draw[niceblue,thick] plot[smooth] coordinates {(0.4,0.5) (1.3,0.9) (2.4,1.9) (3.5,2.6) (4.6,2.9) (5.7,3.3) (6.8,4.3)};
+              \fill[black!25] (3.35,1.5) rectangle (3.65,3.7);
+              \draw[black!55,line width=2pt] (2.4,1.5) rectangle (4.6,3.7);
+              \draw[red!65,dashed] (0,2.6)--(3.5,2.6);
+              \draw[black!60] (3.5,0.08)--(3.5,-0.08) node[below,black] {$a$};
+              \node[left,red!80!black] at (0,2.6) {$L$};
+              \node[niceblue,right] at (5.8,3.1) {$y=f(x)$};
+          \end{tikzpicture}
+        </latex-image>
+      </image>
+      <p>The vertical strip reminds you that for the limit, it doesn't matter what the function's value is at <m>x = a</m>.</p>
+    </remark>
+  </subsection>
+
+  <subsection xml:id="subsec-intro-limits-definition">
+    <title>Definition of a Limit and One-Sided Limits</title>
+
+    <p>In summary,</p>
+    <definition xml:id="def-limit">
+      <title>Limit</title>
+      <statement>
+        <p>The <term>limit</term> of a function <m>f</m> as <m>x</m> approaches <m>a</m> is <m>L</m>, or,
+        <md>\lim_{x \to a} f(x) = L</md>
+        if, for all <m>x</m>-values close to <m>a</m> on both sides (but not equal to <m>a</m>), the corresponding values of <m>f(x)</m> are very close (and possibly equal) to <m>L</m>.</p>
+      </statement>
+    </definition>
+    <p>Intuitively, as <m>x</m> gets closer and closer to <m>a</m> (but is not equal to <m>a</m>), <m>f(x)</m> gets closer and closer to <m>L</m> (and may or may not equal <m>L</m>).</p>
+    <p>In other words, <m>f(x)</m> can be made arbitrarily close to <m>L</m> for all values of <m>x</m> close enough to <m>a</m> (but not equal to <m>a</m>).</p>
+    <remark>
+      <p>The notation <m>\lim_{x \to a} f(x) = L</m> is just shorthand for <q>the limit of <m>f(x)</m> as <m>x</m> approaches <m>a</m> is <m>L</m></q>, so we don't have to write out a full sentence each time.</p>
+      <image xml:id="img-limit-notation" width="60%">
+        <shortdescription>Limit notation with arrows to each part: the limit, as x approaches a, of f(x), is, L.</shortdescription>
+        <latex-image>
+          \begin{tikzpicture}[
+              lab/.style={font=\sffamily\small,text=black!65},
+              arr/.style={-&gt;,semithick,black!50,shorten &gt;=2pt}]
+              \node[scale=2,inner sep=1pt,anchor=base] (lim) at (0,-0.25) {$\lim$};
+              \node[scale=1.5,inner sep=1pt] (xa) at (0,-0.65) {$x\to a$};
+              \node[scale=2,inner sep=1pt,anchor=base] (f) at (1.75,-0.25) {$f(x)$};
+              \node[scale=2,inner sep=1pt,anchor=base] (eq) at (3.2,-0.25) {$=$};
+              \node[scale=2,inner sep=1pt,anchor=base] (L) at (4.2,-0.25) {$L$};
+              \node[lab,anchor=base] (a) at (-2.3,-2.2) {the limit};
+              \node[lab,anchor=base] (b) at (0,-2.2) {as $x$ approaches $a$};
+              \node[lab,anchor=base] (c) at (2.15,-2.2) {of $f(x)$};
+              \node[lab,anchor=base] (d) at (3.3,-2.2) {is};
+              \node[lab,anchor=base] (e) at (4.2,-2.2) {$L$};
+              \draw[arr] (a) -- (lim.west);
+              \draw[arr] (b) -- (xa);
+              \draw[arr] (c) -- (f);
+              \draw[arr] (d) -- (eq);
+              \draw[arr] (e) -- (L);
+          \end{tikzpicture}
+        </latex-image>
+      </image>
+    </remark>
+    <p>We can also consider limits from one side only, which are called <term>one-sided limits</term>.</p>
+    <ul>
+      <li>
+        <p>The <term>right limit</term> of <m>f(x)</m> as <m>x</m> approaches <m>a</m> is <m>L</m>, denoted <m>\lim_{x \to a^{+}} f(x) = L</m>, if for all <m>x</m>-values close to <m>a</m> from the right (but not equal to <m>a</m>), the corresponding values of <m>f(x)</m> are very close (and possibly equal) to <m>L</m>.</p>
+      </li>
+      <li>
+        <p>The <term>left limit</term> of <m>f(x)</m> as <m>x</m> approaches <m>a</m> is <m>L</m>, denoted <m>\lim_{x \to a^{-}} f(x) = L</m>, if for all <m>x</m>-values close to <m>a</m> from the left (but not equal to <m>a</m>), the corresponding values of <m>f(x)</m> are very close (and possibly equal) to <m>L</m>.</p>
+      </li>
+    </ul>
+    <p>Intuitively,</p>
+    <ul>
+      <li>
+        <p><q><m>a+</m></q> means <q><m>a</m> plus a little bit</q></p>
+      </li>
+      <li>
+        <p><q><m>a-</m></q> means <q><m>a</m> minus a little bit</q></p>
+      </li>
+    </ul>
+    <p>Then, the <q>regular</q> limit is sometimes more precisely called a <term>two-sided limit</term>, to contrast it with one-sided limits.</p>
+    <remark>
+      <p>These definitions are informal or intuitive, because <q>near</q>, <q>very close</q>, <q>arbitrarily close</q>, etc. have not been precisely defined, but they are good enough to start with.</p>
+    </remark>
+    <p>With these definitions, we can now describe that a limit exists precisely when the left and right limits are equal.
+    <md>\boxed{\lim_{x \to a} f(x) = L \qquad \text{if and only if} \qquad \lim_{x \to a-} f(x) = L \quad \text{and} \quad \lim_{x \to a+} f(x) = L}</md>
+    Put another way, if the left limit and right limit are <em>different</em>, then the two-sided limit does not exist.</p>
+  </subsection>
+
+  <subsection xml:id="subsec-intro-limits-misleading-calculators">
+    <title>When Calculators Can Be Misleading</title>
+
+    <p>While plugging in numbers often helps you get an intuitive idea of what a limit is, it can also be not enough to get the exact value, or even be misleading.</p>
+    <example>
+      <title>When a Table Is Not Enough</title>
+      <p>Consider the limit,
+      <md>\lim_{x \to 0} \frac{\sqrt{x+2}-\sqrt{2}}{x}</md>
+      Using a table of values with <m>x</m> values approaching 0 from both sides,</p>
+      <tabular halign="center">
+        <col right="minor"/>
+        <col/>
+        <row bottom="minor">
+          <cell><m>x</m></cell>
+          <cell><m>f(x) = \frac{\sqrt{x+2}-\sqrt{2}}{x}</m></cell>
+        </row>
+        <row>
+          <cell><m>-1</m></cell>
+          <cell><m>0.414214</m></cell>
+        </row>
+        <row>
+          <cell><m>-0.1</m></cell>
+          <cell><m>0.358087</m></cell>
+        </row>
+        <row>
+          <cell><m>-0.01</m></cell>
+          <cell><m>0.353996</m></cell>
+        </row>
+        <row>
+          <cell><m>0.01</m></cell>
+          <cell><m>0.353113</m></cell>
+        </row>
+        <row>
+          <cell><m>0.1</m></cell>
+          <cell><m>0.349241</m></cell>
+        </row>
+        <row>
+          <cell><m>1</m></cell>
+          <cell><m>0.317837</m></cell>
+        </row>
+      </tabular>
+      <p>Observe that the output values approach a number somewhere between 0.3531 and 0.3540. However, it is not clear what this number is exactly. It turns out that the limit is exactly <m>\frac{1}{2\sqrt{2}}</m>, which is very difficult to guess from a table. To find the exact value, we need to use algebra, which we will explore in the next section.</p>
+    </example>
+    <example>
+      <title>When a Table Is Misleading</title>
+      <p>Consider the limit,
+      <md>\lim_{x \to 0} \brac{x^2-\frac{2^x}{1000}}</md>
+      Using a table of values with <m>x</m> values approaching 0 from both sides,</p>
+      <tabular halign="center">
+        <col right="minor"/>
+        <col/>
+        <row bottom="minor">
+          <cell><m>x</m></cell>
+          <cell><m>f(x) = x^2-\frac{2^x}{1000}</m></cell>
+        </row>
+        <row>
+          <cell><m>-1</m></cell>
+          <cell><m>0.999500</m></cell>
+        </row>
+        <row>
+          <cell><m>-0.1</m></cell>
+          <cell><m>0.009067</m></cell>
+        </row>
+        <row>
+          <cell><m>-0.01</m></cell>
+          <cell><m>-0.000893</m></cell>
+        </row>
+        <row>
+          <cell><m>0.01</m></cell>
+          <cell><m>-0.000907</m></cell>
+        </row>
+        <row>
+          <cell><m>0.1</m></cell>
+          <cell><m>0.008928</m></cell>
+        </row>
+        <row>
+          <cell><m>1</m></cell>
+          <cell><m>0.998000</m></cell>
+        </row>
+      </tabular>
+      <p>At first, it seems like the output values approach 0. However, if we use <m>x</m> values that are even closer to 0,</p>
+      <tabular halign="center">
+        <col right="minor"/>
+        <col/>
+        <row bottom="minor">
+          <cell><m>x</m></cell>
+          <cell><m>f(x) = x^2-\frac{2^x}{1000}</m></cell>
+        </row>
+        <row>
+          <cell><m>-0.001</m></cell>
+          <cell><m>-0.000998</m></cell>
+        </row>
+        <row>
+          <cell><m>-0.0001</m></cell>
+          <cell><m>-0.001000</m></cell>
+        </row>
+        <row>
+          <cell><m>0.0001</m></cell>
+          <cell><m>-0.001000</m></cell>
+        </row>
+        <row>
+          <cell><m>0.001</m></cell>
+          <cell><m>-0.001000</m></cell>
+        </row>
+      </tabular>
+      <p>Observe that the output values actually approach <m>-0.001</m>, not 0. Therefore,
+      <md>\lim_{x \to 0} \brac{x^2-\frac{2^x}{1000}} = -0.001</md></p>
+    </example>
+  </subsection>
+
+  <subsection xml:id="subsec-intro-limits-practice">
+    <title>Practice Problems</title>
+
+    <exercise>
+      <title>Reading a Table (<m>\star</m>)</title>
+      <statement>
+        <p>Use the table of values to estimate <m>\lim_{x\to3}f(x)</m>.</p>
+        <tabular halign="center">
+          <col right="minor"/>
+          <col/>
+          <col/>
+          <col/>
+          <col/>
+          <col/>
+          <col/>
+          <row bottom="minor">
+            <cell><m>x</m></cell>
+            <cell><m>2.9</m></cell>
+            <cell><m>2.99</m></cell>
+            <cell><m>2.999</m></cell>
+            <cell><m>3.001</m></cell>
+            <cell><m>3.01</m></cell>
+            <cell><m>3.1</m></cell>
+          </row>
+          <row>
+            <cell><m>f(x)</m></cell>
+            <cell><m>4.510</m></cell>
+            <cell><m>4.950</m></cell>
+            <cell><m>4.995</m></cell>
+            <cell><m>5.005</m></cell>
+            <cell><m>5.050</m></cell>
+            <cell><m>5.510</m></cell>
+          </row>
+        </tabular>
+      </statement>
+      <answer><p><m>5</m></p></answer>
+    </exercise>
+    <exercise>
+      <title>Function Value and Limit from a Table (<m>\star</m>)</title>
+      <introduction>
+        <p>Use the table of values to find or estimate each value.</p>
+        <tabular halign="center">
+          <col right="minor"/>
+          <col/>
+          <col/>
+          <col/>
+          <col/>
+          <col/>
+          <col/>
+          <col/>
+          <row bottom="minor">
+            <cell><m>x</m></cell>
+            <cell><m>0.9</m></cell>
+            <cell><m>0.99</m></cell>
+            <cell><m>0.999</m></cell>
+            <cell><m>1</m></cell>
+            <cell><m>1.001</m></cell>
+            <cell><m>1.01</m></cell>
+            <cell><m>1.1</m></cell>
+          </row>
+          <row>
+            <cell><m>g(x)</m></cell>
+            <cell><m>1.810</m></cell>
+            <cell><m>1.980</m></cell>
+            <cell><m>1.998</m></cell>
+            <cell><m>4</m></cell>
+            <cell><m>2.002</m></cell>
+            <cell><m>2.020</m></cell>
+            <cell><m>2.210</m></cell>
+          </row>
+        </tabular>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>g(1)</m></p>
+        </statement>
+        <answer><p><m>4</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to1}g(x)</m></p>
+        </statement>
+        <answer><p><m>2</m></p></answer>
+      </task>
+    </exercise>
+    <exercise>
+      <title>One-Sided Limits from a Table (<m>\star</m>)</title>
+      <introduction>
+        <p>Use the table of values to estimate each limit, or state that it does not exist.</p>
+        <tabular halign="center">
+          <col right="minor"/>
+          <col/>
+          <col/>
+          <col/>
+          <col/>
+          <col/>
+          <col/>
+          <row bottom="minor">
+            <cell><m>x</m></cell>
+            <cell><m>-0.1</m></cell>
+            <cell><m>-0.01</m></cell>
+            <cell><m>-0.001</m></cell>
+            <cell><m>0.001</m></cell>
+            <cell><m>0.01</m></cell>
+            <cell><m>0.1</m></cell>
+          </row>
+          <row>
+            <cell><m>h(x)</m></cell>
+            <cell><m>0.900</m></cell>
+            <cell><m>0.990</m></cell>
+            <cell><m>0.999</m></cell>
+            <cell><m>-1.999</m></cell>
+            <cell><m>-1.990</m></cell>
+            <cell><m>-1.900</m></cell>
+          </row>
+        </tabular>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to0^-}h(x)</m></p>
+        </statement>
+        <answer><p><m>1</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to0^+}h(x)</m></p>
+        </statement>
+        <answer><p><m>-2</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to0}h(x)</m></p>
+        </statement>
+        <answer><p>Does not exist because the one-sided limits are different</p></answer>
+      </task>
+    </exercise>
+    <exercise>
+      <title>Corners and Holes (<m>\star</m>)</title>
+      <introduction>
+        <p>Use the graph of <m>f</m> in the figure to find the following values, or state that they do not exist.</p>
+        <image xml:id="img-practice-graph-1" width="55%">
+          <shortdescription>Graph of f on a grid from x = -4 to 4, with a corner, open circles at x = 1 and x = 3, and a dot at (3, -2).</shortdescription>
+          <latex-image>
+            \begin{tikzpicture}[scale=0.75]
+                \draw[step=1,gray!45,thin] (-4,-3) grid (4,4);
+                \draw[-&gt;,thick] (-4.5,0)--(4.8,0) node[right] {$x$};
+                \draw[-&gt;,thick] (0,-3.5)--(0,4.8) node[above] {$y$};
+                \foreach \x in {-4,-2,-1,1,3,4} \draw (\x,0.08)--(\x,-0.08) node[below] {\small $\x$};
+                \draw (-3,0.08)--(-3,-0.08) node[below,xshift=6pt] {\small $-3$};
+                \draw (2,0.08)--(2,-0.08) node[above,yshift=3pt] {\small $2$};
+                \foreach \y in {-3,-2,1,2,3,4} \draw (-0.08,\y)--(0.08,\y) node[right] {\small $\y$};
+                \draw (0.08,-1)--(-0.08,-1) node[left] {\small $-1$};
+                \draw[blue!80!black,thick] (-4,-2)--(-2,2);
+                \draw[blue!80!black,thick,domain=-2:1,samples=80] plot (\x,{2-(\x+2)^2/3});
+                \draw[blue!80!black,thick,domain=1:4,samples=80] plot (\x,{-1+(\x-1)^2/2});
+                \draw[blue!80!black,fill=white] (1,-1) circle (3.5pt);
+                \draw[blue!80!black,fill=white] (3,1) circle (3.5pt);
+                \fill[blue!80!black] (3,-2) circle (3.2pt);
+                \node[blue!80!black] at (1.9,2.6) {$y=f(x)$};
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>f(-2)</m></p>
+        </statement>
+        <answer><p><m>2</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to-2}f(x)</m></p>
+        </statement>
+        <answer><p><m>2</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(1)</m></p>
+        </statement>
+        <answer><p>Undefined</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to1}f(x)</m></p>
+        </statement>
+        <answer><p><m>-1</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(3)</m></p>
+        </statement>
+        <answer><p><m>-2</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to3}f(x)</m></p>
+        </statement>
+        <answer><p><m>1</m></p></answer>
+      </task>
+    </exercise>
+    <exercise>
+      <title>One-Sided Limits at a Jump (<m>\star</m>)</title>
+      <introduction>
+        <p>Use the graph of <m>g</m> in the figure to find the following values, or state that they do not exist.</p>
+        <image xml:id="img-practice-graph-2" width="55%">
+          <shortdescription>Graph of g on a grid from x = -4 to 4, with a dot at (-1, 3) and an open circle at (-1, -2).</shortdescription>
+          <latex-image>
+            \begin{tikzpicture}[scale=0.75]
+                \draw[step=1,gray!45,thin] (-4,-3) grid (4,4);
+                \draw[-&gt;,thick] (-4.5,0)--(4.8,0) node[right] {$x$};
+                \draw[-&gt;,thick] (0,-3.5)--(0,4.8) node[above] {$y$};
+                \foreach \x in {-4,-3,-2,-1,3,4} \draw (\x,0.08)--(\x,-0.08) node[below] {\small $\x$};
+                \draw (1,0.08)--(1,-0.08) node[above,yshift=3pt] {\small $1$};
+                \draw (2,0.08)--(2,-0.08) node[above,yshift=3pt] {\small $2$};
+                \foreach \y in {-3,-2,1,2,3,4} \draw (-0.08,\y)--(0.08,\y) node[right] {\small $\y$};
+                \draw (-0.08,-1)--(0.08,-1) node[right,yshift=-6pt] {\small $-1$};
+                \draw[blue!80!black,thick,domain=-4:-1,samples=80] plot (\x,{3-(\x+1)^2/3});
+                \draw[blue!80!black,thick,domain=0:2.236,samples=80] plot ({\x*\x-1},{\x-2});
+                \draw[blue!80!black,fill=white] (-1,-2) circle (3.5pt);
+                \fill[blue!80!black] (-1,3) circle (3.2pt);
+                \node[blue!80!black] at (2,1.6) {$y=g(x)$};
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to-1^-}g(x)</m></p>
+        </statement>
+        <answer><p><m>3</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to-1^+}g(x)</m></p>
+        </statement>
+        <answer><p><m>-2</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to-1}g(x)</m></p>
+        </statement>
+        <answer><p>Does not exist, because the one-sided limits are different</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>g(-1)</m></p>
+        </statement>
+        <answer><p><m>3</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>g(3)</m></p>
+        </statement>
+        <answer><p><m>0</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to3}g(x)</m></p>
+        </statement>
+        <answer><p><m>0</m></p></answer>
+      </task>
+    </exercise>
+    <exercise>
+      <title>A Hole and a Jump (<m>\star\star</m>)</title>
+      <introduction>
+        <p>Use the graph of <m>f</m> in the figure to find the following values, or state that they do not exist.</p>
+        <image xml:id="img-practice-graph-3" width="60%">
+          <shortdescription>Graph of f on a grid from x = -4 to 5, with open circles at (-2, 0), (2, -1) and (2, 3), and a dot at (2, 1).</shortdescription>
+          <latex-image>
+            \begin{tikzpicture}[scale=0.75]
+                \draw[step=1,gray!45,thin] (-4,-2) grid (5,4);
+                \draw[-&gt;,thick] (-4.5,0)--(5.8,0) node[right] {$x$};
+                \draw[-&gt;,thick] (0,-2.5)--(0,4.8) node[above] {$y$};
+                \foreach \x in {-4,-3,-2,-1,1,3,5} \draw (\x,0.08)--(\x,-0.08) node[below] {\small $\x$};
+                \draw (2,0.08)--(2,-0.08) node[above,yshift=3pt] {\small $2$};
+                \draw (4,0.08)--(4,-0.08) node[below,xshift=-4pt] {\small $4$};
+                \foreach \y in {-2,-1,1,3,4} \draw (0.08,\y)--(-0.08,\y) node[left] {\small $\y$};
+                \draw (0.08,2)--(-0.08,2) node[left,yshift=6pt] {\small $2$};
+                \draw[blue!80!black,thick] (-4,3)--(-2,0);
+                \draw[blue!80!black,thick,domain=-2:2,samples=80] plot (\x,{2.25*(\x+2)-0.625*(\x+2)^2});
+                \draw[blue!80!black,thick,domain=2:5,samples=80] plot (\x,{1+2*cos(60*(\x-2))});
+                \draw[blue!80!black,fill=white] (-2,0) circle (3.5pt);
+                \draw[blue!80!black,fill=white] (2,-1) circle (3.5pt);
+                \draw[blue!80!black,fill=white] (2,3) circle (3.5pt);
+                \fill[blue!80!black] (2,1) circle (3.2pt);
+                \node[blue!80!black] at (4.1,3.4) {$y=f(x)$};
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>f(-2)</m></p>
+        </statement>
+        <answer><p>Undefined</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to-2}f(x)</m></p>
+        </statement>
+        <answer><p><m>0</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(0)</m></p>
+        </statement>
+        <answer><p><m>2</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to0}f(x)</m></p>
+        </statement>
+        <answer><p><m>2</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to2^-}f(x)</m></p>
+        </statement>
+        <answer><p><m>-1</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to2^+}f(x)</m></p>
+        </statement>
+        <answer><p><m>3</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to2}f(x)</m></p>
+        </statement>
+        <answer><p>Does not exist, because the one-sided limits are different</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(2)</m></p>
+        </statement>
+        <answer><p><m>1</m></p></answer>
+      </task>
+    </exercise>
+    <exercise>
+      <title>Two Jumps (<m>\star\star</m>)</title>
+      <introduction>
+        <p>Use the graph of <m>g</m> in the figure to find the following values, or state that they do not exist.</p>
+        <image xml:id="img-practice-graph-4" width="65%">
+          <shortdescription>Graph of g on a grid from x = -5 to 5, with open circles at (-3, 2) and (1, -2), and dots at (-3, -1) and (1, 3).</shortdescription>
+          <latex-image>
+            \begin{tikzpicture}[scale=0.75]
+                \draw[step=1,gray!45,thin] (-5,-3) grid (5,4);
+                \draw[-&gt;,thick] (-5.5,0)--(5.8,0) node[right] {$x$};
+                \draw[-&gt;,thick] (0,-3.5)--(0,4.8) node[above] {$y$};
+                \foreach \x in {-4,-3,-1,1,2,3,4,5} \draw (\x,0.08)--(\x,-0.08) node[below] {\small $\x$};
+                \draw (-5,0.08)--(-5,-0.08) node[below,xshift=-8pt] {\small $-5$};
+                \draw (-2,0.08)--(-2,-0.08) node[above,xshift=-4pt,yshift=3pt] {\small $-2$};
+                \foreach \y in {-3,-2,-1,1,3,4} \draw (0.08,\y)--(-0.08,\y) node[left] {\small $\y$};
+                \draw (-0.08,2)--(0.08,2) node[right] {\small $2$};
+                \draw[blue!80!black,thick,domain=0:1,samples=80] plot ({2*\x*\x-5},{4*\x-2});
+                \draw[blue!80!black,thick,domain=-3:1,samples=80] plot (\x,{1-2*cos(45*(\x+3))});
+                \draw[blue!80!black,thick,domain=1:5,samples=80] plot (\x,{-2+(\x-1)^2/4});
+                \draw[blue!80!black,fill=white] (-3,2) circle (3.5pt);
+                \draw[blue!80!black,fill=white] (1,-2) circle (3.5pt);
+                \fill[blue!80!black] (-3,-1) circle (3.2pt);
+                \fill[blue!80!black] (1,3) circle (3.2pt);
+                \node[blue!80!black] at (3.1,1.6) {$y=g(x)$};
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to-3^-}g(x)</m></p>
+        </statement>
+        <answer><p><m>2</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to-3^+}g(x)</m></p>
+        </statement>
+        <answer><p><m>-1</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to-3}g(x)</m></p>
+        </statement>
+        <answer><p>Does not exist, because the one-sided limits are different</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>g(-3)</m></p>
+        </statement>
+        <answer><p><m>-1</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to-1}g(x)</m></p>
+        </statement>
+        <answer><p><m>1</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to1^-}g(x)</m></p>
+        </statement>
+        <answer><p><m>3</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to1^+}g(x)</m></p>
+        </statement>
+        <answer><p><m>-2</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to1}g(x)</m></p>
+        </statement>
+        <answer><p>Does not exist, because the one-sided limits are different</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>g(1)</m></p>
+        </statement>
+        <answer><p><m>3</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to3}g(x)</m></p>
+        </statement>
+        <answer><p><m>-1</m></p></answer>
+      </task>
+    </exercise>
+    <exercise>
+      <title>All Types of Points (<m>\star\star</m>)</title>
+      <introduction>
+        <p>Use the graph of <m>h</m> in the figure to find the following values, or state that they do not exist.</p>
+        <image xml:id="img-practice-graph-5" width="70%">
+          <shortdescription>Graph of h from x = -6 to 6. Open circles at (-4, -2), (-2, 2), (-2, -1) and (4, -1), and a dot at (-4, 1).</shortdescription>
+          <latex-image>
+            \begin{tikzpicture}[scale=0.75]
+                \draw[step=1,gray!45,thin] (-6,-3) grid (6,4);
+                \draw[-&gt;,thick] (-6.5,0)--(6.8,0) node[right] {$x$};
+                \draw[-&gt;,thick] (0,-3.5)--(0,4.8) node[above] {$y$};
+                \foreach \x in {-6,-3,-2,1,2,4,6} \draw (\x,0.08)--(\x,-0.08) node[below] {\small $\x$};
+                \draw (-5,0.08)--(-5,-0.08) node[below,xshift=3pt] {\small $-5$};
+                \draw (-4,0.08)--(-4,-0.08) node[below,xshift=-1pt] {\small $-4$};
+                \draw (-1,0.08)--(-1,-0.08) node[below,xshift=6pt] {\small $-1$};
+                \draw (3,0.08)--(3,-0.08) node[above,yshift=3pt] {\small $3$};
+                \draw (5,0.08)--(5,-0.08) node[below,xshift=5pt] {\small $5$};
+                \foreach \y in {-3,-2,-1,2,3,4} \draw (-0.08,\y)--(0.08,\y) node[right] {\small $\y$};
+                \draw (-0.08,1)--(0.08,1) node[right,yshift=-4pt] {\small $1$};
+                \draw[blue!80!black,thick,domain=-6:-4,samples=80] plot (\x,{-2+(\x+4)^2});
+                \draw[blue!80!black,thick,domain=0:1,samples=80] plot ({2*\x*\x-4},{4*\x-2});
+                \draw[blue!80!black,thick] (-2,-1)--(1,2);
+                \draw[blue!80!black,thick,domain=0:1.732,samples=80] plot ({\x*\x+1},{2-1.732*\x});
+                \draw[blue!80!black,thick,domain=4:6,samples=80] plot (\x,{-1+(\x-4)^2});
+                \draw[blue!80!black,fill=white] (-4,-2) circle (3.5pt);
+                \draw[blue!80!black,fill=white] (-2,2) circle (3.5pt);
+                \draw[blue!80!black,fill=white] (-2,-1) circle (3.5pt);
+                \draw[blue!80!black,fill=white] (4,-1) circle (3.5pt);
+                \fill[blue!80!black] (-4,1) circle (3.2pt);
+                \node[blue!80!black] at (2.9,2.6) {$y=h(x)$};
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>h(-4)</m></p>
+        </statement>
+        <answer><p><m>1</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to-4}h(x)</m></p>
+        </statement>
+        <answer><p><m>-2</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to-2^-}h(x)</m></p>
+        </statement>
+        <answer><p><m>2</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to-2^+}h(x)</m></p>
+        </statement>
+        <answer><p><m>-1</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>h(-2)</m></p>
+        </statement>
+        <answer><p>Undefined</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to1}h(x)</m></p>
+        </statement>
+        <answer><p><m>2</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to4}h(x)</m></p>
+        </statement>
+        <answer><p><m>-1</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p>For what values of <m>a</m> between <m>-6</m> and 6 does <m>\lim_{x\to a}h(x)</m> not exist?</p>
+        </statement>
+        <answer><p>Only <m>a=-2</m>, because the one-sided limits are different</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p>For what values of <m>a</m> between <m>-6</m> and 6 does <m>\lim_{x\to a}h(x)</m> exist, but not equal <m>h(a)</m>?</p>
+        </statement>
+        <answer><p><m>a=-4</m>, because <m>h(-4)=1</m> but the limit is <m>-2</m>, and <m>a=4</m>, because <m>h(4)</m> is undefined</p></answer>
+      </task>
+    </exercise>
+    <exercise>
+      <title>Filling in a Table (<m>\star</m>)</title>
+      <introduction>
+        <p>Estimate each limit using a table of values, or state that it does not exist.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to2}\frac{x^2-4}{x-2}</m>.</p>
+          <tabular halign="center">
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col/>
+            <row bottom="minor">
+              <cell><m>x</m></cell>
+              <cell><m>1.9</m></cell>
+              <cell><m>1.99</m></cell>
+              <cell><m>1.999</m></cell>
+              <cell><m>2.001</m></cell>
+              <cell><m>2.01</m></cell>
+              <cell><m>2.1</m></cell>
+            </row>
+            <row>
+              <cell><m>f(x)=\frac{x^2-4}{x-2}</m></cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+            </row>
+          </tabular>
+        </statement>
+        <answer><p>4. The values are <m>3.900</m>, <m>3.990</m>, <m>3.999</m>, <m>4.001</m>, <m>4.010</m>, <m>4.100</m>.</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to1}\frac{x^3-1}{x-1}</m>.</p>
+          <tabular halign="center">
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col/>
+            <row bottom="minor">
+              <cell><m>x</m></cell>
+              <cell><m>0.9</m></cell>
+              <cell><m>0.99</m></cell>
+              <cell><m>0.999</m></cell>
+              <cell><m>1.001</m></cell>
+              <cell><m>1.01</m></cell>
+              <cell><m>1.1</m></cell>
+            </row>
+            <row>
+              <cell><m>f(x)=\frac{x^3-1}{x-1}</m></cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+            </row>
+          </tabular>
+        </statement>
+        <answer><p>3. The values are <m>2.710</m>, <m>2.970</m>, <m>2.997</m>, <m>3.003</m>, <m>3.030</m>, <m>3.310</m>.</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{t\to9}\frac{t-9}{\sqrt{t}-3}</m>.</p>
+          <tabular halign="center">
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col right="minor"/>
+            <col/>
+            <row bottom="minor">
+              <cell><m>t</m></cell>
+              <cell><m>8.9</m></cell>
+              <cell><m>8.99</m></cell>
+              <cell><m>8.999</m></cell>
+              <cell><m>9.001</m></cell>
+              <cell><m>9.01</m></cell>
+              <cell><m>9.1</m></cell>
+            </row>
+            <row>
+              <cell><m>g(t)=\frac{t-9}{\sqrt{t}-3}</m></cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+              <cell></cell>
+            </row>
+          </tabular>
+        </statement>
+        <answer><p>6. The values are <m>5.9833</m>, <m>5.9983</m>, <m>5.9998</m>, <m>6.0002</m>, <m>6.0017</m>, <m>6.0166</m>.</p></answer>
+      </task>
+    </exercise>
+    <exercise>
+      <title>Filling in a Table with One-Sided Limits (<m>\star\star</m>)</title>
+      <introduction>
+        <p>Estimate each limit using a table of values, or state that it does not exist.</p>
+        <tabular halign="center">
+          <col right="minor"/>
+          <col right="minor"/>
+          <col right="minor"/>
+          <col right="minor"/>
+          <col right="minor"/>
+          <col right="minor"/>
+          <col/>
+          <row bottom="minor">
+            <cell><m>x</m></cell>
+            <cell><m>1.9</m></cell>
+            <cell><m>1.99</m></cell>
+            <cell><m>1.999</m></cell>
+            <cell><m>2.001</m></cell>
+            <cell><m>2.01</m></cell>
+            <cell><m>2.1</m></cell>
+          </row>
+          <row>
+            <cell><m>g(x)=\frac{x^3-4x}{8|x-2|}</m></cell>
+            <cell></cell>
+            <cell></cell>
+            <cell></cell>
+            <cell></cell>
+            <cell></cell>
+            <cell></cell>
+          </row>
+        </tabular>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to2^-}g(x)</m></p>
+        </statement>
+        <answer><p><m>-1</m>. The values are <m>-0.926</m>, <m>-0.993</m>, <m>-0.999</m>, <m>1.001</m>, <m>1.008</m>, <m>1.076</m>.</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to2^+}g(x)</m></p>
+        </statement>
+        <answer><p><m>1</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to2}g(x)</m></p>
+        </statement>
+        <answer><p>Does not exist</p></answer>
+      </task>
+    </exercise>
+    <project>
+      <title>Making Your Own Table (<m>\star\star</m>)</title>
+      <introduction>
+        <p>Use a table of values to estimate the value of the limit, if it exists.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to3}\frac{x^2-3x}{x^2-9}</m></p>
+        </statement>
+        <answer><p><m>\frac{1}{2}</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x\to0}\frac{x}{\sin x}</m></p>
+        </statement>
+        <answer><p><m>1</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{h\to0}\frac{(2+h)^5-32}{h}</m></p>
+        </statement>
+        <answer><p><m>80</m></p></answer>
+      </task>
+    </project>
+  </subsection>
+
+</section>
