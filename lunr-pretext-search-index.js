@@ -1,11 +1,263 @@
 var ptx_lunr_search_style = "textbook";
 var ptx_lunr_docs = [
 {
+  "id": "sec-intro-to-limits",
+  "level": "1",
+  "url": "sec-intro-to-limits.html",
+  "type": "Section",
+  "number": "1.1",
+  "title": "Intro to Limits, Numerically and Graphically",
+  "body": " Intro to Limits, Numerically and Graphically   It turns out that to find the equation of a tangent line, or the instantaneous velocity of an object, we need to understand the concept of a limit .   Motivational Example for Limits  Consider the function . At , the function isn't defined (because the denominator is 0).  However, when is near 3, consider what the -values are. Graph of . Observe that the -values are near 6. Therefore, we say that the limit of as approaches 3 is 6. Or, in symbols, we write,   Line y = f(x) with a hole at the point (3, 6). Arrows from both sides point toward the hole, over a gray strip at x = 3.     Recall that we can evaluate a function at an -value, by plugging that value into the function, and calculating the result, which gives the -value of the function. On the other hand, limits are used to describe the -value of a function  near (or around ) the -value, rather than the -value exactly at the -value. This is especially important for functions that are undefined at that value.    Finding Limits Numerically (Using a Table of Values)  The first and most basic way to find a limit is to plug in values near the value that is approaching, and see what the output values are approaching.   A Limit from a Table of Values  Consider the function . Again, this function isn't defined at , however, we want to know what happens to as approaches 1. We can use a table of values, and plug in values that are near 1, but not equal to 1. For example, we can use .                                  Observe that the output values get closer and closer to 0.5. Therefore, we can say that the limit of as approaches 1 is 0.5, or,    Another Limit from a Table of Values  Consider, Using a table of values with values approaching 0 from both sides,                                  Observe that the output values approach 4. Therefore, .    You can also find limits numerically with a table of values more easily, if you are able to use a suitable scientific calculator, like my recommended calculator ( Casio fx-991ES PLUS C 2nd edition ), or a graphing calculator, like the TI-84 Plus. There is a TABLE mode, which you can use to create a table of values for a function near . This is often faster than plugging in each value of individually.   When you are approaching a particular value, you aren't always guaranteed that the output values will approach the same number from both sides. If they don't, the limit does not exist.   A Limit That Does Not Exist   Evaluate numerically.    Using a table of values with values approaching 3 from both sides,                                  Observe that,    For values approaching 3 from numbers less than 3, the output values approach .    For values approaching 3 from numbers greater than 3, the output values approach 2.    Then, it is not clear what the limit should be. It turns out that when these two sides approach different values, we say that the limit does not exist , or DNE for short, To communicate what value they approach from each side, we can use the notation, Notice the little minus and plus signs in the limit notation, where,    means the limit as approaches 3 from the left (from numbers less than 3).    means the limit as approaches 3 from the right (from numbers greater than 3).      Intuitively,    Finding Limits from a Graph   Limits from a Graph  Consider the graph of a function below.   Graph of f with a hole and separate dot at x = -3, a hole at x = -1, and a jump at x = 3.    We're going to consider limits as approaches different values,    , because as approaches from both sides, the output values of approach 3. This is true, even though , because a limit doesn't care what the -value is exactly at .    , because as approaches from both sides, the output values of approach . This is true, even though is undefined, because again, a limit doesn't care what happens exactly at .    does not exist, because from the left of , the -values approach 2, whereas from the right, the -values approach . In other words, If the left and right limits are not equal, then the (two-sided) limit does not exist.    , because as approaches 5 from both sides, the -values approach . Here, as well, but again, a limit doesn't care what happens exactly at .      One intuitive way to think about limits is like looking at a function through a window, where there is a vertical strip through the middle that blocks the function's value at .   Curve seen through a small window around x = a. A strip hides the curve at a, and a dashed line marks the height L.    The vertical strip reminds you that for the limit, it doesn't matter what the function's value is at .     Definition of a Limit and One-Sided Limits  In summary,   Limit   The limit of a function as approaches is , or, if, for all -values close to on both sides (but not equal to ), the corresponding values of are very close (and possibly equal) to .    Intuitively, as gets closer and closer to (but is not equal to ), gets closer and closer to (and may or may not equal ).  In other words, can be made arbitrarily close to for all values of close enough to (but not equal to ).   The notation is just shorthand for the limit of as approaches is , so we don't have to write out a full sentence each time.   Limit notation with arrows to each part: the limit, as x approaches a, of f(x), is, L.     We can also consider limits from one side only, which are called one-sided limits .    The right limit of as approaches is , denoted , if for all -values close to from the right (but not equal to ), the corresponding values of are very close (and possibly equal) to .    The left limit of as approaches is , denoted , if for all -values close to from the left (but not equal to ), the corresponding values of are very close (and possibly equal) to .    Intuitively,    means plus a little bit    means minus a little bit    Then, the regular limit is sometimes more precisely called a two-sided limit , to contrast it with one-sided limits.   These definitions are informal or intuitive, because near , very close , arbitrarily close , etc. have not been precisely defined, but they are good enough to start with.   With these definitions, we can now describe that a limit exists precisely when the left and right limits are equal. Put another way, if the left limit and right limit are different , then the two-sided limit does not exist.    When Calculators Can Be Misleading  While plugging in numbers often helps you get an intuitive idea of what a limit is, it can also be not enough to get the exact value, or even be misleading.   When a Table Is Not Enough  Consider the limit, Using a table of values with values approaching 0 from both sides,                                  Observe that the output values approach a number somewhere between 0.3531 and 0.3540. However, it is not clear what this number is exactly. It turns out that the limit is exactly , which is very difficult to guess from a table. To find the exact value, we need to use algebra, which we will explore in the next section.    When a Table Is Misleading  Consider the limit, Using a table of values with values approaching 0 from both sides,                                  At first, it seems like the output values approach 0. However, if we use values that are even closer to 0,                          Observe that the output values actually approach , not 0. Therefore,     Practice Problems   Reading a Table ( )   Use the table of values to estimate .                                 Function Value and Limit from a Table ( )   Use the table of values to find or estimate each value.                                               One-Sided Limits from a Table ( )   Use the table of values to estimate each limit, or state that it does not exist.                                              Does not exist because the one-sided limits are different     Corners and Holes ( )   Use the graph of in the figure to find the following values, or state that they do not exist.   Graph of f on a grid from x = -4 to 4, with a corner, open circles at x = 1 and x = 3, and a dot at (3, -2).                     Undefined                       One-Sided Limits at a Jump ( )   Use the graph of in the figure to find the following values, or state that they do not exist.   Graph of g on a grid from x = -4 to 4, with a dot at (-1, 3) and an open circle at (-1, -2).                     Does not exist, because the one-sided limits are different                       A Hole and a Jump ( )   Use the graph of in the figure to find the following values, or state that they do not exist.   Graph of f on a grid from x = -4 to 5, with open circles at (-2, 0), (2, -1) and (2, 3), and a dot at (2, 1).         Undefined                                     Does not exist, because the one-sided limits are different           Two Jumps ( )   Use the graph of in the figure to find the following values, or state that they do not exist.   Graph of g on a grid from x = -5 to 5, with open circles at (-3, 2) and (1, -2), and dots at (-3, -1) and (1, 3).                     Does not exist, because the one-sided limits are different                               Does not exist, because the one-sided limits are different                 All Types of Points ( )   Use the graph of in the figure to find the following values, or state that they do not exist.   Graph of h from x = -6 to 6. Open circles at (-4, -2), (-2, 2), (-2, -1) and (4, -1), and a dot at (-4, 1).                                 Undefined                 For what values of between and 6 does not exist?   Only , because the one-sided limits are different     For what values of between and 6 does exist, but not equal ?   , because but the limit is , and , because is undefined     Filling in a Table ( )   Estimate each limit using a table of values, or state that it does not exist.     .                              4. The values are , , , , , .     .                              3. The values are , , , , , .     .                              6. The values are , , , , , .     Filling in a Table with One-Sided Limits ( )   Estimate each limit using a table of values, or state that it does not exist.                                  . The values are , , , , , .             Does not exist     Making Your Own Table ( )   Use a table of values to estimate the value of the limit, if it exists.                       "
+},
+{
+  "id": "sec-intro-to-limits-2-2",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#sec-intro-to-limits-2-2",
+  "type": "Example",
+  "number": "1.1.1",
+  "title": "Motivational Example for Limits.",
+  "body": " Motivational Example for Limits  Consider the function . At , the function isn't defined (because the denominator is 0).  However, when is near 3, consider what the -values are. Graph of . Observe that the -values are near 6. Therefore, we say that the limit of as approaches 3 is 6. Or, in symbols, we write,   Line y = f(x) with a hole at the point (3, 6). Arrows from both sides point toward the hole, over a gray strip at x = 3.    "
+},
+{
+  "id": "subsec-intro-limits-numerically-3",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-numerically-3",
+  "type": "Example",
+  "number": "1.1.2",
+  "title": "A Limit from a Table of Values.",
+  "body": " A Limit from a Table of Values  Consider the function . Again, this function isn't defined at , however, we want to know what happens to as approaches 1. We can use a table of values, and plug in values that are near 1, but not equal to 1. For example, we can use .                                  Observe that the output values get closer and closer to 0.5. Therefore, we can say that the limit of as approaches 1 is 0.5, or,  "
+},
+{
+  "id": "subsec-intro-limits-numerically-4",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-numerically-4",
+  "type": "Example",
+  "number": "1.1.3",
+  "title": "Another Limit from a Table of Values.",
+  "body": " Another Limit from a Table of Values  Consider, Using a table of values with values approaching 0 from both sides,                                  Observe that the output values approach 4. Therefore, .  "
+},
+{
+  "id": "subsec-intro-limits-numerically-5",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-numerically-5",
+  "type": "Remark",
+  "number": "1.1.4",
+  "title": "",
+  "body": " You can also find limits numerically with a table of values more easily, if you are able to use a suitable scientific calculator, like my recommended calculator ( Casio fx-991ES PLUS C 2nd edition ), or a graphing calculator, like the TI-84 Plus. There is a TABLE mode, which you can use to create a table of values for a function near . This is often faster than plugging in each value of individually.  "
+},
+{
+  "id": "subsec-intro-limits-numerically-7",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-numerically-7",
+  "type": "Example",
+  "number": "1.1.5",
+  "title": "A Limit That Does Not Exist.",
+  "body": " A Limit That Does Not Exist   Evaluate numerically.    Using a table of values with values approaching 3 from both sides,                                  Observe that,    For values approaching 3 from numbers less than 3, the output values approach .    For values approaching 3 from numbers greater than 3, the output values approach 2.    Then, it is not clear what the limit should be. It turns out that when these two sides approach different values, we say that the limit does not exist , or DNE for short, To communicate what value they approach from each side, we can use the notation, Notice the little minus and plus signs in the limit notation, where,    means the limit as approaches 3 from the left (from numbers less than 3).    means the limit as approaches 3 from the right (from numbers greater than 3).     "
+},
+{
+  "id": "subsec-intro-limits-from-a-graph-2",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-from-a-graph-2",
+  "type": "Example",
+  "number": "1.1.6",
+  "title": "Limits from a Graph.",
+  "body": " Limits from a Graph  Consider the graph of a function below.   Graph of f with a hole and separate dot at x = -3, a hole at x = -1, and a jump at x = 3.    We're going to consider limits as approaches different values,    , because as approaches from both sides, the output values of approach 3. This is true, even though , because a limit doesn't care what the -value is exactly at .    , because as approaches from both sides, the output values of approach . This is true, even though is undefined, because again, a limit doesn't care what happens exactly at .    does not exist, because from the left of , the -values approach 2, whereas from the right, the -values approach . In other words, If the left and right limits are not equal, then the (two-sided) limit does not exist.    , because as approaches 5 from both sides, the -values approach . Here, as well, but again, a limit doesn't care what happens exactly at .    "
+},
+{
+  "id": "subsec-intro-limits-from-a-graph-3",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-from-a-graph-3",
+  "type": "Remark",
+  "number": "1.1.7",
+  "title": "",
+  "body": " One intuitive way to think about limits is like looking at a function through a window, where there is a vertical strip through the middle that blocks the function's value at .   Curve seen through a small window around x = a. A strip hides the curve at a, and a dashed line marks the height L.    The vertical strip reminds you that for the limit, it doesn't matter what the function's value is at .  "
+},
+{
+  "id": "def-limit",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#def-limit",
+  "type": "Definition",
+  "number": "1.1.8",
+  "title": "Limit.",
+  "body": " Limit   The limit of a function as approaches is , or, if, for all -values close to on both sides (but not equal to ), the corresponding values of are very close (and possibly equal) to .   "
+},
+{
+  "id": "subsec-intro-limits-definition-6",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-definition-6",
+  "type": "Remark",
+  "number": "1.1.9",
+  "title": "",
+  "body": " The notation is just shorthand for the limit of as approaches is , so we don't have to write out a full sentence each time.   Limit notation with arrows to each part: the limit, as x approaches a, of f(x), is, L.    "
+},
+{
+  "id": "subsec-intro-limits-definition-7",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-definition-7",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "one-sided limits "
+},
+{
+  "id": "subsec-intro-limits-definition-8-1-1",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-definition-8-1-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "right limit "
+},
+{
+  "id": "subsec-intro-limits-definition-8-2-1",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-definition-8-2-1",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "left limit "
+},
+{
+  "id": "subsec-intro-limits-definition-11",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-definition-11",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "two-sided limit "
+},
+{
+  "id": "subsec-intro-limits-definition-12",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-definition-12",
+  "type": "Remark",
+  "number": "1.1.10",
+  "title": "",
+  "body": " These definitions are informal or intuitive, because near , very close , arbitrarily close , etc. have not been precisely defined, but they are good enough to start with.  "
+},
+{
+  "id": "subsec-intro-limits-misleading-calculators-3",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-misleading-calculators-3",
+  "type": "Example",
+  "number": "1.1.11",
+  "title": "When a Table Is Not Enough.",
+  "body": " When a Table Is Not Enough  Consider the limit, Using a table of values with values approaching 0 from both sides,                                  Observe that the output values approach a number somewhere between 0.3531 and 0.3540. However, it is not clear what this number is exactly. It turns out that the limit is exactly , which is very difficult to guess from a table. To find the exact value, we need to use algebra, which we will explore in the next section.  "
+},
+{
+  "id": "subsec-intro-limits-misleading-calculators-4",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-misleading-calculators-4",
+  "type": "Example",
+  "number": "1.1.12",
+  "title": "When a Table Is Misleading.",
+  "body": " When a Table Is Misleading  Consider the limit, Using a table of values with values approaching 0 from both sides,                                  At first, it seems like the output values approach 0. However, if we use values that are even closer to 0,                          Observe that the output values actually approach , not 0. Therefore,  "
+},
+{
+  "id": "subsec-intro-limits-practice-2",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-practice-2",
+  "type": "Checkpoint",
+  "number": "1.1.13",
+  "title": "Reading a Table (<span class=\"process-math\">\\(\\star\\)<\/span>).",
+  "body": " Reading a Table ( )   Use the table of values to estimate .                               "
+},
+{
+  "id": "subsec-intro-limits-practice-3",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-practice-3",
+  "type": "Checkpoint",
+  "number": "1.1.14",
+  "title": "Function Value and Limit from a Table (<span class=\"process-math\">\\(\\star\\)<\/span>).",
+  "body": " Function Value and Limit from a Table ( )   Use the table of values to find or estimate each value.                                             "
+},
+{
+  "id": "subsec-intro-limits-practice-4",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-practice-4",
+  "type": "Checkpoint",
+  "number": "1.1.15",
+  "title": "One-Sided Limits from a Table (<span class=\"process-math\">\\(\\star\\)<\/span>).",
+  "body": " One-Sided Limits from a Table ( )   Use the table of values to estimate each limit, or state that it does not exist.                                              Does not exist because the one-sided limits are different   "
+},
+{
+  "id": "subsec-intro-limits-practice-5",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-practice-5",
+  "type": "Checkpoint",
+  "number": "1.1.16",
+  "title": "Corners and Holes (<span class=\"process-math\">\\(\\star\\)<\/span>).",
+  "body": " Corners and Holes ( )   Use the graph of in the figure to find the following values, or state that they do not exist.   Graph of f on a grid from x = -4 to 4, with a corner, open circles at x = 1 and x = 3, and a dot at (3, -2).                     Undefined                     "
+},
+{
+  "id": "subsec-intro-limits-practice-6",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-practice-6",
+  "type": "Checkpoint",
+  "number": "1.1.17",
+  "title": "One-Sided Limits at a Jump (<span class=\"process-math\">\\(\\star\\)<\/span>).",
+  "body": " One-Sided Limits at a Jump ( )   Use the graph of in the figure to find the following values, or state that they do not exist.   Graph of g on a grid from x = -4 to 4, with a dot at (-1, 3) and an open circle at (-1, -2).                     Does not exist, because the one-sided limits are different                     "
+},
+{
+  "id": "subsec-intro-limits-practice-7",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-practice-7",
+  "type": "Checkpoint",
+  "number": "1.1.18",
+  "title": "A Hole and a Jump (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
+  "body": " A Hole and a Jump ( )   Use the graph of in the figure to find the following values, or state that they do not exist.   Graph of f on a grid from x = -4 to 5, with open circles at (-2, 0), (2, -1) and (2, 3), and a dot at (2, 1).         Undefined                                     Does not exist, because the one-sided limits are different         "
+},
+{
+  "id": "subsec-intro-limits-practice-8",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-practice-8",
+  "type": "Checkpoint",
+  "number": "1.1.19",
+  "title": "Two Jumps (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
+  "body": " Two Jumps ( )   Use the graph of in the figure to find the following values, or state that they do not exist.   Graph of g on a grid from x = -5 to 5, with open circles at (-3, 2) and (1, -2), and dots at (-3, -1) and (1, 3).                     Does not exist, because the one-sided limits are different                               Does not exist, because the one-sided limits are different               "
+},
+{
+  "id": "subsec-intro-limits-practice-9",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-practice-9",
+  "type": "Checkpoint",
+  "number": "1.1.20",
+  "title": "All Types of Points (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
+  "body": " All Types of Points ( )   Use the graph of in the figure to find the following values, or state that they do not exist.   Graph of h from x = -6 to 6. Open circles at (-4, -2), (-2, 2), (-2, -1) and (4, -1), and a dot at (-4, 1).                                 Undefined                 For what values of between and 6 does not exist?   Only , because the one-sided limits are different     For what values of between and 6 does exist, but not equal ?   , because but the limit is , and , because is undefined   "
+},
+{
+  "id": "subsec-intro-limits-practice-10",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-practice-10",
+  "type": "Checkpoint",
+  "number": "1.1.21",
+  "title": "Filling in a Table (<span class=\"process-math\">\\(\\star\\)<\/span>).",
+  "body": " Filling in a Table ( )   Estimate each limit using a table of values, or state that it does not exist.     .                              4. The values are , , , , , .     .                              3. The values are , , , , , .     .                              6. The values are , , , , , .   "
+},
+{
+  "id": "subsec-intro-limits-practice-11",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-practice-11",
+  "type": "Checkpoint",
+  "number": "1.1.22",
+  "title": "Filling in a Table with One-Sided Limits (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
+  "body": " Filling in a Table with One-Sided Limits ( )   Estimate each limit using a table of values, or state that it does not exist.                                  . The values are , , , , , .             Does not exist   "
+},
+{
+  "id": "subsec-intro-limits-practice-12",
+  "level": "2",
+  "url": "sec-intro-to-limits.html#subsec-intro-limits-practice-12",
+  "type": "Exercise Group",
+  "number": "1.1.23",
+  "title": "Making Your Own Table (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
+  "body": " Making Your Own Table ( )   Use a table of values to estimate the value of the limit, if it exists.                     "
+},
+{
   "id": "sec-calculating-limits",
   "level": "1",
   "url": "sec-calculating-limits.html",
   "type": "Section",
-  "number": "1.1",
+  "number": "1.2",
   "title": "Calculating Limits",
   "body": " Calculating Limits   We can evaluate limits using a variety of techniques.    Simple Limits (Direct Substitution)   Direct Substitution with a Linear Function  Consider . We know that the function is a line, and it is never undefined, particularly not at , because . Then, we expect that as approaches 3, gets closer to 7. Then,   In other words, we can just plug in to get the limit value.   In general, for a linear function, you can just plug in the limit point that you're approaching.   Direct Substitution with a Quadratic Function  Consider . We know that this function is a parabola. In a similar way, as approaches 2, the -value will approach the function's -value at , which we can get by just plugging in ,    In general, if you can plug in the limit point and get a number (as opposed to something where you divide by 0), then that will be the limit value. This works almost always. These functions are nice in that there are no holes, asymptotes, jumps, or anything strange that would make the limits be more challenging to find.   Direct Substitution with a Rational Function  Consider . Again, let's see if we can plug in ,   This means the limit is just 2,    In general, the limit of a polynomial function can be found by just substituting the value that is approaching.    If is a polynomial function, then .    Also, for a rational function, the same rule applies, as long as you don't divide by 0 when you plug it in.    If is a rational function, then , as long as is in the domain of .     Direct Substitution  Evaluate each limit.                      Limits in Indeterminate Form  Most limits will not be this simple. Instead, when you plug in the limit point, you will get an expression of the form , where the denominator is 0 (dividing by 0, which makes it undefined), and the numerator is also 0.    Factoring and Canceling   Factoring to Evaluate a Limit  Consider the limit,   The function is undefined at , because plugging in leads to dividing by 0. However, it turns out that we can algebraically manipulate it, by factoring the numerator,   Then, cancelling the common factor of ,   Then, since there is no denominator anymore, it turns out we can just plug in to get the answer. In total,   This works because the simplified version is equal to the original expression,   They are the same everywhere, except for (because then the left-hand side gives an error for dividing by 0, but the right-hand side gives ). Therefore, if you want to know what is doing near , you can instead consider the simplified expression .  This is because a limit only cares about values of  near  , and doesn't care about what happens exactly at . Thus, in terms of limits, the expressions are equal.    To review factoring quadratics, see Factoring Quadratics Summary .  To review more advanced factoring techniques (like difference\/sum of cubes), see Advanced Polynomial Factoring .    Factoring and Canceling  Evaluate each limit.      Sum of cubes.  Difference of cubes, difference of squares.                     More Factoring Practice  Evaluate each limit.         Rationalizing (Removing Roots)   Rationalizing the Numerator  Consider the limit,   If we try to plug in , we get , which is undefined. To simplify this expression, we can rationalize the numerator. To do this, multiply by the conjugate, which is , in both the numerator and denominator,   In the numerator, multiplying together the conjugates gives a difference of squares, which cancels out the square root,   Now, we can plug in ,   Therefore, the answer is .   In general, rationalize by multiplying by the conjugate, which is the same expression except the middle sign is flipped. This takes advantage of the difference of squares pattern,   To get rid of the square root.   Project I  Evaluate each limit.                 Project II  Evaluate each limit.    Note that the limit is a right-hand limit, because the expression is not defined for .            Limits with Absolute Values   Absolute Value Limit at Zero  Consider the limit,   Graphically, the function looks like: Graph of . Notice that there is a jump at . As approaches 0 from the right, the function approaches 1, while as approaches 0 from the left, the function approaches . Therefore, the two-sided limit does not exist.  Algebraically, if you try to plug in , you get , which is indeterminate. To evaluate this limit, we need to consider the left-hand and right-hand limits separately, because the absolute value function behaves differently on each side of 0.  Recall that the absolute value function is defined as,     From the right, as , (because is positive), so,     From the left, as , (because is negative), so,     Since these one-sided limits are not equal, the limit does not exist.    Absolute Value Limit at a Nonzero Point  Consider the limit,   This is similar to the previous example, except the jump is at instead of . Graphically, the function looks like: Graph of .  Algebraically,   For the left limit,   Since these one-sided limits are not equal, the two-sided limit does not exist.    Absolute Value Limits  Find each limit, if it exists.  DNE  DNE   DNE     Simplifying Complex Fractions  These limits often come from the derivative of a function.   Complex Fractions  Find each limit.           One-Sided Limits   Piecewise Function Limit   Let . Find , if it exists.      Another Piecewise Function Limit   Let . Find , if it exists.       Substitution (Change of Variable)   Change of Variable  Evaluate the limit by using a change of variable.          "
 },
@@ -14,7 +266,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#ex-direct-sub-linear",
   "type": "Example",
-  "number": "1.1.1",
+  "number": "1.2.1",
   "title": "Direct Substitution with a Linear Function.",
   "body": " Direct Substitution with a Linear Function  Consider . We know that the function is a line, and it is never undefined, particularly not at , because . Then, we expect that as approaches 3, gets closer to 7. Then,   In other words, we can just plug in to get the limit value.  "
 },
@@ -23,7 +275,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#ex-direct-sub-quadratic",
   "type": "Example",
-  "number": "1.1.2",
+  "number": "1.2.2",
   "title": "Direct Substitution with a Quadratic Function.",
   "body": " Direct Substitution with a Quadratic Function  Consider . We know that this function is a parabola. In a similar way, as approaches 2, the -value will approach the function's -value at , which we can get by just plugging in ,   "
 },
@@ -32,7 +284,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#ex-direct-sub-rational",
   "type": "Example",
-  "number": "1.1.3",
+  "number": "1.2.3",
   "title": "Direct Substitution with a Rational Function.",
   "body": " Direct Substitution with a Rational Function  Consider . Again, let's see if we can plug in ,   This means the limit is just 2,   "
 },
@@ -41,7 +293,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#thm-polynomial-limit",
   "type": "Theorem",
-  "number": "1.1.4",
+  "number": "1.2.4",
   "title": "",
   "body": "  If is a polynomial function, then .   "
 },
@@ -50,7 +302,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#thm-rational-limit",
   "type": "Theorem",
-  "number": "1.1.5",
+  "number": "1.2.5",
   "title": "",
   "body": "  If is a rational function, then , as long as is in the domain of .   "
 },
@@ -59,7 +311,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#proj-direct-sub",
   "type": "Exercise Group",
-  "number": "1.1.1",
+  "number": "1.2.6",
   "title": "Direct Substitution.",
   "body": " Direct Substitution  Evaluate each limit.                   "
 },
@@ -68,7 +320,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#ex-factoring-intro",
   "type": "Example",
-  "number": "1.1.6",
+  "number": "1.2.7",
   "title": "Factoring to Evaluate a Limit.",
   "body": " Factoring to Evaluate a Limit  Consider the limit,   The function is undefined at , because plugging in leads to dividing by 0. However, it turns out that we can algebraically manipulate it, by factoring the numerator,   Then, cancelling the common factor of ,   Then, since there is no denominator anymore, it turns out we can just plug in to get the answer. In total,   This works because the simplified version is equal to the original expression,   They are the same everywhere, except for (because then the left-hand side gives an error for dividing by 0, but the right-hand side gives ). Therefore, if you want to know what is doing near , you can instead consider the simplified expression .  This is because a limit only cares about values of  near  , and doesn't care about what happens exactly at . Thus, in terms of limits, the expressions are equal.  "
 },
@@ -77,7 +329,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#proj-factoring-1",
   "type": "Exercise Group",
-  "number": "1.1.2",
+  "number": "1.2.8",
   "title": "Factoring and Canceling.",
   "body": " Factoring and Canceling  Evaluate each limit.      Sum of cubes.  Difference of cubes, difference of squares.                   "
 },
@@ -86,7 +338,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#proj-factoring-2",
   "type": "Exercise Group",
-  "number": "1.1.3",
+  "number": "1.2.9",
   "title": "More Factoring Practice.",
   "body": " More Factoring Practice  Evaluate each limit.      "
 },
@@ -95,7 +347,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#ex-rationalizing-intro",
   "type": "Example",
-  "number": "1.1.7",
+  "number": "1.2.10",
   "title": "Rationalizing the Numerator.",
   "body": " Rationalizing the Numerator  Consider the limit,   If we try to plug in , we get , which is undefined. To simplify this expression, we can rationalize the numerator. To do this, multiply by the conjugate, which is , in both the numerator and denominator,   In the numerator, multiplying together the conjugates gives a difference of squares, which cancels out the square root,   Now, we can plug in ,   Therefore, the answer is .  "
 },
@@ -104,7 +356,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#proj-rationalizing-1",
   "type": "Exercise Group",
-  "number": "1.1.4",
+  "number": "1.2.11",
   "title": "Project I.",
   "body": " Project I  Evaluate each limit.               "
 },
@@ -113,7 +365,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#proj-rationalizing-2",
   "type": "Exercise Group",
-  "number": "1.1.5",
+  "number": "1.2.12",
   "title": "Project II.",
   "body": " Project II  Evaluate each limit.    Note that the limit is a right-hand limit, because the expression is not defined for .         "
 },
@@ -122,7 +374,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#ex-abs-value-intro-1",
   "type": "Example",
-  "number": "1.1.8",
+  "number": "1.2.13",
   "title": "Absolute Value Limit at Zero.",
   "body": " Absolute Value Limit at Zero  Consider the limit,   Graphically, the function looks like: Graph of . Notice that there is a jump at . As approaches 0 from the right, the function approaches 1, while as approaches 0 from the left, the function approaches . Therefore, the two-sided limit does not exist.  Algebraically, if you try to plug in , you get , which is indeterminate. To evaluate this limit, we need to consider the left-hand and right-hand limits separately, because the absolute value function behaves differently on each side of 0.  Recall that the absolute value function is defined as,     From the right, as , (because is positive), so,     From the left, as , (because is negative), so,     Since these one-sided limits are not equal, the limit does not exist.  "
 },
@@ -131,7 +383,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#ex-abs-value-intro-2",
   "type": "Example",
-  "number": "1.1.9",
+  "number": "1.2.14",
   "title": "Absolute Value Limit at a Nonzero Point.",
   "body": " Absolute Value Limit at a Nonzero Point  Consider the limit,   This is similar to the previous example, except the jump is at instead of . Graphically, the function looks like: Graph of .  Algebraically,   For the left limit,   Since these one-sided limits are not equal, the two-sided limit does not exist.  "
 },
@@ -140,7 +392,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#proj-abs-value",
   "type": "Exercise Group",
-  "number": "1.1.6",
+  "number": "1.2.15",
   "title": "Absolute Value Limits.",
   "body": " Absolute Value Limits  Find each limit, if it exists.  DNE  DNE   DNE  "
 },
@@ -149,7 +401,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#proj-complex-fractions",
   "type": "Exercise Group",
-  "number": "1.1.7",
+  "number": "1.2.16",
   "title": "Complex Fractions.",
   "body": " Complex Fractions  Find each limit.        "
 },
@@ -158,7 +410,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#ex-piecewise-1",
   "type": "Checkpoint",
-  "number": "1.1.10",
+  "number": "1.2.17",
   "title": "Piecewise Function Limit.",
   "body": " Piecewise Function Limit   Let . Find , if it exists.    "
 },
@@ -167,7 +419,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#ex-piecewise-2",
   "type": "Checkpoint",
-  "number": "1.1.11",
+  "number": "1.2.18",
   "title": "Another Piecewise Function Limit.",
   "body": " Another Piecewise Function Limit   Let . Find , if it exists.    "
 },
@@ -176,7 +428,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#proj-substitution",
   "type": "Exercise Group",
-  "number": "1.1.8",
+  "number": "1.2.19",
   "title": "Change of Variable.",
   "body": " Change of Variable  Evaluate the limit by using a change of variable.        "
 },
@@ -257,7 +509,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-the-derivative-function.html#subsec-derivative-limit-definition-2",
   "type": "Exercise Group",
-  "number": "2.1.1",
+  "number": "2.1.7",
   "title": "Derivative at a Specific Value.",
   "body": " Derivative at a Specific Value  For each function, find the value of the derivative for the given value of .      "
 },
@@ -266,7 +518,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-the-derivative-function.html#subsec-derivative-limit-definition-3",
   "type": "Exercise Group",
-  "number": "2.1.2",
+  "number": "2.1.8",
   "title": "Derivatives of Polynomial Functions.",
   "body": " Derivatives of Polynomial Functions  Find the derivative of each function, using the limit definition of the derivative.         "
 },
@@ -275,7 +527,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-the-derivative-function.html#subsec-derivative-limit-definition-4",
   "type": "Exercise Group",
-  "number": "2.1.3",
+  "number": "2.1.9",
   "title": "Derivatives of Rational Functions.",
   "body": " Derivatives of Rational Functions  Find the derivative of each function, using the limit definition of the derivative.     "
 },
@@ -284,7 +536,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-the-derivative-function.html#subsec-derivative-limit-definition-5",
   "type": "Exercise Group",
-  "number": "2.1.4",
+  "number": "2.1.10",
   "title": "Derivatives of Square Root Functions.",
   "body": " Derivatives of Square Root Functions  Find the derivative of each function, using the limit definition of the derivative.      "
 },
@@ -293,7 +545,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-the-derivative-function.html#subsec-derivative-limit-definition-6",
   "type": "Checkpoint",
-  "number": "2.1.7",
+  "number": "2.1.11",
   "title": "Tangent Line from Given Values.",
   "body": " Tangent Line from Given Values  Find the equation of the tangent line of at , given that and .  or  "
 },
@@ -302,7 +554,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-the-derivative-function.html#subsec-derivative-limit-definition-7",
   "type": "Checkpoint",
-  "number": "2.1.8",
+  "number": "2.1.12",
   "title": "Finding Derivative from Tangent Line Equation.",
   "body": " Finding Derivative from Tangent Line Equation  Suppose that the tangent line to at has equation . Find and .  and  "
 },
@@ -311,7 +563,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-the-derivative-function.html#subsec-derivative-limit-definition-8",
   "type": "Checkpoint",
-  "number": "2.1.9",
+  "number": "2.1.13",
   "title": "Derivative of <span class=\"process-math\">\\(x|x|\\)<\/span>.",
   "body": " Derivative of  For the function , show that exists. What is the value?   "
 },
@@ -320,7 +572,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-the-derivative-function.html#subsec-advanced-derivative-examples-2",
   "type": "Checkpoint",
-  "number": "2.1.10",
+  "number": "2.1.14",
   "title": "Tangent Lines Through an External Point.",
   "body": " Tangent Lines Through an External Point  Determine the equations of both lines that are tangent to the graph of and pass through the point .  and  "
 },
@@ -329,7 +581,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-the-derivative-function.html#subsec-advanced-derivative-examples-3",
   "type": "Checkpoint",
-  "number": "2.1.11",
+  "number": "2.1.15",
   "title": "Continuous but Not Differentiable.",
   "body": " Continuous but Not Differentiable  Give an example of a function that is continuous on but is not differentiable at .   "
 },
@@ -338,7 +590,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-the-derivative-function.html#subsec-advanced-derivative-examples-4",
   "type": "Checkpoint",
-  "number": "2.1.12",
+  "number": "2.1.16",
   "title": "Tangent Parallel to a Line.",
   "body": " Tangent Parallel to a Line  At what point on the graph of is the tangent parallel to ?   "
 },
@@ -347,7 +599,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-the-derivative-function.html#subsec-advanced-derivative-examples-5",
   "type": "Checkpoint",
-  "number": "2.1.13",
+  "number": "2.1.17",
   "title": "Evaluating a Limit Using Derivative Information.",
   "body": " Evaluating a Limit Using Derivative Information  If and , find .   "
 },
@@ -410,7 +662,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-derivative-constant-line-13",
   "type": "Exercise Group",
-  "number": "2.2.1",
+  "number": "2.2.4",
   "title": "Derivatives of Constants and Lines.",
   "body": " Derivatives of Constants and Lines  Find the derivative of each function.        "
 },
@@ -419,7 +671,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-power-rule-3",
   "type": "Example",
-  "number": "2.2.4",
+  "number": "2.2.5",
   "title": "Discovering the Power Rule Pattern.",
   "body": " Discovering the Power Rule Pattern  You may recall from a previous section the following derivatives of , , , and . If not, these can be derived from the limit definition of the derivative. They are,   Observe the pattern for the derivative of these powers of . The derivative has:   A coefficient in the front, which is the exponent of .  The variable raised to an exponent that is one less than what it was before.   This applies to even the first example , as has an exponent of 1, so the pattern says the derivative should be (recall: for any ).  It turns out that this rule holds in general, for any whole number (like 1, 2, 3, etc.), but in fact, for any number.  "
 },
@@ -428,7 +680,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#thm-power-rule",
   "type": "Theorem",
-  "number": "2.2.5",
+  "number": "2.2.6",
   "title": "Power Rule for Derivatives.",
   "body": " Power Rule for Derivatives   If for some number , then . In other words,    "
 },
@@ -437,7 +689,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-power-rule-7",
   "type": "Exercise Group",
-  "number": "2.2.2",
+  "number": "2.2.7",
   "title": "Basic Power Rule Practice.",
   "body": " Basic Power Rule Practice  Find the derivative of each function.     "
 },
@@ -446,7 +698,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-power-rule-8",
   "type": "Remark",
-  "number": "2.2.6",
+  "number": "2.2.8",
   "title": "",
   "body": " For the reciprocal function , you may recall its derivative is . This also follows the power rule, because .   "
 },
@@ -455,7 +707,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-power-rule-9",
   "type": "Exercise Group",
-  "number": "2.2.3",
+  "number": "2.2.9",
   "title": "Negative Exponent Practice.",
   "body": " Negative Exponent Practice  Differentiate each function.     , where is a constant  "
 },
@@ -464,7 +716,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-constant-multiple-rule-3",
   "type": "Exercise Group",
-  "number": "2.2.4",
+  "number": "2.2.10",
   "title": "Constant Multiple Practice.",
   "body": " Constant Multiple Practice  Differentiate.            "
 },
@@ -473,7 +725,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#thm-constant-multiple-rule",
   "type": "Theorem",
-  "number": "2.2.7",
+  "number": "2.2.11",
   "title": "Constant Multiple Rule.",
   "body": " Constant Multiple Rule   The derivative of a constant multiplied by a function is that constant multiplied by the derivative of the function.    "
 },
@@ -482,7 +734,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-sum-difference-rule-2",
   "type": "Example",
-  "number": "2.2.8",
+  "number": "2.2.12",
   "title": "Differentiating Term by Term.",
   "body": " Differentiating Term by Term  Consider the derivative of . This function has 3 terms ( , , and ). It turns out, if a function has multiple terms (multiple things added or subtracted together), we can find the derivative of each term separately. The derivative of is , the derivative of is 5, and the derivative of is 0. So, the derivative of is .  "
 },
@@ -491,7 +743,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-sum-difference-rule-6",
   "type": "Theorem",
-  "number": "2.2.9",
+  "number": "2.2.13",
   "title": "Sum\/Difference Rule.",
   "body": " Sum\/Difference Rule   The derivative of a sum or difference is the sum or difference of the derivatives.       "
 },
@@ -500,7 +752,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-derivative-polynomials-3",
   "type": "Exercise Group",
-  "number": "2.2.5",
+  "number": "2.2.14",
   "title": "Differentiating Polynomials.",
   "body": " Differentiating Polynomials  Differentiate each function.         Expand first.  "
 },
@@ -509,7 +761,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-rational-exponents-radicals-3",
   "type": "Remark",
-  "number": "2.2.10",
+  "number": "2.2.15",
   "title": "",
   "body": " Recall that,   , , and in general, .  .   "
 },
@@ -518,7 +770,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-rational-exponents-radicals-4",
   "type": "Example",
-  "number": "2.2.11",
+  "number": "2.2.16",
   "title": "Differentiating the Square Root.",
   "body": " Differentiating the Square Root  For the square root function , you may recall its derivative is . This also follows the power rule, because ,   "
 },
@@ -527,7 +779,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-rational-exponents-radicals-6",
   "type": "Exercise Group",
-  "number": "2.2.6",
+  "number": "2.2.17",
   "title": "Rational Exponents and Radicals.",
   "body": " Rational Exponents and Radicals  Differentiate each function.        The same power rule applies: bring down the exponent, and subtract 1.        "
 },
@@ -536,7 +788,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-differentiate-2",
   "type": "Exercise Group",
-  "number": "2.2.7",
+  "number": "2.2.18",
   "title": "Positive Integer Exponents.",
   "body": " Positive Integer Exponents  Differentiate each function.               "
 },
@@ -545,7 +797,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-differentiate-3",
   "type": "Exercise Group",
-  "number": "2.2.8",
+  "number": "2.2.19",
   "title": "Negative Exponents.",
   "body": " Negative Exponents  Differentiate each function.     "
 },
@@ -554,7 +806,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-differentiate-4",
   "type": "Exercise Group",
-  "number": "2.2.9",
+  "number": "2.2.20",
   "title": "Fractional Exponents and Radicals.",
   "body": " Fractional Exponents and Radicals  Differentiate each function.            "
 },
@@ -563,7 +815,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-differentiate-5",
   "type": "Exercise Group",
-  "number": "2.2.10",
+  "number": "2.2.21",
   "title": "Evaluating the Derivative.",
   "body": " Evaluating the Derivative  Determine for the given function at the given value of .  ,  ,  "
 },
@@ -572,7 +824,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-differentiate-6",
   "type": "Exercise Group",
-  "number": "2.2.11",
+  "number": "2.2.22",
   "title": "Slope of the Tangent.",
   "body": " Slope of the Tangent  Determine the slope of the tangent to each curve at the given point.  ,  ,  ,  ,  ,  ,  ,  ,  "
 },
@@ -581,7 +833,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-tangent-lines-2",
   "type": "Exercise Group",
-  "number": "2.2.12",
+  "number": "2.2.23",
   "title": "Tangent Line Equations.",
   "body": " Tangent Line Equations  Find an equation of the tangent line to each function at the given point.  at or  at the point or  at or  at or  ,  ,  ,  ,  at  at  at  at  at  at  "
 },
@@ -590,7 +842,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-tangent-lines-3",
   "type": "Exercise Group",
-  "number": "2.2.13",
+  "number": "2.2.24",
   "title": "Horizontal Tangent Lines.",
   "body": " Horizontal Tangent Lines  Find all points on the graph where the tangent line is horizontal.  and  , ,  and  "
 },
@@ -599,7 +851,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-simplify-before-differentiating-3",
   "type": "Exercise Group",
-  "number": "2.2.14",
+  "number": "2.2.25",
   "title": "Expand Then Differentiate.",
   "body": " Expand Then Differentiate  Differentiate each function.          "
 },
@@ -608,7 +860,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-simplify-before-differentiating-4",
   "type": "Exercise Group",
-  "number": "2.2.15",
+  "number": "2.2.26",
   "title": "Divide Then Differentiate.",
   "body": " Divide Then Differentiate  Differentiate each function.            ,     "
 },
@@ -617,7 +869,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-simplify-before-differentiating-5",
   "type": "Exercise Group",
-  "number": "2.2.16",
+  "number": "2.2.27",
   "title": "Mixed Simplification.",
   "body": " Mixed Simplification  Differentiate each function.         "
 },
@@ -626,7 +878,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-simplify-before-differentiating-6",
   "type": "Exercise Group",
-  "number": "2.2.17",
+  "number": "2.2.28",
   "title": "Abstract Functions.",
   "body": " Abstract Functions  Differentiate each function.      "
 },
@@ -635,7 +887,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-2",
   "type": "Checkpoint",
-  "number": "2.2.12",
+  "number": "2.2.29",
   "title": "Parabola Slope.",
   "body": " Parabola Slope  At what point on the parabola is the slope of the tangent line equal to 24?   "
 },
@@ -644,7 +896,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-3",
   "type": "Checkpoint",
-  "number": "2.2.13",
+  "number": "2.2.30",
   "title": "Parallel Tangent on Hyperbola.",
   "body": " Parallel Tangent on Hyperbola  Find all points on the graph of where the tangent line is parallel to the line .  and  "
 },
@@ -653,7 +905,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-4",
   "type": "Checkpoint",
-  "number": "2.2.14",
+  "number": "2.2.31",
   "title": "Parallel Tangent on Quartic.",
   "body": " Parallel Tangent on Quartic  Find all points on the graph of where the tangent line is parallel to the line .   "
 },
@@ -662,7 +914,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-5",
   "type": "Checkpoint",
-  "number": "2.2.15",
+  "number": "2.2.32",
   "title": "Parallel Tangent on Cube Root.",
   "body": " Parallel Tangent on Cube Root  Find all points on the graph of where the tangent line is parallel to the line .  and  "
 },
@@ -671,7 +923,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-6",
   "type": "Checkpoint",
-  "number": "2.2.16",
+  "number": "2.2.33",
   "title": "Parallel Tangent on Parabola.",
   "body": " Parallel Tangent on Parabola  Find all points on the graph of where the tangent line is parallel to the line .   "
 },
@@ -680,7 +932,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-7",
   "type": "Checkpoint",
-  "number": "2.2.17",
+  "number": "2.2.34",
   "title": "Parallel Tangent on Cubic.",
   "body": " Parallel Tangent on Cubic  Find all points on the graph of where the tangent line is parallel to the line .  and  "
 },
@@ -689,7 +941,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-8",
   "type": "Checkpoint",
-  "number": "2.2.18",
+  "number": "2.2.35",
   "title": "Parallel Tangent on Power Function.",
   "body": " Parallel Tangent on Power Function  Find the point on the curve where the tangent line is parallel to the line .   "
 },
@@ -698,7 +950,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-9",
   "type": "Checkpoint",
-  "number": "2.2.19",
+  "number": "2.2.36",
   "title": "No Tangent with Given Slope.",
   "body": " No Tangent with Given Slope  Show that the curve has no tangent lines with slope 3.  Solve .  The equation becomes , which has no real solution.  "
 },
@@ -707,7 +959,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-10",
   "type": "Checkpoint",
-  "number": "2.2.20",
+  "number": "2.2.37",
   "title": "Normal Line.",
   "body": " Normal Line  Determine the equation of the normal to the graph of at . (A normal line is perpendicular to the tangent line at the point of tangency.)  The tangent slope is 18, so the normal slope is and the normal line is .  "
 },
@@ -716,7 +968,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-11",
   "type": "Checkpoint",
-  "number": "2.2.21",
+  "number": "2.2.38",
   "title": "Same Slope?",
   "body": " Same Slope?  Do the functions and ever have the same slope? If so, where?  No, they never have the same slope (there is no real solution).  "
 },
@@ -725,7 +977,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-12",
   "type": "Checkpoint",
-  "number": "2.2.22",
+  "number": "2.2.39",
   "title": "Perpendicular Tangents.",
   "body": " Perpendicular Tangents  Show that the tangent lines to at and are perpendicular.  The slopes of the tangent lines are and , and since , the tangent lines are perpendicular.  "
 },
@@ -734,7 +986,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-13",
   "type": "Checkpoint",
-  "number": "2.2.23",
+  "number": "2.2.40",
   "title": "Point Where Slope Equals 5.",
   "body": " Point Where Slope Equals 5  Determine the point on the parabola where the slope of the tangent is 5.   "
 },
@@ -743,7 +995,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-14",
   "type": "Checkpoint",
-  "number": "2.2.24",
+  "number": "2.2.41",
   "title": "Points Where Slope Equals 12.",
   "body": " Points Where Slope Equals 12  Determine the coordinates of the points on the graph of at which the slope of the tangent is 12.  and  "
 },
@@ -752,7 +1004,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-15",
   "type": "Checkpoint",
-  "number": "2.2.25",
+  "number": "2.2.42",
   "title": "Two Tangents with Given Slope.",
   "body": " Two Tangents with Given Slope  Show that there are two tangents to the curve that have a slope of 6.  The tangency points occur at and , giving tangent lines and .  "
 },
@@ -761,7 +1013,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-16",
   "type": "Checkpoint",
-  "number": "2.2.26",
+  "number": "2.2.43",
   "title": "Find the Constant.",
   "body": " Find the Constant  Determine the value of , given that the line is tangent to the graph of at .   "
 },
@@ -770,7 +1022,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-17",
   "type": "Checkpoint",
-  "number": "2.2.27",
+  "number": "2.2.44",
   "title": "Slope Locations on Parabola.",
   "body": " Slope Locations on Parabola   Let .   Find the values of for which the slope of the curve is 0.  Find the values of for which the slope of the curve is 2.  "
 },
@@ -779,7 +1031,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-18",
   "type": "Checkpoint",
-  "number": "2.2.28",
+  "number": "2.2.45",
   "title": "Slope Locations on Cubic.",
   "body": " Slope Locations on Cubic   Let .   Find the values of for which the slope of the curve is 0.  Find the values of for which the slope of the curve is 21.  "
 },
@@ -788,7 +1040,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-19",
   "type": "Checkpoint",
-  "number": "2.2.29",
+  "number": "2.2.46",
   "title": "Tangent Slope Conditions.",
   "body": " Tangent Slope Conditions   Let .   Find all points on the graph of at which the tangent line is horizontal. and  Find all points on the graph of at which the tangent line has slope 60. and  "
 },
@@ -797,7 +1049,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-20",
   "type": "Checkpoint",
-  "number": "2.2.30",
+  "number": "2.2.47",
   "title": "Tangent Slope Conditions, Radical Function.",
   "body": " Tangent Slope Conditions, Radical Function   Let .   Find all points on the graph of at which the tangent line is horizontal.  Find all points on the graph of at which the tangent line has slope .  "
 },
@@ -806,7 +1058,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-21",
   "type": "Checkpoint",
-  "number": "2.2.31",
+  "number": "2.2.48",
   "title": "Find the Parabola.",
   "body": " Find the Parabola  Find the parabola with equation whose tangent line at has equation .  Use and .   "
 },
@@ -815,7 +1067,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-22",
   "type": "Checkpoint",
-  "number": "2.2.32",
+  "number": "2.2.49",
   "title": "Find Constants for Tangent.",
   "body": " Find Constants for Tangent  For what values of and is the line tangent to the parabola when ?  Match the slope and the point at .  and  "
 },
@@ -824,7 +1076,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-23",
   "type": "Checkpoint",
-  "number": "2.2.33",
+  "number": "2.2.50",
   "title": "Find p and q.",
   "body": " Find p and q  The graph of has a horizontal tangent line at the point . Find the values of and .  Use and .  and  "
 },
@@ -833,7 +1085,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-24",
   "type": "Checkpoint",
-  "number": "2.2.34",
+  "number": "2.2.51",
   "title": "Find a and b for Tangent.",
   "body": " Find a and b for Tangent  Determine the values of and such that the line is tangent to the graph of at the point where .  Use and .  and  "
 },
@@ -842,7 +1094,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-tangent-lines-25",
   "type": "Checkpoint",
-  "number": "2.2.35",
+  "number": "2.2.52",
   "title": "Tangent at Origin, Second Intersection.",
   "body": " Tangent at Origin, Second Intersection  Find an equation for the line that is tangent to the curve at the origin. Use and evaluate at .  The tangent line from part (a) intersects the curve at another point. Find the coordinates of this point. Solve .  "
 },
@@ -851,7 +1103,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-arbitrary-point-2",
   "type": "Checkpoint",
-  "number": "2.2.36",
+  "number": "2.2.53",
   "title": "Tangent Through External Point.",
   "body": " Tangent Through External Point  Find the equation of the tangent line(s) to that passes through the point .  Find the tangent line at an arbitrary point (say, ), and then find the value of such that the tangent line passes through .  and  "
 },
@@ -860,7 +1112,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-arbitrary-point-3",
   "type": "Checkpoint",
-  "number": "2.2.37",
+  "number": "2.2.54",
   "title": "Tangent Through External Point II.",
   "body": " Tangent Through External Point II  Find the equation of the tangent line(s) to that passes through the point .  and  "
 },
@@ -869,7 +1121,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-arbitrary-point-4",
   "type": "Checkpoint",
-  "number": "2.2.38",
+  "number": "2.2.55",
   "title": "Tangent Through Point on Hyperbola.",
   "body": " Tangent Through Point on Hyperbola  The tangent at point on the curve passes through . Find the coordinates of .   "
 },
@@ -878,7 +1130,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-arbitrary-point-5",
   "type": "Checkpoint",
-  "number": "2.2.39",
+  "number": "2.2.56",
   "title": "Tangent Lines Through External Point, Parabola.",
   "body": " Tangent Lines Through External Point, Parabola  Find the equations of both lines that pass through the point and are tangent to the parabola .  and  "
 },
@@ -887,7 +1139,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-arbitrary-point-6",
   "type": "Checkpoint",
-  "number": "2.2.40",
+  "number": "2.2.57",
   "title": "Tangent Lines Through Origin.",
   "body": " Tangent Lines Through Origin  Find the equations of both lines that pass through the origin and are tangent to the parabola .  and  "
 },
@@ -896,7 +1148,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-arbitrary-point-7",
   "type": "Checkpoint",
-  "number": "2.2.41",
+  "number": "2.2.58",
   "title": "Tangent with Given Slope.",
   "body": " Tangent with Given Slope  Find the equation of the line tangent to the curve that has slope 2.  The tangent at has slope , which must equal 2.   "
 },
@@ -905,7 +1157,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-arbitrary-point-8",
   "type": "Checkpoint",
-  "number": "2.2.42",
+  "number": "2.2.59",
   "title": "Tangent Intersection Points.",
   "body": " Tangent Intersection Points  Find the -coordinates of the points on the curve where the tangents from the point intersect the curve.  The tangent at has equation , and it must pass through .  and  "
 },
@@ -914,7 +1166,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-arbitrary-point-9",
   "type": "Checkpoint",
-  "number": "2.2.43",
+  "number": "2.2.60",
   "title": "Tangents to Parabola Through Given Points.",
   "body": " Tangents to Parabola Through Given Points  Determine the equations of the tangents to the curve that pass through the following points.  Point and  Point and  "
 },
@@ -923,7 +1175,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-arbitrary-point-10",
   "type": "Checkpoint",
-  "number": "2.2.44",
+  "number": "2.2.61",
   "title": "Tangent Through Point, Parabola.",
   "body": " Tangent Through Point, Parabola  Find the coordinates of the points on the parabola where its tangent line passes through the point .  The tangent to at is , and it must pass through .  The points are and .  "
 },
@@ -932,7 +1184,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-arbitrary-point-11",
   "type": "Checkpoint",
-  "number": "2.2.45",
+  "number": "2.2.62",
   "title": "Lines Through Point Tangent to Parabola.",
   "body": " Lines Through Point Tangent to Parabola  Find equations of both lines through the point that are tangent to the parabola . The tangent at has equation , and it must pass through . and  Show that there is no line through the point that is tangent to the parabola. Use and require it to pass through , then check whether is real. No tangent line exists.  "
 },
@@ -941,7 +1193,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-arbitrary-point-12",
   "type": "Checkpoint",
-  "number": "2.2.46",
+  "number": "2.2.63",
   "title": "Y-Intercept of Tangent.",
   "body": " Y-Intercept of Tangent  Let be the -intercept of the tangent line to the graph of passing through the point . Find the value of .  The tangent at is , and it must pass through .  or  "
 },
@@ -950,7 +1202,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-examples-arbitrary-point-13",
   "type": "Checkpoint",
-  "number": "2.2.47",
+  "number": "2.2.64",
   "title": "Points with Tangent Through Given Point.",
   "body": " Points with Tangent Through Given Point  Find all points on the graph of with tangent lines passing through the point .  and  "
 },
@@ -959,7 +1211,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-advanced-2",
   "type": "Checkpoint",
-  "number": "2.2.48",
+  "number": "2.2.65",
   "title": "Steeper Tangent.",
   "body": " Steeper Tangent  Find all values of such that the tangent line to the graph of is steeper than the tangent line of .  leads to a quadratic inequality .  , or the interval  "
 },
@@ -968,7 +1220,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-advanced-3",
   "type": "Checkpoint",
-  "number": "2.2.49",
+  "number": "2.2.66",
   "title": "Y-Intercept from X-Intercept.",
   "body": " Y-Intercept from X-Intercept  A tangent line to the graph of has an -intercept of . Find the -intercept of this tangent line.  The tangent at has equation , so its -intercept is .  The -intercept is 3.  "
 },
@@ -977,7 +1229,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-advanced-4",
   "type": "Checkpoint",
-  "number": "2.2.50",
+  "number": "2.2.67",
   "title": "Find c: Line Tangent to Radical Curve.",
   "body": " Find c: Line Tangent to Radical Curve  Find the value of such that the line is tangent to the curve .  At the tangency point , solve and .   "
 },
@@ -986,7 +1238,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-advanced-5",
   "type": "Checkpoint",
-  "number": "2.2.51",
+  "number": "2.2.68",
   "title": "Find c: Line Tangent to Parabola.",
   "body": " Find c: Line Tangent to Parabola  What is the value of such that the line is tangent to the parabola ?  At the tangency point , solve and .   "
 },
@@ -995,7 +1247,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-advanced-6",
   "type": "Checkpoint",
-  "number": "2.2.52",
+  "number": "2.2.69",
   "title": "Tangent at Point, Second Intersection.",
   "body": " Tangent at Point, Second Intersection  Find an equation for the line that is tangent to the curve at the point . Use and .  The tangent line from part (a) intersects the curve at another point. Find the coordinates of this point. Solve .  "
 },
@@ -1004,7 +1256,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-advanced-7",
   "type": "Checkpoint",
-  "number": "2.2.53",
+  "number": "2.2.70",
   "title": "Abstract Function Differentiation.",
   "body": " Abstract Function Differentiation  Differentiate each function.    "
 },
@@ -1013,7 +1265,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-advanced-8",
   "type": "Checkpoint",
-  "number": "2.2.54",
+  "number": "2.2.71",
   "title": "Simplify Then Differentiate.",
   "body": " Simplify Then Differentiate  Differentiate each function.    , where is a positive constant  , where is a constant  "
 },
@@ -1022,7 +1274,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-advanced-9",
   "type": "Checkpoint",
-  "number": "2.2.55",
+  "number": "2.2.72",
   "title": "Given Function Values.",
   "body": " Given Function Values  Given that , , , and , find .  .   "
 },
@@ -1031,7 +1283,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-advanced-10",
   "type": "Checkpoint",
-  "number": "2.2.56",
+  "number": "2.2.73",
   "title": "Point on Curve with Given Tangent.",
   "body": " Point on Curve with Given Tangent  Find the point on the curve that has a tangent line with equation .  Compare the slope of the line with the derivative of the curve, then check that the point lies on both graphs.  The line is , so its slope is 4. For the curve, . Setting gives . Then , and the line also gives . So the line is tangent to the curve at .  "
 },
@@ -1040,7 +1292,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-advanced-11",
   "type": "Checkpoint",
-  "number": "2.2.57",
+  "number": "2.2.74",
   "title": "Tangent Lines Using Known Values.",
   "body": " Tangent Lines Using Known Values  Suppose and . Let and .  Find an equation of the line tangent to at .  Find an equation of the line tangent to at .  "
 },
@@ -1049,7 +1301,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-advanced-12",
   "type": "Checkpoint",
-  "number": "2.2.58",
+  "number": "2.2.75",
   "title": "Tangent Lines from Known Tangent Lines.",
   "body": " Tangent Lines from Known Tangent Lines  Suppose the line tangent to the graph of at is and the line tangent to the graph of at has slope 3 and passes through . Find an equation of the line tangent to the following curves at .     "
 },
@@ -1058,7 +1310,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-advanced-13",
   "type": "Checkpoint",
-  "number": "2.2.59",
+  "number": "2.2.76",
   "title": "Determine Constants b and c.",
   "body": " Determine Constants b and c  Determine the constants and such that the line tangent to at is .  The tangent line at has slope and passes through the point . So, we require and .  ,  "
 },
@@ -1067,7 +1319,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-advanced-14",
   "type": "Checkpoint",
-  "number": "2.2.60",
+  "number": "2.2.77",
   "title": "Find a Cubic Function.",
   "body": " Find a Cubic Function  Find a cubic function whose graph has horizontal tangents at the points and .  Use , , and , .   "
 },
@@ -1076,7 +1328,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-advanced-15",
   "type": "Checkpoint",
-  "number": "2.2.61",
+  "number": "2.2.78",
   "title": "Find a Parabola from Slope Conditions.",
   "body": " Find a Parabola from Slope Conditions  Find a parabola with equation that has slope 4 at , slope at , and passes through the point .  Use with and , then use .   "
 },
@@ -1085,7 +1337,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-advanced-16",
   "type": "Checkpoint",
-  "number": "2.2.62",
+  "number": "2.2.79",
   "title": "Find a,b,c,d from Tangent Conditions.",
   "body": " Find a,b,c,d from Tangent Conditions  Suppose the curve has a tangent line when with equation and a tangent line when with equation . Find the values of .  Use , , , and .  , , ,  "
 },
@@ -1094,7 +1346,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-advanced-17",
   "type": "Checkpoint",
-  "number": "2.2.63",
+  "number": "2.2.80",
   "title": "Tangent to Line at Origin.",
   "body": " Tangent to Line at Origin  The curve passes through the point and is tangent to the line at the origin. Find .  , ,  "
 },
@@ -1103,7 +1355,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-advanced-18",
   "type": "Checkpoint",
-  "number": "2.2.64",
+  "number": "2.2.81",
   "title": "Quadratic with Horizontal Tangent.",
   "body": " Quadratic with Horizontal Tangent  Determine a quadratic function if its graph passes through the point and it has a horizontal tangent at .  Use , , and .   "
 },
@@ -1112,7 +1364,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-practice-advanced-19",
   "type": "Checkpoint",
-  "number": "2.2.65",
+  "number": "2.2.82",
   "title": "Common Tangent of Two Curves.",
   "body": " Common Tangent of Two Curves  The curves and have a common tangent line at the point . Find .  Use , , and .  , ,  "
 },
@@ -1121,7 +1373,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-basic-derivative-rules.html#subsec-disguised-derivatives-2",
   "type": "Exercise Group",
-  "number": "2.2.18",
+  "number": "2.2.83",
   "title": "Limits as Disguised Derivatives.",
   "body": " Limits as Disguised Derivatives  Evaluate each limit by first converting it to a derivative at a particular -value.  This is the definition of .  This is the definition of .  "
 },
@@ -1202,7 +1454,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-differentiability.html#subsec-differentiability-examples-4",
   "type": "Exercise Group",
-  "number": "2.3.1",
+  "number": "2.3.6",
   "title": "Domain of <span class=\"process-math\">\\(f\\)<\/span> and <span class=\"process-math\">\\(f'\\)<\/span>.",
   "body": " Domain of and  Find and state the domains of and .  , domain of is , domain of is .  , domain of is , domain of is .  , domain of is , domain of is .  , domain of is , domain of is .  "
 },
@@ -1211,7 +1463,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-differentiability.html#subsec-differentiability-examples-5",
   "type": "Checkpoint",
-  "number": "2.3.6",
+  "number": "2.3.7",
   "title": "Piecewise Linear and Quadratic.",
   "body": " Piecewise Linear and Quadratic   Let    Where is differentiable?  Find an expression for .  "
 },
@@ -1220,7 +1472,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-differentiability.html#subsec-differentiability-examples-6",
   "type": "Checkpoint",
-  "number": "2.3.7",
+  "number": "2.3.8",
   "title": "Graph of <span class=\"process-math\">\\(\\abs{x^2-4}\\)<\/span>.",
   "body": " Graph of  Let .  For what values of is not differentiable? Find where . and .  Find a formula for .  Sketch the graph of and . Use for and for . is two upward-opening arms for and a downward-opening arc on , and is outside and inside.  "
 },
@@ -1229,7 +1481,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-differentiability.html#subsec-differentiability-examples-7",
   "type": "Checkpoint",
-  "number": "2.3.8",
+  "number": "2.3.9",
   "title": "Piecewise Quadratic and Linear.",
   "body": " Piecewise Quadratic and Linear   Let   Is differentiable at 1? Sketch the graphs of and .   Compare the left and right derivatives at .  is not differentiable at 1, and for while for .  "
 },
@@ -1238,7 +1490,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-differentiability.html#subsec-differentiability-examples-8",
   "type": "Checkpoint",
-  "number": "2.3.9",
+  "number": "2.3.10",
   "title": "Three-Piece Function.",
   "body": " Three-Piece Function   Let   At what numbers is differentiable? Give a formula for and sketch the graphs of and .   Check differentiability at the junctions and .  is differentiable for all except , and  "
 },
@@ -1247,7 +1499,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-differentiability.html#subsec-differentiability-examples-9",
   "type": "Checkpoint",
-  "number": "2.3.10",
+  "number": "2.3.11",
   "title": "Differentiability of <span class=\"process-math\">\\(\\abs{x^2-9}\\)<\/span>.",
   "body": " Differentiability of  Let .  For what values of is differentiable? Find where . All except and .  Find a formula for .  Sketch the graphs of and . Use for and for . is two upward-opening arms for and a downward-opening arc on , and is outside and inside.  "
 },
@@ -1256,7 +1508,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-differentiability.html#subsec-differentiability-examples-10",
   "type": "Checkpoint",
-  "number": "2.3.11",
+  "number": "2.3.12",
   "title": "Differentiability of <span class=\"process-math\">\\(\\abs{x^2-1}\\)<\/span>.",
   "body": " Differentiability of  Let .  For what values of is not differentiable? Find where . is not differentiable at and .  Find a formula for , and sketch the graph of . Write as a piecewise function first. for or , for , and is undefined at .  Find at , 0, and 3. Use the formula from part (b). , , and .  "
 },
@@ -1265,7 +1517,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-differentiability.html#subsec-differentiability-examples-11",
   "type": "Checkpoint",
-  "number": "2.3.12",
+  "number": "2.3.13",
   "title": "Sum of Absolute Values.",
   "body": " Sum of Absolute Values  Let .  Where is not differentiable? Find where and where . is not differentiable at and .  Find a formula for .  Sketch the graphs of and . Use for , for , and for . is a line with slope for , a horizontal line at height 3 for , and a line with slope 2 for . The graph of is a line with slope 0 at height -2 for , a line with slope 0 at height 0 for , and a line with slope 0 at height 2 for .  "
 },
@@ -1274,7 +1526,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-differentiability.html#subsec-differentiability-examples-12",
   "type": "Checkpoint",
-  "number": "2.3.13",
+  "number": "2.3.14",
   "title": "Finding <span class=\"process-math\">\\(m\\)<\/span> and <span class=\"process-math\">\\(b\\)<\/span> for Differentiability.",
   "body": " Finding and for Differentiability  Let Find the values of and that make differentiable everywhere.  The left and right derivatives at must be equal, and must be continuous at .  and .  "
 },
@@ -1283,7 +1535,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-differentiability.html#subsec-differentiability-examples-13",
   "type": "Checkpoint",
-  "number": "2.3.14",
+  "number": "2.3.15",
   "title": "Finding <span class=\"process-math\">\\(a\\)<\/span> for Differentiability.",
   "body": " Finding for Differentiability   Let   Find the value of that makes the following function differentiable for all -values.   The left and right derivatives at must be equal.  .  "
 },
@@ -1292,7 +1544,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-differentiability.html#subsec-differentiability-examples-14",
   "type": "Checkpoint",
-  "number": "2.3.15",
+  "number": "2.3.16",
   "title": "Finding <span class=\"process-math\">\\(a\\)<\/span> and <span class=\"process-math\">\\(b\\)<\/span> for Differentiability.",
   "body": " Finding and for Differentiability  Find the values of and that make the following function differentiable for all -values.  The left and right derivatives at must be equal, and must be continuous at .  and .  "
 },
@@ -1301,7 +1553,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-differentiability.html#subsec-differentiability-examples-15",
   "type": "Checkpoint",
-  "number": "2.3.16",
+  "number": "2.3.17",
   "title": "Piecewise Quadratic Derivative.",
   "body": " Piecewise Quadratic Derivative   Let   Find the derivative of .    "
 },
@@ -1373,7 +1625,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-examples-2",
   "type": "Exercise Group",
-  "number": "3.1.1",
+  "number": "3.1.7",
   "title": "Product Rule (No Simplification).",
   "body": " Product Rule (No Simplification)  Find each derivative, using the product rule. No need to simplify your answer.       "
 },
@@ -1382,7 +1634,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-examples-3",
   "type": "Exercise Group",
-  "number": "3.1.2",
+  "number": "3.1.8",
   "title": "Product Rule Two Ways.",
   "body": " Product Rule Two Ways  Find each derivative in two ways: using the product rule, and by expanding first. Verify that both answers are equal, by simplifying.         "
 },
@@ -1391,7 +1643,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-examples-4",
   "type": "Exercise Group",
-  "number": "3.1.3",
+  "number": "3.1.9",
   "title": "Evaluate at a Point.",
   "body": " Evaluate at a Point  Evaluate each derivative at the given point.  ,  ,  , find  ,  ,  ,  ,  "
 },
@@ -1400,7 +1652,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-examples-5",
   "type": "Exercise Group",
-  "number": "3.1.4",
+  "number": "3.1.10",
   "title": "Tangent Lines.",
   "body": " Tangent Lines  Find the equation of the tangent line to the given curve at the given point.  at  at  "
 },
@@ -1409,7 +1661,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-examples-6",
   "type": "Exercise Group",
-  "number": "3.1.5",
+  "number": "3.1.11",
   "title": "Differentiate and Simplify.",
   "body": " Differentiate and Simplify  Find each derivative and simplify.               "
 },
@@ -1418,7 +1670,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-examples-7",
   "type": "Exercise Group",
-  "number": "3.1.6",
+  "number": "3.1.12",
   "title": "Differentiate and Simplify (Radicals).",
   "body": " Differentiate and Simplify (Radicals)  Find each derivative and simplify.        "
 },
@@ -1427,7 +1679,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-examples-8",
   "type": "Exercise Group",
-  "number": "3.1.7",
+  "number": "3.1.13",
   "title": "Differentiate and Simplify (More Radicals).",
   "body": " Differentiate and Simplify (More Radicals)  Find each derivative and simplify.     "
 },
@@ -1436,7 +1688,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-examples-9",
   "type": "Exercise Group",
-  "number": "3.1.8",
+  "number": "3.1.14",
   "title": "Differentiate with Constants.",
   "body": " Differentiate with Constants  Find each derivative and simplify.  , where are constants  , where and are constants  "
 },
@@ -1445,7 +1697,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-examples-10",
   "type": "Exercise Group",
-  "number": "3.1.9",
+  "number": "3.1.15",
   "title": "Negative Exponents.",
   "body": " Negative Exponents  Find each derivative.         . Hint: Rewrite as and use power rule.   "
 },
@@ -1454,7 +1706,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-examples-11",
   "type": "Checkpoint",
-  "number": "3.1.7",
+  "number": "3.1.16",
   "title": "Slope with Negative Exponents.",
   "body": " Slope with Negative Exponents  Find the slope of at .   "
 },
@@ -1463,7 +1715,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-examples-12",
   "type": "Checkpoint",
-  "number": "3.1.8",
+  "number": "3.1.17",
   "title": "Derivative Two Ways.",
   "body": " Derivative Two Ways  If , find two ways: (a) by using the Product Rule, and (b) by expanding first.   "
 },
@@ -1472,7 +1724,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-examples-13",
   "type": "Exercise Group",
-  "number": "3.1.10",
+  "number": "3.1.18",
   "title": "Derivative at a Point.",
   "body": " Derivative at a Point  Find each derivative at the given point.  ,  ,  "
 },
@@ -1481,7 +1733,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-examples-14",
   "type": "Checkpoint",
-  "number": "3.1.9",
+  "number": "3.1.19",
   "title": "Horizontal Tangent (Linear Factors).",
   "body": " Horizontal Tangent (Linear Factors)  Find the points where the tangent to is horizontal.   "
 },
@@ -1490,7 +1742,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-examples-15",
   "type": "Checkpoint",
-  "number": "3.1.10",
+  "number": "3.1.20",
   "title": "Horizontal Tangent (Repeated Factor).",
   "body": " Horizontal Tangent (Repeated Factor)  Find the points where the tangent to is horizontal.   "
 },
@@ -1499,7 +1751,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-extended-product-rule-5",
   "type": "Remark",
-  "number": "3.1.11",
+  "number": "3.1.21",
   "title": "",
   "body": " This rule comes from using the product rule twice. First, we can think of as (the function together, multiplied by ). Then, applying the product rule to , we get,   Then, for , we can apply the product rule again, to get,   "
 },
@@ -1508,7 +1760,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-extended-product-rule-6",
   "type": "Exercise Group",
-  "number": "3.1.11",
+  "number": "3.1.22",
   "title": "Three-Factor Product Rule.",
   "body": " Three-Factor Product Rule  Find each derivative, using the product rule for 3 functions, and simplify.    "
 },
@@ -1517,7 +1769,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-extended-product-rule-7",
   "type": "Checkpoint",
-  "number": "3.1.12",
+  "number": "3.1.23",
   "title": "Three-Factor Derivative at a Point.",
   "body": " Three-Factor Derivative at a Point  Find the derivative of at .   "
 },
@@ -1526,7 +1778,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-given-values-2",
   "type": "Exercise Group",
-  "number": "3.1.12",
+  "number": "3.1.24",
   "title": "Given Function Values.",
   "body": " Given Function Values  Find the indicated derivative using the given function values.  , , , . Find .  , , , . Find .  , , , . Find .  , , , . Find where .  , , , . Find .  "
 },
@@ -1535,7 +1787,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-given-values-3",
   "type": "Checkpoint",
-  "number": "3.1.13",
+  "number": "3.1.25",
   "title": "Tangent Line from Given Values.",
   "body": " Tangent Line from Given Values  Find the equation of the tangent line to the graph of at , given that , , , .  , .   "
 },
@@ -1544,7 +1796,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-advanced-2",
   "type": "Checkpoint",
-  "number": "3.1.14",
+  "number": "3.1.26",
   "title": "Derivative with Unknown Function.",
   "body": " Derivative with Unknown Function  If is a differentiable function, find an expression for the derivative of each of the following functions.      "
 },
@@ -1553,7 +1805,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-advanced-3",
   "type": "Checkpoint",
-  "number": "3.1.15",
+  "number": "3.1.27",
   "title": "Slope of xf(x).",
   "body": " Slope of xf(x)  Find the slope of the tangent line to at , given , .  .   "
 },
@@ -1562,7 +1814,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-advanced-4",
   "type": "Checkpoint",
-  "number": "3.1.16",
+  "number": "3.1.28",
   "title": "Tangent to xf(x).",
   "body": " Tangent to xf(x)  Given that , , and . Find the tangent to at .  , .   "
 },
@@ -1571,7 +1823,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-advanced-5",
   "type": "Checkpoint",
-  "number": "3.1.17",
+  "number": "3.1.29",
   "title": "Tangent to x²f(x).",
   "body": " Tangent to x²f(x)  Given that , , . Find the tangent to at .  , .   "
 },
@@ -1580,7 +1832,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-advanced-6",
   "type": "Checkpoint",
-  "number": "3.1.18",
+  "number": "3.1.30",
   "title": "Tangent Using Given Tangent.",
   "body": " Tangent Using Given Tangent  The tangent to at is . Find the tangent to at .  , ; , point .   "
 },
@@ -1589,7 +1841,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-advanced-7",
   "type": "Checkpoint",
-  "number": "3.1.19",
+  "number": "3.1.31",
   "title": "Second Derivative.",
   "body": " Second Derivative  Given that and for all , find .  , so .   "
 },
@@ -1598,7 +1850,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-advanced-8",
   "type": "Checkpoint",
-  "number": "3.1.20",
+  "number": "3.1.32",
   "title": "Tangent from Two Tangent Lines.",
   "body": " Tangent from Two Tangent Lines  The tangent to at is and the tangent to at is . Find the tangent to at .  , , , ; , point .   "
 },
@@ -1607,7 +1859,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-advanced-9",
   "type": "Checkpoint",
-  "number": "3.1.21",
+  "number": "3.1.33",
   "title": "Derivative of [f(x)]².",
   "body": " Derivative of [f(x)]²  Show that , using the product rule with .  Use part (a) to differentiate .  "
 },
@@ -1616,7 +1868,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-advanced-10",
   "type": "Checkpoint",
-  "number": "3.1.22",
+  "number": "3.1.34",
   "title": "Derivative of [f(x)]³.",
   "body": " Derivative of [f(x)]³  Show that , using the product rule for 3 functions.   "
 },
@@ -1625,7 +1877,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-advanced-11",
   "type": "Remark",
-  "number": "3.1.23",
+  "number": "3.1.35",
   "title": "",
   "body": " In fact, the pattern for the derivative of a product of 3 functions continues for any number of functions. For example, for 4 functions, say, , we have,   In general, for functions, say, ,   "
 },
@@ -1634,7 +1886,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-product-rule.html#subsec-product-rule-advanced-12",
   "type": "Checkpoint",
-  "number": "3.1.24",
+  "number": "3.1.36",
   "title": "f’(0) for n-Factor Product.",
   "body": " f'(0) for n-Factor Product  If , find .  Use the general product rule, and plug in .  , which is the sum of the first natural numbers, which is equal to .  "
 },
@@ -1751,7 +2003,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-increasing-and-decreasing-functions.html#subsec-finding-intervals-increase-decrease-2",
   "type": "Exercise Group",
-  "number": "4.1.1",
+  "number": "4.1.4",
   "title": "Basic Examples.",
   "body": " Basic Examples     increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing: none      increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:   "
 },
@@ -1760,7 +2012,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-increasing-and-decreasing-functions.html#subsec-finding-intervals-increase-decrease-3",
   "type": "Exercise Group",
-  "number": "4.1.2",
+  "number": "4.1.5",
   "title": "More Polynomial Examples.",
   "body": " More Polynomial Examples     increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:   "
 },
@@ -1769,7 +2021,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-increasing-and-decreasing-functions.html#subsec-finding-intervals-increase-decrease-4",
   "type": "Exercise Group",
-  "number": "4.1.3",
+  "number": "4.1.6",
   "title": "Trigonometry Examples.",
   "body": " Trigonometry Examples   on   increasing: , decreasing:    on   increasing: , decreasing:    on   increasing: , decreasing:    on   increasing: , decreasing:   "
 },
@@ -1778,7 +2030,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-increasing-and-decreasing-functions.html#subsec-finding-intervals-increase-decrease-5",
   "type": "Exercise Group",
-  "number": "4.1.4",
+  "number": "4.1.7",
   "title": "More Examples.",
   "body": " More Examples     increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:    on   increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:   "
 },
@@ -1787,7 +2039,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-increasing-and-decreasing-functions.html#subsec-finding-intervals-increase-decrease-6",
   "type": "Exercise Group",
-  "number": "4.1.5",
+  "number": "4.1.8",
   "title": "Advanced Examples.",
   "body": " Advanced Examples     increasing: , decreasing:      increasing: , decreasing:      increasing: , decreasing:   "
 },
@@ -1967,7 +2219,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-reverse-chain-rule.html#sec-reverse-chain-rule-2-7",
   "type": "Exercise Group",
-  "number": "6.1.1",
+  "number": "6.1.4",
   "title": "Basic Reverse Chain Rule Practice.",
   "body": " Basic Reverse Chain Rule Practice  Evaluate each integral.      "
 },
@@ -1976,7 +2228,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-reverse-chain-rule.html#sec-reverse-chain-rule-2-9",
   "type": "Example",
-  "number": "6.1.4",
+  "number": "6.1.5",
   "title": "Integral of <span class=\"process-math\">\\((1-2x)^9\\)<\/span>.",
   "body": " Integral of   Evaluate .    This integral is of the form (a power), except with inside (a linear expression). So, we integrate as if it were , giving (by the power rule), and then divide by the coefficient of , which is ,    "
 },
@@ -1985,7 +2237,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-reverse-chain-rule.html#sec-reverse-chain-rule-2-10",
   "type": "Example",
-  "number": "6.1.5",
+  "number": "6.1.6",
   "title": "Integral of <span class=\"process-math\">\\(\\frac{1}{5-3x}\\)<\/span>.",
   "body": " Integral of   Evaluate .    This integral is of the form , except with (a linear expression). The antiderivative of is , so we integrate as normal and divide by the coefficient of , which is ,    "
 },
@@ -1994,7 +2246,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-reverse-chain-rule.html#sec-reverse-chain-rule-2-11",
   "type": "Example",
-  "number": "6.1.6",
+  "number": "6.1.7",
   "title": "Integral of <span class=\"process-math\">\\(\\sqrt{1+4x}\\)<\/span>.",
   "body": " Integral of   Evaluate .    This integral is of the form , except with (a linear expression). The antiderivative of is , so we integrate as normal and divide by the coefficient of , which is 4,    "
 },
@@ -2003,7 +2255,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-reverse-chain-rule.html#sec-reverse-chain-rule-2-12",
   "type": "Exercise Group",
-  "number": "6.1.2",
+  "number": "6.1.8",
   "title": "Powers, Logarithms, and Trigonometric Integrals Practice.",
   "body": " Powers, Logarithms, and Trigonometric Integrals Practice  Evaluate each integral.          "
 },
@@ -2012,7 +2264,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-reverse-chain-rule.html#thm-reverse-chain-rule",
   "type": "Theorem",
-  "number": "6.1.7",
+  "number": "6.1.9",
   "title": "Reverse Chain Rule (Linear Inside Rule).",
   "body": " Reverse Chain Rule (Linear Inside Rule)  If , then .  "
 },
@@ -2021,7 +2273,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-reverse-chain-rule.html#sec-reverse-chain-rule-2-17",
   "type": "Remark",
-  "number": "6.1.8",
+  "number": "6.1.10",
   "title": "",
   "body": " This rule only works when the inner function is linear (in other words, of the form ), because the derivative of a linear function is a constant. For an inner function that isn't linear, this shortcut does not apply. For example, for , we cannot just integrate as normal and divide by the derivative of which is to get ,   This is because when we differentiate , we have to use the product rule, and we will get something more complicated than just , so this is not the correct antiderivative. We will learn how to integrate some more complicated functions later.  "
 },
@@ -2030,7 +2282,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-reverse-chain-rule.html#subsec-rcr-examples-2",
   "type": "Exercise Group",
-  "number": "6.1.3",
+  "number": "6.1.11",
   "title": "Reverse Chain Rule Practice.",
   "body": " Reverse Chain Rule Practice  Evaluate each integral.             Recall that .      Recall that .      "
 },
@@ -2066,7 +2318,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-substitution.html#sec-integration-by-substitution-2-5",
   "type": "Exercise Group",
-  "number": "6.2.1",
+  "number": "6.2.3",
   "title": "Exact Match Substitutions.",
   "body": " Exact Match Substitutions  Evaluate each integral.         "
 },
@@ -2075,7 +2327,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-substitution.html#sec-integration-by-substitution-2-6",
   "type": "Example",
-  "number": "6.2.3",
+  "number": "6.2.4",
   "title": "Substitution with a Logarithm.",
   "body": " Substitution with a Logarithm   Evaluate .    Notice that the inner function is , and its derivative is , which is also in the integrand. Let , so . Then,    "
 },
@@ -2084,7 +2336,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-substitution.html#sec-integration-by-substitution-2-7",
   "type": "Example",
-  "number": "6.2.4",
+  "number": "6.2.5",
   "title": "Substitution with a Trigonometric Power.",
   "body": " Substitution with a Trigonometric Power   Evaluate .    Notice that the inner function is (recall that means ), and its derivative is , which is also in the integrand. Let , so . Then,    "
 },
@@ -2093,7 +2345,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-substitution.html#sec-integration-by-substitution-2-9",
   "type": "Example",
-  "number": "6.2.5",
+  "number": "6.2.6",
   "title": "Adjusting for a Constant Factor.",
   "body": " Adjusting for a Constant Factor   Evaluate .    Notice that the inner function is , and its derivative is , and is present in the integrand (but not a 3). Let , so . We have left over in the integral, so we can solve for that,   Then,    "
 },
@@ -2102,7 +2354,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-substitution.html#sec-integration-by-substitution-2-10",
   "type": "Example",
-  "number": "6.2.6",
+  "number": "6.2.7",
   "title": "Adjusting with Multiplication.",
   "body": " Adjusting with Multiplication   Evaluate     Notice that the inner function is , and its derivative is , and is present in the integrand (which is almost , but with a 6 instead of a 2). Let , so . Then, to get , we can multiply both sides by 3,   Then,    "
 },
@@ -2111,7 +2363,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-substitution.html#sec-integration-by-substitution-2-11",
   "type": "Example",
-  "number": "6.2.7",
+  "number": "6.2.8",
   "title": "Substitution Producing a Logarithm.",
   "body": " Substitution Producing a Logarithm   Evaluate .    Here, there doesn't seem to be an inner function. However, the derivative of the entire denominator is , which is exactly what we have in the integrand. Let , so . Then,   For the final answer, we can drop the absolute value, because is always positive. Then,    "
 },
@@ -2120,7 +2372,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-substitution.html#sec-integration-by-substitution-2-12",
   "type": "Example",
-  "number": "6.2.8",
+  "number": "6.2.9",
   "title": "Substitution with a Nested Logarithm.",
   "body": " Substitution with a Nested Logarithm   Evaluate     Here, there again doesn't seem to be an inner function. However, in the denominator there is , and its derivative is , which is also in the integrand. Let , so . Then,    "
 },
@@ -2129,7 +2381,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-substitution.html#sec-integration-by-substitution-2-14",
   "type": "Example",
-  "number": "6.2.9",
+  "number": "6.2.10",
   "title": "Substitution with Remaining x.",
   "body": " Substitution with Remaining x   Evaluate .    The inner function is , so let , so .   After substituting, there is still an , that isn't captured by the . However, from , we can isolate , to get . Then, we can substitute that as well, to get it entirely in terms of ,    "
 },
@@ -2138,7 +2390,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-substitution.html#sec-integration-by-substitution-2-15",
   "type": "Example",
-  "number": "6.2.10",
+  "number": "6.2.11",
   "title": "Substitution with Solving for x.",
   "body": " Substitution with Solving for x   Evaluate .    Let , so ,   We need to replace , using to isolate for to get . Substituting,    "
 },
@@ -2147,7 +2399,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-substitution.html#sec-integration-by-substitution-2-16",
   "type": "Exercise Group",
-  "number": "6.2.2",
+  "number": "6.2.12",
   "title": "Solve-for-x Substitutions.",
   "body": " Solve-for-x Substitutions  Evaluate each integral.          "
 },
@@ -2156,7 +2408,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-substitution.html#subsec-sub-summary-5",
   "type": "Remark",
-  "number": "6.2.11",
+  "number": "6.2.13",
   "title": "",
   "body": " Your final answer should always be in terms of , not . The variable is just a temporary variable to help you evaluate the integral, and shouldn't be part of the final answer. A common mistake is forgetting to substitute back to at the end, and leaving the answer in terms of .  "
 },
@@ -2165,7 +2417,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-substitution.html#subsec-choosing-u-4",
   "type": "Remark",
-  "number": "6.2.12",
+  "number": "6.2.14",
   "title": "",
   "body": " Sometimes, especially for more complicated integrals, multiple choices of can lead to different-looking but equivalent answers, which are both corect. For example, can be solved with or , yielding and , respectively. These differ by a constant, so both are correct.  "
 },
@@ -2174,7 +2426,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-substitution.html#subsec-sub-examples-2",
   "type": "Exercise Group",
-  "number": "6.2.3",
+  "number": "6.2.15",
   "title": "Straightforward Substitutions.",
   "body": " Straightforward Substitutions  Evaluate each integral.                  "
 },
@@ -2183,7 +2435,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-substitution.html#subsec-sub-examples-3",
   "type": "Exercise Group",
-  "number": "6.2.4",
+  "number": "6.2.16",
   "title": "Compositions.",
   "body": " Compositions  Evaluate each integral.                "
 },
@@ -2192,7 +2444,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-substitution.html#subsec-sub-examples-4",
   "type": "Exercise Group",
-  "number": "6.2.5",
+  "number": "6.2.17",
   "title": "Advanced Compositions.",
   "body": " Advanced Compositions  Evaluate each integral.                 "
 },
@@ -2201,7 +2453,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-substitution.html#subsec-sub-examples-5",
   "type": "Exercise Group",
-  "number": "6.2.6",
+  "number": "6.2.18",
   "title": "Challenging Substitutions.",
   "body": " Challenging Substitutions  Evaluate each integral.                  "
 },
@@ -2210,7 +2462,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-substitution.html#subsec-sub-general-8",
   "type": "Remark",
-  "number": "6.2.13",
+  "number": "6.2.19",
   "title": "",
   "body": " Integration by substitution is more of a tool for determining indefinite integrals, rather than a theorem. After practicing a lot of substitution, you could do the simpler ones just mentally by inspection (in other words, educated guessing), without explicitly substituting , converting everything to , integrating in , and converting back. For example,   can be seen to be (after some practice with this technique),   Because the derivative is which is exactly what we have, so it's like . However, you should probably write out the steps to show your work.  "
 },
@@ -2219,7 +2471,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-substitution.html#subsec-sub-general-9",
   "type": "Remark",
-  "number": "6.2.14",
+  "number": "6.2.20",
   "title": "",
   "body": " Integration by substitution is very sensitive to changes in the integrand, in that, small changes in the integrand can transform a simple problem that is able to be evaluated using integration by substitution, to an integral which is extremely difficult or even impossible. For example,   is a simple integral that can be evaluated using substitution (using ), but,   is a very difficult integral, that actually can't be evaluated using any technique that we learn in this course. This is because the derivative of is , which is exactly what we have in the first integral, but not in the second integral. In general, all integration techniques are very sensitive to changes in the integrand.  "
 },
@@ -2363,7 +2615,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integrals-of-trig-functions.html#subsec-trig-integrals-examples-2",
   "type": "Exercise Group",
-  "number": "6.3.1",
+  "number": "6.3.15",
   "title": "Basic Trigonometric Integrals Practice.",
   "body": " Basic Trigonometric Integrals Practice  Evaluate each integral.  Expand, and use the formula for .  Multiply the numerator and denominator by , and split the fraction.  Split the fraction into .  Expand, and use .  Distribute; use and .  Rewrite as and use .  "
 },
@@ -2372,7 +2624,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integrals-of-trig-functions.html#subsec-trig-integrals-examples-3",
   "type": "Exercise Group",
-  "number": "6.3.2",
+  "number": "6.3.16",
   "title": "More Trigonometric Integrals Practice.",
   "body": " More Trigonometric Integrals Practice  Evaluate each integral.  Multiply numerator and denominator by , and use .  Multiply numerator and denominator by , and use .  Use the sine addition formula .  Rewrite as , then multiply by the conjugate .  Expand, and use and .  "
 },
@@ -2498,7 +2750,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-parts.html#subsec-ibp-examples-2",
   "type": "Exercise Group",
-  "number": "6.4.1",
+  "number": "6.4.13",
   "title": "One-Step IBP (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " One-Step IBP ( )  Evaluate each integral.                   "
 },
@@ -2507,7 +2759,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-parts.html#subsec-ibp-examples-3",
   "type": "Exercise Group",
-  "number": "6.4.2",
+  "number": "6.4.14",
   "title": "Definite Integrals, One Step (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " Definite Integrals, One Step ( )  Evaluate each definite integral.          "
 },
@@ -2516,7 +2768,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-parts.html#subsec-ibp-examples-4",
   "type": "Exercise Group",
-  "number": "6.4.3",
+  "number": "6.4.15",
   "title": "One-Step Variants (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " One-Step Variants ( )  Evaluate each integral.              "
 },
@@ -2525,7 +2777,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-parts.html#subsec-ibp-examples-5",
   "type": "Exercise Group",
-  "number": "6.4.4",
+  "number": "6.4.16",
   "title": "Cyclic Examples with Exponential and Trigonometric Functions (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Cyclic Examples with Exponential and Trigonometric Functions ( )  Evaluate each integral.             "
 },
@@ -2534,7 +2786,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-parts.html#subsec-ibp-examples-6",
   "type": "Exercise Group",
-  "number": "6.4.5",
+  "number": "6.4.17",
   "title": "Two-Step IBP (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Two-Step IBP ( )  Evaluate each integral.           "
 },
@@ -2543,7 +2795,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-parts.html#subsec-ibp-examples-7",
   "type": "Exercise Group",
-  "number": "6.4.6",
+  "number": "6.4.18",
   "title": "Definite Integrals, One Step (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " Definite Integrals, One Step ( )  Evaluate each definite integral.        "
 },
@@ -2552,7 +2804,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-parts.html#subsec-ibp-examples-8",
   "type": "Exercise Group",
-  "number": "6.4.7",
+  "number": "6.4.19",
   "title": "Definite Integrals, Two Steps (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Definite Integrals, Two Steps ( )  Evaluate each definite integral.      "
 },
@@ -2561,7 +2813,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-parts.html#subsec-ibp-examples-9",
   "type": "Exercise Group",
-  "number": "6.4.8",
+  "number": "6.4.20",
   "title": "Special Techniques (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Special Techniques ( )  Evaluate each integral.  we can integrate  we can integrate   we can integrate  we can integrate  similar to  similar to  similar to   "
 },
@@ -2570,7 +2822,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-parts.html#subsec-ibp-examples-10",
   "type": "Exercise Group",
-  "number": "6.4.9",
+  "number": "6.4.21",
   "title": "Inverse Trigonometric Functions (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " Inverse Trigonometric Functions ( )  Evaluate each integral.     we can differentiate , as    "
 },
@@ -2579,7 +2831,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-parts.html#subsec-ibp-examples-11",
   "type": "Exercise Group",
-  "number": "6.4.10",
+  "number": "6.4.22",
   "title": "Three or More Steps (<span class=\"process-math\">\\(\\star\\star\\star\\)<\/span>).",
   "body": " Three or More Steps ( )  Evaluate each integral.           "
 },
@@ -2588,7 +2840,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-parts.html#subsec-ibp-examples-12",
   "type": "Exercise Group",
-  "number": "6.4.11",
+  "number": "6.4.23",
   "title": "Definite Integrals (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Definite Integrals ( )  Evaluate each definite integral.   Use first.     "
 },
@@ -2597,7 +2849,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-parts.html#subsec-ibp-examples-13",
   "type": "Exercise Group",
-  "number": "6.4.12",
+  "number": "6.4.24",
   "title": "More Definite Integrals (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " More Definite Integrals ( )  Evaluate each definite integral.   (you might notice a shortcut: it is an odd function on a symmetric interval, so the integral is equal to 0)     ( is a constant.)   "
 },
@@ -2606,7 +2858,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-parts.html#subsec-ibp-advanced-3",
   "type": "Exercise Group",
-  "number": "6.4.13",
+  "number": "6.4.25",
   "title": "Substitution then IBP (<span class=\"process-math\">\\(\\star\\star\\star\\star\\)<\/span>).",
   "body": " Substitution then IBP ( )  Evaluate each integral.    let , leads to  let , leads to  let , leads to  let , leads to  let , leads to ; cyclic IBP  let , leads to  let , leads to  let , leads to  let , leads to  let , leads to ; cyclic IBP  let , leads to ; cyclic IBP  let , leads to  "
 },
@@ -2615,7 +2867,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-parts.html#subsec-ibp-advanced-4",
   "type": "Checkpoint",
-  "number": "6.4.13",
+  "number": "6.4.26",
   "title": "Evaluating <span class=\"process-math\">\\(\\int x^3\\cos(nx)\\,dx\\)<\/span>.",
   "body": " Evaluating  Evaluate , where is a constant, .   "
 },
@@ -2624,7 +2876,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-parts.html#subsec-ibp-advanced-5",
   "type": "Checkpoint",
-  "number": "6.4.14",
+  "number": "6.4.27",
   "title": "Particle Velocity.",
   "body": " Particle Velocity  A particle has velocity m\/s. Find the distance traveled from time 0 to time .  m  "
 },
@@ -2633,7 +2885,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-parts.html#subsec-ibp-advanced-6",
   "type": "Exercise Group",
-  "number": "6.4.14",
+  "number": "6.4.28",
   "title": "Definite Integrals.",
   "body": " Definite Integrals  Evaluate each definite integral.          "
 },
@@ -2642,7 +2894,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-integration-by-parts.html#subsec-ibp-advanced-7",
   "type": "Exercise Group",
-  "number": "6.4.15",
+  "number": "6.4.29",
   "title": "Special Tricks.",
   "body": " Special Tricks  Evaluate each integral.  split the integral as , then use integration by parts on the 2nd integral  let and  let and or  "
 },
@@ -2777,7 +3029,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-products-sin-cos-16",
   "type": "Exercise Group",
-  "number": "6.5.1",
+  "number": "6.5.13",
   "title": "Evaluate Each Integral.",
   "body": " Evaluate Each Integral  Evaluate each integral.  Factor out , use , and let .  Factor out , use , and let .  Factor out , use , expand , and let .  Both exponents are even, so use power-reducing identities.  Factor out , use , and let .  Factor out , use , and let .  "
 },
@@ -2786,7 +3038,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-products-tan-sec-10",
   "type": "Example",
-  "number": "6.5.13",
+  "number": "6.5.14",
   "title": "Tangent Squared.",
   "body": " Tangent Squared  We already did and , so let's consider .   This integral requires a bit of a trick. We can use the identity ,   Then, recall that , so,   Thus,    "
 },
@@ -2795,7 +3047,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-products-tan-sec-11",
   "type": "Example",
-  "number": "6.5.14",
+  "number": "6.5.15",
   "title": "Integral of <span class=\"process-math\">\\(\\tan{x} \\sec^2{x}\\)<\/span>.",
   "body": " Integral of  Evaluate .   The derivative of is , so will work well. Then, . Then,    "
 },
@@ -2804,7 +3056,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-products-tan-sec-12",
   "type": "Example",
-  "number": "6.5.15",
+  "number": "6.5.16",
   "title": "Integral of <span class=\"process-math\">\\(\\tan^3{x} \\sec^2{x}\\)<\/span>.",
   "body": " Integral of  Evaluate .   Again, the derivative of is , so will work well. Then, . Then,    "
 },
@@ -2813,7 +3065,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-products-tan-sec-14",
   "type": "Example",
-  "number": "6.5.16",
+  "number": "6.5.17",
   "title": "Tangent Cubed.",
   "body": " Tangent Cubed  Evaluate .   This also requires a bit of a trick. Separate out , to leave , and use the Pythagorean identity to rewrite in terms of secant,   For the 1st integral, we can use substitution with , so that . For the 2nd integral, this is the Integral of Tangent , which is . Then,   Putting it all together,    "
 },
@@ -2822,7 +3074,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-products-tan-sec-15",
   "type": "Example",
-  "number": "6.5.17",
+  "number": "6.5.18",
   "title": "Tangent 4th Power.",
   "body": " Tangent 4th Power  Evaluate .   This is similar to , because we can convert to , and then use the Pythagorean identity to rewrite one of the in terms of secant,   Then, splitting the integral,   For the 2nd integral, we have seen it before, as this is the Integral of Tangent Squared,   For the first integral, we can use substitution, with , so that . Then,   Therefore,    "
 },
@@ -2831,7 +3083,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-products-tan-sec-16",
   "type": "Example",
-  "number": "6.5.18",
+  "number": "6.5.19",
   "title": "Integral of <span class=\"process-math\">\\(\\tan^3{x} \\sec^4{x}\\)<\/span>.",
   "body": " Integral of  Evaluate .   First, like before, separate off , because it is the derivative of , to prepare for the substitution ,   Then, convert the remaining to tangent, using the identity ,   Then,   Then,    "
 },
@@ -2840,7 +3092,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-products-tan-sec-18",
   "type": "Example",
-  "number": "6.5.19",
+  "number": "6.5.20",
   "title": "Integral of <span class=\"process-math\">\\(\\tan{x} \\sec^3{x}\\)<\/span>.",
   "body": " Integral of  Evaluate .   Here, the exponent of secant is 3 which is odd, so we can't use the previous technique. This is because if we separate off , then,   We'll have only 1 factor of secant left, which we can't convert to tangent using the Pythagorean identity.  However, it turns out we can use the derivative of instead, which is . Separate off to prepare for the substitution ,   Then,   Then,    "
 },
@@ -2849,7 +3101,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-products-tan-sec-19",
   "type": "Example",
-  "number": "6.5.20",
+  "number": "6.5.21",
   "title": "Integral of <span class=\"process-math\">\\(\\tan^3{x} \\sec^3{x}\\)<\/span>.",
   "body": " Integral of  Evaluate .   The exponent of secant is 3 which is odd, so like the previous example, we can separate off ,   Then, convert the remaining to secant, using the identity ,   Then,   Then,    "
 },
@@ -2858,7 +3110,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-products-tan-sec-21",
   "type": "Checkpoint",
-  "number": "6.5.21",
+  "number": "6.5.22",
   "title": "Integral of <span class=\"process-math\">\\(\\tan^5{x} \\sec^5{x}\\)<\/span>.",
   "body": " Integral of   Split off , and convert the rest to secant using .   "
 },
@@ -2867,7 +3119,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#thm-trig-integrals-tan-sec",
   "type": "Theorem",
-  "number": "6.5.22",
+  "number": "6.5.23",
   "title": "Integrals of Products of Tangents and Secants.",
   "body": " Integrals of Products of Tangents and Secants   For an integral of the form :   If is even (and is anything), then split off , convert the remaining even power to tangent using , and let .  If is odd and is odd, then split off , convert the remaining even power to secant using , and let .  If is odd and is even, then the integral is more complicated, and there isn't a simple one-step substitution.    "
 },
@@ -2876,7 +3128,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-products-tan-sec-25",
   "type": "Exercise Group",
-  "number": "6.5.2",
+  "number": "6.5.24",
   "title": "Evaluate Each Integral.",
   "body": " Evaluate Each Integral  Evaluate each integral.  Split off , and let .  Split off , and let .  Split off , and expand .  Split off , and let .  Split off , and convert the rest to secant using .  Split off , and let .  Let , so .  "
 },
@@ -2885,7 +3137,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-trig-integrals-examples-2-2",
   "type": "Exercise Group",
-  "number": "6.5.3",
+  "number": "6.5.25",
   "title": "★ Evaluate Each Integral.",
   "body": " ★ Evaluate Each Integral  Evaluate each integral.   Separate off , let .   Separate off , let .  Separate off , let .  Separate off , let .   Separate off , let .  Separate off , let .      "
 },
@@ -2894,7 +3146,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-trig-integrals-examples-2-3",
   "type": "Exercise Group",
-  "number": "6.5.4",
+  "number": "6.5.26",
   "title": "★ Definite Integrals.",
   "body": " ★ Definite Integrals  Evaluate each definite integral.       Separate off , let .  Separate off , let .  "
 },
@@ -2903,7 +3155,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-trig-integrals-examples-2-4",
   "type": "Exercise Group",
-  "number": "6.5.5",
+  "number": "6.5.27",
   "title": "★★ Evaluate Each Integral.",
   "body": " ★★ Evaluate Each Integral  Evaluate each integral.               Rewrite as , then use .  "
 },
@@ -2912,7 +3164,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-trig-integrals-examples-2-5",
   "type": "Exercise Group",
-  "number": "6.5.6",
+  "number": "6.5.28",
   "title": "★★ Powers and Products of Sine and Cosine (Definite Integrals).",
   "body": " ★★ Powers and Products of Sine and Cosine (Definite Integrals)  Evaluate each integral.          "
 },
@@ -2921,7 +3173,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-trig-integrals-examples-2-6",
   "type": "Exercise Group",
-  "number": "6.5.7",
+  "number": "6.5.29",
   "title": "★★ Powers and Products of Tangent and Secant.",
   "body": " ★★ Powers and Products of Tangent and Secant  Evaluate each integral.                     "
 },
@@ -2930,7 +3182,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-trig-integrals-examples-2-7",
   "type": "Exercise Group",
-  "number": "6.5.8",
+  "number": "6.5.30",
   "title": "★★ Powers and Products of Cotangent and Cosecant.",
   "body": " ★★ Powers and Products of Cotangent and Cosecant  Evaluate each integral.  Use to convert the even power of cotangent to cosecant, and then use .          "
 },
@@ -2939,7 +3191,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-trig-integrals-examples-2-8",
   "type": "Exercise Group",
-  "number": "6.5.9",
+  "number": "6.5.31",
   "title": "★★ Tangent, Secant, Cotangent, and Cosecant (Definite Integrals).",
   "body": " ★★ Tangent, Secant, Cotangent, and Cosecant (Definite Integrals)  Evaluate each integral.  Separate off , let .   Separate off , let .  Separate off , let .  Rewrite (tricky!), then use , so .   Split the integral as , or factor to get , then use .  Write , then split into .  Write , then use .  The integrand is even, so can use , and write .  Use , so , and rewrite as .  "
 },
@@ -2948,7 +3200,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-trig-integrals-examples-2-9",
   "type": "Exercise Group",
-  "number": "6.5.10",
+  "number": "6.5.32",
   "title": "★★★ Mixed and Challenging Integrals.",
   "body": " ★★★ Mixed and Challenging Integrals  Evaluate each integral.  , leads to .  Use , leads to .  Use , leads to .  Rewrite in terms of sine and cosine, leads to .  Rewrite in terms of sine and cosine, leads to , then use .  Rewrite as , then use .  Use , then let , leads to .    using two methods:   Using .  Using .    (a) . (b) , so write the integrand as .  (a) . (b) .   Use , so .  Rewrite in terms of sine and cosine, leads to , then use .  Rewrite as , then let .  Rewrite in terms of sine and cosine, leads to .  Split the fraction, leads to , then use the power-reducing formula for , and use for the 2nd integral.  Use , then write .  "
 },
@@ -2957,7 +3209,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-trig-integrals-examples-2-10",
   "type": "Exercise Group",
-  "number": "6.5.11",
+  "number": "6.5.33",
   "title": "★★★★ Advanced (Multiple Techniques Required).",
   "body": " ★★★★ Advanced (Multiple Techniques Required)  Evaluate each integral.  Use the formula , then evaluate from to .  Use , so , then apply the formula for .  Use , then integrate , using integration by parts on the second integral.  First rewrite and integrate using , then use integration by parts with and .  "
 },
@@ -2966,7 +3218,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-trig-integrals-advanced-3",
   "type": "Example",
-  "number": "6.5.23",
+  "number": "6.5.34",
   "title": "Secant 3rd Power.",
   "body": " Secant 3rd Power  Evaluate .   This is more tricky. It turns out that one way is to use integration by parts, by splitting the integral as,   Then,        Then,   The original integral appears on the right-hand side. Then, combining them together,   For , recall that . Putting it all together,   A very interesting pattern is that on the right-hand side, there is which is the derivative of , and which is the integral of . In other words, the integral of secant cubed is the average of the derivative and integral of secant.   "
 },
@@ -2975,7 +3227,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-trig-integrals-advanced-4",
   "type": "Example",
-  "number": "6.5.24",
+  "number": "6.5.35",
   "title": "Integral of <span class=\"process-math\">\\(\\tan^2{x} \\sec{x}\\)<\/span>.",
   "body": " Integral of  Evaluate .   Here, the exponent of secant is 1 which is odd, and the exponent of tangent is 2 which is even, so this is the case where there isn't a straightforward technique. It turns out, the trick is to use the identity ,   These are 2 integrals which we have seen before,   For , we can use integration by parts, by splitting the integral as .  For , this is a standard integral, and recall that .     "
 },
@@ -2984,7 +3236,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-trigonometric-integrals.html#subsec-trig-integrals-advanced-5",
   "type": "Exercise Group",
-  "number": "6.5.12",
+  "number": "6.5.36",
   "title": "Evaluate Each Integral.",
   "body": " Evaluate Each Integral  Evaluate each integral.  Use , and split the integral as . Use integration by parts on , which will result in the same integral appearing . Solve for the integral.  Use , expand, and integrate using the reduction formulas for odd powers of secant.  "
 },
@@ -3218,7 +3470,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-nth-term-test.html#subsec-nth-term-examples-2",
   "type": "Exercise Group",
-  "number": "7.1.1",
+  "number": "7.1.12",
   "title": "nth Term Test (★).",
   "body": " nth Term Test (★)  Use the th term test to determine if each series diverges, or if the test is inconclusive.  Diverges, because  Diverges, because  Diverges, because  Diverges, because  Inconclusive, because  Diverges, because  Diverges, because  Diverges, because  Diverges, because  Diverges, because  "
 },
@@ -3227,7 +3479,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-nth-term-test.html#subsec-nth-term-examples-3",
   "type": "Exercise Group",
-  "number": "7.1.2",
+  "number": "7.1.13",
   "title": "nth Term Test (★★).",
   "body": " nth Term Test (★★)  Use the th term test to determine if each series diverges, or if the test is inconclusive.  Diverges, because  Diverges, because  Diverges, because  Diverges, because  Diverges, because  Diverges, because  Diverges, because  Diverges, because  Diverges, because  Inconclusive, because  Diverges, because  Diverges, because  "
 },
@@ -3236,7 +3488,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-nth-term-test.html#subsec-nth-term-examples-4",
   "type": "Exercise Group",
-  "number": "7.1.3",
+  "number": "7.1.14",
   "title": "nth Term Test (★★★).",
   "body": " nth Term Test (★★★)  Use the th term test to determine if each series diverges, or if the test is inconclusive.  Diverges, because  Diverges, because  Inconclusive, because  Rewrite as and use . Diverges, because  Rewrite as and use . Diverges, because  Recall that . Diverges, because  "
 },
@@ -3245,7 +3497,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-nth-term-test.html#subsec-nth-term-advanced-2",
   "type": "Exercise Group",
-  "number": "7.1.4",
+  "number": "7.1.15",
   "title": "Advanced Examples (★★★★).",
   "body": " Advanced Examples (★★★★)  Use the th term test to determine if each series diverges, or if the test is inconclusive.  Rewrite as and use , or rewrite as and use . Diverges, because  Diverges  Rewrite as and use . Diverges, because  The numerator has factors of , while the denominator has factors decreasing from to 1, so the top grows faster. Or, rewrite as and notice every factor is at least 1, so the terms do not approach 0. Diverges, because  "
 },
@@ -3326,7 +3578,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-telescoping-series.html#subsec-telescoping-examples-2",
   "type": "Exercise Group",
-  "number": "7.2.1",
+  "number": "7.2.7",
   "title": "Telescoping Series (★).",
   "body": " Telescoping Series (★)  Find the sum of each telescoping series, or show that it diverges.      Diverges to   Partial fractions, .  Partial fractions, .  Partial fractions, .  Partial fractions, .  Partial fractions, .  Partial fractions, .  "
 },
@@ -3335,7 +3587,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-telescoping-series.html#subsec-telescoping-examples-3",
   "type": "Exercise Group",
-  "number": "7.2.2",
+  "number": "7.2.8",
   "title": "Telescoping Series (★).",
   "body": " Telescoping Series (★)  Find the sum of each telescoping series, or show that it diverges.  Partial fractions, ,  Partial fractions, ,  Partial fractions, ,  Partial fractions, ,  "
 },
@@ -3344,7 +3596,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-telescoping-series.html#subsec-telescoping-examples-4",
   "type": "Exercise Group",
-  "number": "7.2.3",
+  "number": "7.2.9",
   "title": "Partial Fractions (★★).",
   "body": " Partial Fractions (★★)  Find the sum of each telescoping series, or show that it diverges.  Partial fractions, .  Partial fractions, .  Partial fractions, .  Partial fractions, .  "
 },
@@ -3353,7 +3605,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-telescoping-series.html#subsec-telescoping-examples-5",
   "type": "Exercise Group",
-  "number": "7.2.4",
+  "number": "7.2.10",
   "title": "Partial Fractions (★★).",
   "body": " Partial Fractions (★★)  Find the sum of each telescoping series using partial fractions.  Partial fractions,  Partial fractions, .  Partial fractions, .  Partial fractions, .  Partial fractions, .  Partial fractions, .  Partial fractions, .  "
 },
@@ -3362,7 +3614,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-telescoping-series.html#subsec-telescoping-examples-6",
   "type": "Exercise Group",
-  "number": "7.2.5",
+  "number": "7.2.11",
   "title": "Mixed Telescoping (★★).",
   "body": " Mixed Telescoping (★★)  Find the sum of each telescoping series, or show that it diverges.    Diverges to   Log property, Diverges to   Diverges to    "
 },
@@ -3371,7 +3623,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-telescoping-series.html#subsec-telescoping-examples-7",
   "type": "Exercise Group",
-  "number": "7.2.6",
+  "number": "7.2.12",
   "title": "Mixed Telescoping (★★★).",
   "body": " Mixed Telescoping (★★★)  Find the sum of each telescoping series, or show that it diverges.  Partial fractions, .   Diverges  Partial fractions, .     "
 },
@@ -3380,7 +3632,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-telescoping-series.html#subsec-telescoping-advanced-2",
   "type": "Exercise Group",
-  "number": "7.2.7",
+  "number": "7.2.13",
   "title": "Advanced Telescoping (★★★).",
   "body": " Advanced Telescoping (★★★)  Find the sum of each telescoping series, or show that it diverges.  Partial fractions, .  Partial fractions, .  Log property, Diverges to  Partial fractions, ,  "
 },
@@ -3389,7 +3641,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-telescoping-series.html#subsec-telescoping-advanced-3",
   "type": "Exercise Group",
-  "number": "7.2.8",
+  "number": "7.2.14",
   "title": "Special Functions (★★★).",
   "body": " Special Functions (★★★)  Find the sum of each telescoping series, or show that it diverges.    Simplify, .  Log product.  "
 },
@@ -3398,7 +3650,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-telescoping-series.html#subsec-telescoping-advanced-4",
   "type": "Exercise Group",
-  "number": "7.2.9",
+  "number": "7.2.15",
   "title": "Parametric Series (★★★).",
   "body": " Parametric Series (★★★)  Find the sum of each telescoping series involving parameters.  , where is a positive integer Partial fractions.  , where is a positive integer Partial fractions.  "
 },
@@ -4946,7 +5198,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-examples-3",
   "type": "Exercise Group",
-  "number": "10.1.1",
+  "number": "10.1.9",
   "title": "Line Integrals Along Given Paths (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " Line Integrals Along Given Paths ( )  Evaluate the line integral along the given path .  , ,  , where is the quarter-circle ,  , ,  , where is the line segment ,  , where is the unit circle ,  , where is the line segment ,  , where is the curve ,  , where is the curve ,  , where is the curve ,  , ,  , ,  , where is the curve , , for  Find the line integral of along the curve ,  "
 },
@@ -4955,7 +5207,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-examples-4",
   "type": "Exercise Group",
-  "number": "10.1.2",
+  "number": "10.1.10",
   "title": "Line Integrals in 3D (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Line Integrals in 3D ( )  Evaluate each line integral along the given path .  , ,  , ,  , where is the helix ,  , where is the circle ,  , where is the line segment from to  , where is parametrized by ,  , where is the straight-line segment , , , from to  , where is the straight-line segment , , , from to  along the curve ,  along the curve ,  over the straight-line segment from to  over the curve ,  , where is parametrized by ,  , ,  , ,  , where is the curve ,  , where is the semicircle ,  , where is parametrized by ,  "
 },
@@ -4964,7 +5216,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-examples-5",
   "type": "Checkpoint",
-  "number": "10.1.9",
+  "number": "10.1.11",
   "title": "Two Paths for <span class=\"process-math\">\\(\\int_C x\\,ds\\)<\/span> (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " Two Paths for ( )  Evaluate , where is  the straight-line segment , , from to  the parabolic curve , , from to  "
 },
@@ -4973,7 +5225,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-examples-6",
   "type": "Exercise Group",
-  "number": "10.1.3",
+  "number": "10.1.12",
   "title": "Line Integrals on Various Curves (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Line Integrals on Various Curves ( )  Evaluate each line integral, where is the given curve.  , where is the line segment from the origin to  , is the right half of the circle  , is the line segment from to  , is the arc of the curve from to  , where is the circle of radius 4 centered at  , where is the portion of the ellipse in the first quadrant, oriented counterclockwise  "
 },
@@ -4982,7 +5234,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-examples-7",
   "type": "Exercise Group",
-  "number": "10.1.4",
+  "number": "10.1.13",
   "title": "Integrating Functions Over Curves (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Integrating Functions Over Curves ( )  Integrate over the given curve .  , ,  , from to  , in the first quadrant from to  , in the first quadrant from to  Find the line integral of along the curve ,  "
 },
@@ -4991,7 +5243,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-examples-8",
   "type": "Checkpoint",
-  "number": "10.1.10",
+  "number": "10.1.14",
   "title": "Two Paths for <span class=\"process-math\">\\(\\int_C \\sqrt{x+2y}\\,ds\\)<\/span> (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Two Paths for ( )  Evaluate , where is  the straight-line segment , , from to  , where is the line segment from to and is the line segment from to  "
 },
@@ -5000,7 +5252,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-examples-9",
   "type": "Exercise Group",
-  "number": "10.1.5",
+  "number": "10.1.15",
   "title": "Scalar Line Integrals (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Scalar Line Integrals ( )  Evaluate each scalar line integral.  , where is the line segment from to  , where is the line segment from to  , where is the curve ,  , where is the line segment from to followed by the line segment from to  , where is the line segment from to  , where is the line segment from to followed by the line segment from to  , is the line segment from to  , is the line segment from to  "
 },
@@ -5009,7 +5261,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-examples-10",
   "type": "Exercise Group",
-  "number": "10.1.6",
+  "number": "10.1.16",
   "title": "<span class=\"process-math\">\\(\\int_C (x^2+y^2)\\,ds\\)<\/span> for Various Paths (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " for Various Paths ( )  Evaluate for each path .  : line segment from to ,  : line segment from to ,  : counterclockwise around the circle from to ,  : counterclockwise around the circle from to ,  "
 },
@@ -5018,7 +5270,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-examples-11",
   "type": "Exercise Group",
-  "number": "10.1.7",
+  "number": "10.1.17",
   "title": "<span class=\"process-math\">\\(\\int_C \\brac{2x+3\\sqrt{y}}\\,ds\\)<\/span> for Various Paths (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " for Various Paths ( )  Evaluate for each path .  : line segments from to and to , ; ,  : line segments from to and to , ; ,  : counterclockwise around the triangle with vertices , , and , ; , ; ,  : counterclockwise around the square with vertices , , , and , ; , ; , ; ,  "
 },
@@ -5027,7 +5279,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-examples-12",
   "type": "Checkpoint",
-  "number": "10.1.11",
+  "number": "10.1.18",
   "title": "Triangular Path in 3D (<span class=\"process-math\">\\(\\star\\star\\star\\)<\/span>).",
   "body": " Triangular Path in 3D ( )   Evaluate for the path shown in the figure.      Use the three line segments , , ; , ; , .   "
 },
@@ -5036,7 +5288,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-examples-13",
   "type": "Checkpoint",
-  "number": "10.1.12",
+  "number": "10.1.19",
   "title": "Triangular Path in 3D, Part 2 (<span class=\"process-math\">\\(\\star\\star\\star\\)<\/span>).",
   "body": " Triangular Path in 3D, Part 2 ( )   Evaluate for the path shown in the figure.      Use the three line segments , , ; , ; , .   "
 },
@@ -5045,7 +5297,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-examples-14",
   "type": "Checkpoint",
-  "number": "10.1.13",
+  "number": "10.1.20",
   "title": "Piecewise Path <span class=\"process-math\">\\(C_1 \\cup C_2\\)<\/span> (<span class=\"process-math\">\\(\\star\\star\\star\\)<\/span>).",
   "body": " Piecewise Path ( )   Integrate over the path followed by from to , where , , and , .      Use .   "
 },
@@ -5054,7 +5306,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-examples-15",
   "type": "Checkpoint",
-  "number": "10.1.14",
+  "number": "10.1.21",
   "title": "Piecewise Path <span class=\"process-math\">\\(C_1 \\cup C_2 \\cup C_3\\)<\/span> (<span class=\"process-math\">\\(\\star\\star\\star\\)<\/span>).",
   "body": " Piecewise Path ( )   Integrate over the path followed by followed by from to , where , , , , and , .      Use .   "
 },
@@ -5063,7 +5315,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-examples-16",
   "type": "Checkpoint",
-  "number": "10.1.15",
+  "number": "10.1.22",
   "title": "Closed Curve with Parabola and Line (<span class=\"process-math\">\\(\\star\\star\\star\\)<\/span>).",
   "body": " Closed Curve with Parabola and Line ( )   Evaluate , where is given in the accompanying figure.      Add the integrals over the line segment and the parabola .   "
 },
@@ -5072,7 +5324,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-advanced-2",
   "type": "Checkpoint",
-  "number": "10.1.16",
+  "number": "10.1.23",
   "title": "Integral Over a Diagonal Line (<span class=\"process-math\">\\(\\star\\star\\star\\)<\/span>).",
   "body": " Integral Over a Diagonal Line ( )  Integrate over the path ,   "
 },
@@ -5081,7 +5333,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-advanced-3",
   "type": "Checkpoint",
-  "number": "10.1.17",
+  "number": "10.1.24",
   "title": "Integral Over a Circle in the <span class=\"process-math\">\\(yz\\)<\/span>-Plane (<span class=\"process-math\">\\(\\star\\star\\star\\)<\/span>).",
   "body": " Integral Over a Circle in the -Plane ( )  Integrate over the circle ,   "
 },
@@ -5090,7 +5342,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-advanced-4",
   "type": "Checkpoint",
-  "number": "10.1.18",
+  "number": "10.1.25",
   "title": "Integral Over a Square Path (<span class=\"process-math\">\\(\\star\\star\\star\\star\\)<\/span>).",
   "body": " Integral Over a Square Path ( )   Evaluate , where is given in the accompanying figure.      Split the square into its four sides and add the four scalar line integrals.   "
 },
@@ -5099,7 +5351,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-advanced-5",
   "type": "Exercise Group",
-  "number": "10.1.8",
+  "number": "10.1.26",
   "title": "Technology-Assisted Line Integrals (<span class=\"process-math\">\\(\\star\\star\\star\\star\\)<\/span>).",
   "body": " Technology-Assisted Line Integrals ( )  Evaluate each line integral with respect to arc length, using technology.  , where has parametric equations , , ,  , where has parametric equations , , ,  , where has parametric equations , , ,  , where is the curve with parametric equations , , ,  "
 },
@@ -5108,7 +5360,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-applications-2",
   "type": "Exercise Group",
-  "number": "10.1.9",
+  "number": "10.1.27",
   "title": "Mass of a Spring.",
   "body": " Mass of a Spring  Find the total mass of a spring with density in the shape of the circular helix , .    "
 },
@@ -5117,7 +5369,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-applications-3",
   "type": "Checkpoint",
-  "number": "10.1.19",
+  "number": "10.1.28",
   "title": "Mass of a Helix Spring.",
   "body": " Mass of a Helix Spring  Find the total mass of a spring in the shape of the helix , , with density   "
 },
@@ -5126,7 +5378,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-applications-4",
   "type": "Exercise Group",
-  "number": "10.1.10",
+  "number": "10.1.29",
   "title": "Mass of a Wire.",
   "body": " Mass of a Wire  Find the total mass of the wire with density whose shape is modeled by .  , ,  , ,  , , ( )  , , ( )  , ,  "
 },
@@ -5135,7 +5387,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-applications-5",
   "type": "Exercise Group",
-  "number": "10.1.11",
+  "number": "10.1.30",
   "title": "Mass and Center of Mass.",
   "body": " Mass and Center of Mass  Find the mass and center of mass of each wire.  A thin wire is bent into the shape of a semicircle , . If the linear density is a constant , find the mass and center of mass of the wire , center of mass  A thin wire has the shape of the first-quadrant part of the circle with center at the origin and radius . If the density function is , find the mass and center of mass of the wire , center of mass  Find the mass and center of mass of a wire in the shape of the helix , , , , if the density at any point is equal to the square of the distance from the origin , center of mass  "
 },
@@ -5144,7 +5396,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-applications-6",
   "type": "Checkpoint",
-  "number": "10.1.20",
+  "number": "10.1.31",
   "title": "Center of Mass Formulas.",
   "body": " Center of Mass Formulas   Write the formulas for the center of mass of a thin wire in the shape of a space curve if the wire has density function , , ,  Find the center of mass of a wire in the shape of the helix , , , , if the density is a constant  "
 },
@@ -5153,7 +5405,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-applications-7",
   "type": "Checkpoint",
-  "number": "10.1.21",
+  "number": "10.1.32",
   "title": "Painting a Circular Fence.",
   "body": " Painting a Circular Fence  The base of a circular fence with radius 10 m is given by , . The height of the fence at position is given by the function , so the height varies from 3 m to 5 m. Suppose that 1 L of paint covers 100 m . Sketch the fence and determine how much paint is required to paint both sides of the fence.  Total area m , so the paint required is L L.  "
 },
@@ -5162,7 +5414,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-applications-8",
   "type": "Checkpoint",
-  "number": "10.1.22",
+  "number": "10.1.33",
   "title": "Area of a Winding Wall.",
   "body": " Area of a Winding Wall  Find the area of one side of the winding wall standing perpendicularly on the curve , , and beneath the curve on the surface   "
 },
@@ -5171,7 +5423,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-applications-9",
   "type": "Checkpoint",
-  "number": "10.1.23",
+  "number": "10.1.34",
   "title": "Area of a Wall.",
   "body": " Area of a Wall  Find the area of one side of the wall standing perpendicularly on the curve , , and beneath the curve on the surface   "
 },
@@ -5180,7 +5432,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-applications-10",
   "type": "Checkpoint",
-  "number": "10.1.24",
+  "number": "10.1.35",
   "title": "Mass of a Wire (1).",
   "body": " Mass of a Wire (1)  Find the mass of a wire that lies along the curve , , if the density is   "
 },
@@ -5189,7 +5441,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-applications-11",
   "type": "Checkpoint",
-  "number": "10.1.25",
+  "number": "10.1.36",
   "title": "Mass of a Wire (2).",
   "body": " Mass of a Wire (2)  Find the mass of a thin wire lying along the curve , , if the density is   "
 },
@@ -5198,7 +5450,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-applications-12",
   "type": "Checkpoint",
-  "number": "10.1.26",
+  "number": "10.1.37",
   "title": "Mass of a Wire (3).",
   "body": " Mass of a Wire (3)  Find the mass of the same wire if the density is   "
 },
@@ -5207,7 +5459,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-applications-13",
   "type": "Checkpoint",
-  "number": "10.1.27",
+  "number": "10.1.38",
   "title": "Center of Mass of a Wire.",
   "body": " Center of Mass of a Wire   A wire of density lies along the curve , . Find its center of mass. Then sketch the curve and center of mass together.      Here , , , and .  The center of mass is .  "
 },
@@ -5216,7 +5468,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-applications-14",
   "type": "Checkpoint",
-  "number": "10.1.28",
+  "number": "10.1.39",
   "title": "Center of Mass with Variable Density.",
   "body": " Center of Mass with Variable Density  Find the center of mass of a thin wire lying along the curve , , if the density is  Since , we get .   "
 },
@@ -5225,7 +5477,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-line-integrals.html#subsec-line-integrals-applications-15",
   "type": "Checkpoint",
-  "number": "10.1.29",
+  "number": "10.1.40",
   "title": "Line Integral with <span class=\"process-math\">\\(dx\\)<\/span> and <span class=\"process-math\">\\(dy\\)<\/span>.",
   "body": " Line Integral with and  Evaluate , where is the parabola from the origin to   "
 }
