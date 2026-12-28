@@ -8,8 +8,9 @@
     <example>
       <title>Motivational Example for Limits</title>
       <p>Consider the function <m>f(x)=\frac{x^2-9}{x-3}</m>. At <m>x=3</m>, the function isn't defined (because the denominator is 0).</p>
-      <p>However, when <m>x</m> is near 3, consider what the <m>y</m>-values are. <url href="https://www.desmos.com/calculator/sbhehewbsy">Graph of <m>f(x)=\frac{x^2-9}{x-3}</m></url>. Observe that the <m>y</m>-values are near 6. Therefore, we say that the <em>limit</em> of <m>\frac{x^2-9}{x-3}</m> as <m>x</m> approaches 3 is 6. Or, in symbols, we write,
-      <md>\lim_{x \to 3} \frac{x^2-9}{x-3} = 6</md></p>
+      <p>However, when <m>x</m> is near 3, consider what the <m>y</m>-values are. <url href="https://www.desmos.com/calculator/sbhehewbsy">Graph of <m>f(x)=\frac{x^2-9}{x-3}</m></url>. Observe that the <m>y</m>-values are near 6. In some sense, <em>if</em> the function were to be defined at <m>x=3</m>, it <em>should be</em> 6. To describe this, we say that the <em>limit</em> of <m>\frac{x^2-9}{x-3}</m> as <m>x</m> approaches 3 is 6. Or, in symbols, we write,
+      <md>\lim_{x \to 3} \frac{x^2-9}{x-3} = 6</md>
+      Graphically,</p>
       <image xml:id="img-limit-motivation" width="60%">
         <shortdescription>Line y = f(x) with a hole at the point (3, 6). Arrows from both sides point toward the hole, over a gray strip at x = 3.</shortdescription>
         <latex-image>
@@ -27,8 +28,11 @@
           \end{tikzpicture}
         </latex-image>
       </image>
+      <p>There is a <q>hole</q> in the graph at <m>x=3</m>, where there is no <m>y</m>-value, but for <m>x</m>-values approaching 3, the <m>y</m>-values approach 6.</p>
     </example>
-    <p>Recall that we can <em>evaluate</em> a function <m>f(x)</m> at an <m>x</m>-value, by plugging that <m>x</m> value into the function, and calculating the result, which gives the <m>y</m>-value of the function. On the other hand, limits are used to describe the <m>y</m>-value of a function <m>f</m> <em>near</em> (or <em>around</em>) the <m>x</m>-value, rather than the <m>y</m>-value <em>exactly</em> at the <m>x</m>-value. This is especially important for functions that are undefined at that <m>x</m> value.</p>
+    <p>Recall that we can <em>evaluate</em> a function <m>f(x)</m> at an <m>x</m>-value, by plugging that <m>x</m> value into the function, and calculating the result, which gives the <m>y</m>-value of the function.</p>
+    <p>On the other hand, limits are used to describe the <m>y</m>-value of a function <m>f</m> <em>near</em> (or <em>around</em>) the <m>x</m>-value, rather than the <m>y</m>-value <em>exactly</em> at the <m>x</m>-value.</p>
+    <p>This is especially important for functions that are undefined at that <m>x</m> value.</p>
   </introduction>
 
   <subsection xml:id="subsec-intro-limits-numerically">
@@ -37,7 +41,8 @@
     <p>The first and most basic way to find a limit is to plug in <m>x</m> values near the value that <m>x</m> is approaching, and see what the output values are approaching.</p>
     <example>
       <title>A Limit from a Table of Values</title>
-      <p>Consider the function <m>f(x) = \frac{\sqrt{x}-1}{x-1}</m>. Again, this function isn't defined at <m>x=1</m>, however, we want to know what happens to <m>f(x)</m> as <m>x</m> approaches 1. We can use a table of values, and plug in <m>x</m> values that are near 1, but not equal to 1. For example, we can use <m>x = 0.9, 0.99, 0.999, 1.001, 1.01, 1.1</m>.</p>
+      <p>Consider the function <m>f(x) = \frac{\sqrt{x}-1}{x-1}</m>. This function isn't defined at <m>x=1</m>, however, we want to know what happens to <m>f(x)</m> as <m>x</m> approaches 1.</p>
+      <p>We can use a table of values, and plug in <m>x</m> values that are near 1, but not equal to 1. For example, we can use <m>x = 0.9, 0.99, 0.999, 1.001, 1.01, 1.1</m>.</p>
       <tabular halign="center">
         <col right="minor"/>
         <col/>
@@ -70,7 +75,7 @@
           <cell><m>0.488088</m></cell>
         </row>
       </tabular>
-      <p>Observe that the output values get closer and closer to 0.5. Therefore, we can say that the limit of <m>f(x)</m> as <m>x</m> approaches 1 is 0.5, or,
+      <p>Observe that the output values get closer and closer to 0.5. Therefore, we can say that the <em>limit</em> of <m>f(x)</m> as <m>x</m> approaches 1 is 0.5, or,
       <md>\lim_{x \to 1} \frac{\sqrt{x}-1}{x-1} = 0.5</md></p>
     </example>
     <example>
@@ -313,6 +318,42 @@
         <p><q><m>a-</m></q> means <q><m>a</m> minus a little bit</q></p>
       </li>
     </ul>
+    <p>For example,</p>
+    <ul>
+      <li>
+        <p><m>x\to3^-</m> reads <q><m>x</m> approaches 3 from the left.</q> For example, <m>2.5</m>, <m>2.9</m>, <m>2.99</m>, <m>2.999</m>, <m>\ldots</m></p>
+      </li>
+      <li>
+        <p><m>x\to3^+</m> reads <q><m>x</m> approaches 3 from the right.</q> For example, <m>3.5</m>, <m>3.1</m>, <m>3.01</m>, <m>3.001</m>, <m>\ldots</m></p>
+      </li>
+      <li>
+        <p><m>x\to-2^-</m> reads <q><m>x</m> approaches <m>-2</m> from the left.</q> For example, <m>-2.1</m>, <m>-2.01</m>, <m>-2.001</m>, <m>\ldots</m></p>
+      </li>
+      <li>
+        <p><m>x\to-2^+</m> reads <q><m>x</m> approaches <m>-2</m> from the right.</q> For example, <m>-1.9</m>, <m>-1.99</m>, <m>-1.999</m>, <m>\ldots</m></p>
+      </li>
+    </ul>
+    <image xml:id="img-one-sided-approach" width="90%">
+      <shortdescription>Two number lines. On the first, points approach a from the right, labeled x approaches a plus. On the second, points approach a from the left, labeled x approaches a minus.</shortdescription>
+      <latex-image>
+        \begin{tikzpicture}
+            % x -&gt; a+ (from the right)
+            \node at (0,1.45) {\LARGE $x\to a^+$};
+            \draw[&lt;-&gt;,very thick,black!75] (-2.8,0)--(2.8,0) node[right,black] {$x$};
+            \draw[line width=2pt] (0,0.2)--(0,-0.2) node[below] {\LARGE $\boldsymbol{a}$};
+            \foreach \d in {2.2,1.4,0.85,0.48,0.22} \fill[niceblue] (\d,0) circle (2.5pt);
+            \draw[-&gt;,thick,niceblue] (2.2,0.45)--(0.15,0.45);
+            % x -&gt; a- (from the left)
+            \begin{scope}[xshift=7.4cm]
+                \node at (0,1.45) {\LARGE $x\to a^-$};
+                \draw[&lt;-&gt;,very thick,black!75] (-2.8,0)--(2.8,0) node[right,black] {$x$};
+                \draw[line width=2pt] (0,0.2)--(0,-0.2) node[below] {\LARGE $\boldsymbol{a}$};
+                \foreach \d in {2.2,1.4,0.85,0.48,0.22} \fill[niceblue] (-\d,0) circle (2.5pt);
+                \draw[-&gt;,thick,niceblue] (-2.2,0.45)--(-0.15,0.45);
+            \end{scope}
+        \end{tikzpicture}
+      </latex-image>
+    </image>
     <p>Then, the <q>regular</q> limit is sometimes more precisely called a <term>two-sided limit</term>, to contrast it with one-sided limits.</p>
     <remark>
       <p>These definitions are informal or intuitive, because <q>near</q>, <q>very close</q>, <q>arbitrarily close</q>, etc. have not been precisely defined, but they are good enough to start with.</p>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-calculating-limits" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Calculating Limits</title>
+  <title>Finding Limits Algebraically</title>
 
   <introduction>
     <p>We can evaluate limits using algebraic techniques, which is more systematic than using a table of values.</p>
@@ -24,13 +24,15 @@
     <p>In general, for a linear function, you can just plug in the limit point that you're approaching.</p>
     <example xml:id="ex-direct-sub-quadratic">
       <title>Direct Substitution with a Quadratic Function</title>
-      <p>Consider <m>\lim_{x \to 2} (2x^2+x-1)</m>. We know that this function <m>f(x)=2x^2+x-1</m> is a parabola. In a similar way, as <m>x</m> approaches 2, the <m>y</m>-value will approach the function's <m>y</m>-value at <m>x=2</m>, which we can get by just plugging in <m>x=2</m>,
+      <p>Consider
+      <md>\lim_{x \to 2} (2x^2+x-1)</md>
+      We know that this function <m>f(x)=2x^2+x-1</m> is a parabola. In a similar way, as <m>x</m> approaches 2, the <m>y</m>-value will approach the function's <m>y</m>-value at <m>x=2</m>, which we can get by just plugging in <m>x=2</m>,
       <md>
         <mrow>\lim_{x \to 2} (2x^2+x-1) \amp  = 2(2)^2 + 2 - 1</mrow>
         <mrow>\amp  = 9</mrow>
       </md></p>
     </example>
-    <p>In general, if you can plug in the limit point and get a number (as opposed to something where you divide by 0), then that will be the limit value. This works almost always. These functions are <q>nice</q> in that there are no holes, asymptotes, jumps, or anything strange that would make the limits be more challenging to find.</p>
+    <p>In general, if you can plug in the <m>x</m> value of the limit, and get a number (as opposed to something where you divide by 0), then that will be the limit value. This works almost always. These functions are <q>nice</q> in that there are no holes, asymptotes, jumps, or anything strange that would make the limits be more challenging to find.</p>
     <example xml:id="ex-direct-sub-rational">
       <title>Direct Substitution with a Rational Function</title>
       <p>Consider <m>\lim_{x \to -1} \frac{x-1}{x^2+2x}</m>. Again, let's see if we can plug in <m>x=-1</m>,
