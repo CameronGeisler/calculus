@@ -152,7 +152,7 @@ eBookConfig.runestone_version = '8.4.8';
 </ul>
 </li>
 <li class="toc-item toc-section">
-<div class="toc-title-box"><a href="sec-calculating-limits.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Calculating Limits</span></a></div>
+<div class="toc-title-box"><a href="sec-calculating-limits.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Finding Limits Algebraically</span></a></div>
 <ul id="ptx-toc-group-sec-calculating-limits" class="structural toc-item-list">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-calculating-limits.html#subsec-simple-limits" class="internal"><span class="codenumber">1.2.1</span> <span class="title">Simple Limits (Direct Substitution)</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-calculating-limits.html#subsec-indeterminate-form" class="internal"><span class="codenumber">1.2.2</span> <span class="title">Limits in Indeterminate Form</span></a></div></li>
@@ -430,18 +430,25 @@ eBookConfig.runestone_version = '8.4.8';
 <div class="para" id="sec-intro-to-limits-2-2-2">Consider the function <span class="process-math">\(f(x)=\frac{x^2-9}{x-3}\text{.}\)</span> At <span class="process-math">\(x=3\text{,}\)</span> the function isn’t defined (because the denominator is 0).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-intro-to-limits-2-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical" id="sec-intro-to-limits-2-2-3">
-<div class="para">However, when <span class="process-math">\(x\)</span> is near 3, consider what the <span class="process-math">\(y\)</span>-values are. <a class="external" href="https://www.desmos.com/calculator/sbhehewbsy" target="_blank">Graph of <span class="process-math">\(f(x)=\frac{x^2-9}{x-3}\)</span></a>. Observe that the <span class="process-math">\(y\)</span>-values are near 6. Therefore, we say that the <em class="emphasis">limit</em> of <span class="process-math">\(\frac{x^2-9}{x-3}\)</span> as <span class="process-math">\(x\)</span> approaches 3 is 6. Or, in symbols, we write,</div>
-<div class="displaymath process-math" id="sec-intro-to-limits-2-2-3-8">
+<div class="para">However, when <span class="process-math">\(x\)</span> is near 3, consider what the <span class="process-math">\(y\)</span>-values are. <a class="external" href="https://www.desmos.com/calculator/sbhehewbsy" target="_blank">Graph of <span class="process-math">\(f(x)=\frac{x^2-9}{x-3}\)</span></a>. Observe that the <span class="process-math">\(y\)</span>-values are near 6. In some sense, <em class="emphasis">if</em> the function were to be defined at <span class="process-math">\(x=3\text{,}\)</span> it <em class="emphasis">should be</em> 6. To describe this, we say that the <em class="emphasis">limit</em> of <span class="process-math">\(\frac{x^2-9}{x-3}\)</span> as <span class="process-math">\(x\)</span> approaches 3 is 6. Or, in symbols, we write,</div>
+<div class="displaymath process-math" id="sec-intro-to-limits-2-2-3-11">
 \begin{equation*}
 \lim_{x \to 3} \frac{x^2-9}{x-3} = 6
 \end{equation*}
 </div>
+<div class="para">Graphically,</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-intro-to-limits-2-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;"><img src="generated/latex-image/img-limit-motivation.svg" role="img" class="contained" alt="Line y = f(x) with a hole at the point (3, 6). Arrows from both sides point toward the hole, over a gray strip at x = 3."></div>
+<div class="para" id="sec-intro-to-limits-2-2-5">There is a “hole” in the graph at <span class="process-math">\(x=3\text{,}\)</span> where there is no <span class="process-math">\(y\)</span>-value, but for <span class="process-math">\(x\)</span>-values approaching 3, the <span class="process-math">\(y\)</span>-values approach 6.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-intro-to-limits-2-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 <div class="autopermalink" aria-hidden="true" data-description="Example 1.1.1: Motivational Example for Limits"><a tabindex="-1" href="#sec-intro-to-limits-2-2" title="Copy heading and permalink for Example 1.1.1: Motivational Example for Limits" aria-label="Copy heading and permalink for Example 1.1.1: Motivational Example for Limits">🔗</a></div>
 </article></details>
-<div class="para" id="sec-intro-to-limits-2-3">Recall that we can <em class="emphasis">evaluate</em> a function <span class="process-math">\(f(x)\)</span> at an <span class="process-math">\(x\)</span>-value, by plugging that <span class="process-math">\(x\)</span> value into the function, and calculating the result, which gives the <span class="process-math">\(y\)</span>-value of the function. On the other hand, limits are used to describe the <span class="process-math">\(y\)</span>-value of a function <span class="process-math">\(f\)</span> <em class="emphasis">near</em> (or <em class="emphasis">around</em>) the <span class="process-math">\(x\)</span>-value, rather than the <span class="process-math">\(y\)</span>-value <em class="emphasis">exactly</em> at the <span class="process-math">\(x\)</span>-value. This is especially important for functions that are undefined at that <span class="process-math">\(x\)</span> value.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-intro-to-limits-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-intro-to-limits-2-3">Recall that we can <em class="emphasis">evaluate</em> a function <span class="process-math">\(f(x)\)</span> at an <span class="process-math">\(x\)</span>-value, by plugging that <span class="process-math">\(x\)</span> value into the function, and calculating the result, which gives the <span class="process-math">\(y\)</span>-value of the function.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-intro-to-limits-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-intro-to-limits-2-4">On the other hand, limits are used to describe the <span class="process-math">\(y\)</span>-value of a function <span class="process-math">\(f\)</span> <em class="emphasis">near</em> (or <em class="emphasis">around</em>) the <span class="process-math">\(x\)</span>-value, rather than the <span class="process-math">\(y\)</span>-value <em class="emphasis">exactly</em> at the <span class="process-math">\(x\)</span>-value.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-intro-to-limits-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-intro-to-limits-2-5">This is especially important for functions that are undefined at that <span class="process-math">\(x\)</span> value.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-intro-to-limits-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div></section>
 <section class="subsection" id="subsec-intro-limits-numerically">
 <h2 class="heading hide-type">
@@ -453,7 +460,9 @@ eBookConfig.runestone_version = '8.4.8';
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.1.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A Limit from a Table of Values.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="subsec-intro-limits-numerically-3-2">Consider the function <span class="process-math">\(f(x) = \frac{\sqrt{x}-1}{x-1}\text{.}\)</span> Again, this function isn’t defined at <span class="process-math">\(x=1\text{,}\)</span> however, we want to know what happens to <span class="process-math">\(f(x)\)</span> as <span class="process-math">\(x\)</span> approaches 1. We can use a table of values, and plug in <span class="process-math">\(x\)</span> values that are near 1, but not equal to 1. For example, we can use <span class="process-math">\(x = 0.9, 0.99, 0.999, 1.001, 1.01, 1.1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-intro-limits-numerically-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-intro-limits-numerically-3-2">Consider the function <span class="process-math">\(f(x) = \frac{\sqrt{x}-1}{x-1}\text{.}\)</span> This function isn’t defined at <span class="process-math">\(x=1\text{,}\)</span> however, we want to know what happens to <span class="process-math">\(f(x)\)</span> as <span class="process-math">\(x\)</span> approaches 1.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-intro-limits-numerically-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-intro-limits-numerically-3-3">We can use a table of values, and plug in <span class="process-math">\(x\)</span> values that are near 1, but not equal to 1. For example, we can use <span class="process-math">\(x = 0.9, 0.99, 0.999, 1.001, 1.01, 1.1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-intro-limits-numerically-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="tabular-box natural-width"><table class="tabular">
 <tr>
@@ -485,14 +494,14 @@ eBookConfig.runestone_version = '8.4.8';
 <td class="c m b0 r0 l0 t0 lines"><span class="process-math">\(0.488088\)</span></td>
 </tr>
 </table></div>
-<div class="para logical" id="subsec-intro-limits-numerically-3-4">
-<div class="para">Observe that the output values get closer and closer to 0.5. Therefore, we can say that the limit of <span class="process-math">\(f(x)\)</span> as <span class="process-math">\(x\)</span> approaches 1 is 0.5, or,</div>
-<div class="displaymath process-math" id="subsec-intro-limits-numerically-3-4-3">
+<div class="para logical" id="subsec-intro-limits-numerically-3-5">
+<div class="para">Observe that the output values get closer and closer to 0.5. Therefore, we can say that the <em class="emphasis">limit</em> of <span class="process-math">\(f(x)\)</span> as <span class="process-math">\(x\)</span> approaches 1 is 0.5, or,</div>
+<div class="displaymath process-math" id="subsec-intro-limits-numerically-3-5-4">
 \begin{equation*}
 \lim_{x \to 1} \frac{\sqrt{x}-1}{x-1} = 0.5
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-intro-limits-numerically-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-intro-limits-numerically-3-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Example 1.1.2: A Limit from a Table of Values"><a tabindex="-1" href="#subsec-intro-limits-numerically-3" title="Copy heading and permalink for Example 1.1.2: A Limit from a Table of Values" aria-label="Copy heading and permalink for Example 1.1.2: A Limit from a Table of Values">🔗</a></div>
 </article></details>
@@ -786,25 +795,54 @@ eBookConfig.runestone_version = '8.4.8';
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-intro-limits-definition-10-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 </ul>
-<div class="para" id="subsec-intro-limits-definition-11">Then, the “regular” limit is sometimes more precisely called a <dfn class="terminology">two-sided limit</dfn>, to contrast it with one-sided limits.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-intro-limits-definition-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-intro-limits-definition-11">For example,<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-intro-limits-definition-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsec-intro-limits-definition-12" class="remark remark-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<ul class="disc" id="subsec-intro-limits-definition-12">
+<li id="subsec-intro-limits-definition-12-1">
+<div class="para" id="subsec-intro-limits-definition-12-1-1">
+<span class="process-math">\(x\to3^-\)</span> reads “<span class="process-math">\(x\)</span> approaches 3 from the left.” For example, <span class="process-math">\(2.5\text{,}\)</span> <span class="process-math">\(2.9\text{,}\)</span> <span class="process-math">\(2.99\text{,}\)</span> <span class="process-math">\(2.999\text{,}\)</span> <span class="process-math">\(\ldots\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-intro-limits-definition-12-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-intro-limits-definition-12-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-intro-limits-definition-12-2">
+<div class="para" id="subsec-intro-limits-definition-12-2-1">
+<span class="process-math">\(x\to3^+\)</span> reads “<span class="process-math">\(x\)</span> approaches 3 from the right.” For example, <span class="process-math">\(3.5\text{,}\)</span> <span class="process-math">\(3.1\text{,}\)</span> <span class="process-math">\(3.01\text{,}\)</span> <span class="process-math">\(3.001\text{,}\)</span> <span class="process-math">\(\ldots\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-intro-limits-definition-12-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-intro-limits-definition-12-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-intro-limits-definition-12-3">
+<div class="para" id="subsec-intro-limits-definition-12-3-1">
+<span class="process-math">\(x\to-2^-\)</span> reads “<span class="process-math">\(x\)</span> approaches <span class="process-math">\(-2\)</span> from the left.” For example, <span class="process-math">\(-2.1\text{,}\)</span> <span class="process-math">\(-2.01\text{,}\)</span> <span class="process-math">\(-2.001\text{,}\)</span> <span class="process-math">\(\ldots\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-intro-limits-definition-12-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-intro-limits-definition-12-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-intro-limits-definition-12-4">
+<div class="para" id="subsec-intro-limits-definition-12-4-1">
+<span class="process-math">\(x\to-2^+\)</span> reads “<span class="process-math">\(x\)</span> approaches <span class="process-math">\(-2\)</span> from the right.” For example, <span class="process-math">\(-1.9\text{,}\)</span> <span class="process-math">\(-1.99\text{,}\)</span> <span class="process-math">\(-1.999\text{,}\)</span> <span class="process-math">\(\ldots\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-intro-limits-definition-12-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-intro-limits-definition-12-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="image-box" style="width: 90%; margin-left: 5%; margin-right: 5%;"><img src="generated/latex-image/img-one-sided-approach.svg" role="img" class="contained" alt="Two number lines. On the first, points approach a from the right, labeled x approaches a plus. On the second, points approach a from the left, labeled x approaches a minus."></div>
+<div class="para" id="subsec-intro-limits-definition-14">Then, the “regular” limit is sometimes more precisely called a <dfn class="terminology">two-sided limit</dfn>, to contrast it with one-sided limits.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-intro-limits-definition-14" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-intro-limits-definition-15" class="remark remark-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
 <span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.1.10</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3></summary>
 <article class="remark remark-like knowl__content">
-<div class="para" id="subsec-intro-limits-definition-12-1">These definitions are informal or intuitive, because “near”, “very close”, “arbitrarily close”, etc. have not been precisely defined, but they are good enough to start with.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-intro-limits-definition-12-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-intro-limits-definition-15-1">These definitions are informal or intuitive, because “near”, “very close”, “arbitrarily close”, etc. have not been precisely defined, but they are good enough to start with.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-intro-limits-definition-15-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Remark 1.1.10"><a tabindex="-1" href="#subsec-intro-limits-definition-12" title="Copy heading and permalink for Remark 1.1.10" aria-label="Copy heading and permalink for Remark 1.1.10">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 1.1.10"><a tabindex="-1" href="#subsec-intro-limits-definition-15" title="Copy heading and permalink for Remark 1.1.10" aria-label="Copy heading and permalink for Remark 1.1.10">🔗</a></div>
 </article></details>
-<div class="para logical" id="subsec-intro-limits-definition-13">
+<div class="para logical" id="subsec-intro-limits-definition-16">
 <div class="para">With these definitions, we can now describe that a limit exists precisely when the left and right limits are equal.</div>
-<div class="displaymath process-math" id="subsec-intro-limits-definition-13-1">
+<div class="displaymath process-math" id="subsec-intro-limits-definition-16-1">
 \begin{equation*}
 \boxed{\lim_{x \to a} f(x) = L \qquad \text{if and only if} \qquad \lim_{x \to a-} f(x) = L \quad \text{and} \quad \lim_{x \to a+} f(x) = L}
 \end{equation*}
 </div>
 <div class="para">Put another way, if the left limit and right limit are <em class="emphasis">different</em>, then the two-sided limit does not exist.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-intro-limits-definition-13" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-intro-limits-definition-16" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Subsection 1.1.3: Definition of a Limit and One-Sided Limits"><a tabindex="-1" href="#subsec-intro-limits-definition" title="Copy heading and permalink for Subsection 1.1.3: Definition of a Limit and One-Sided Limits" aria-label="Copy heading and permalink for Subsection 1.1.3: Definition of a Limit and One-Sided Limits">🔗</a></div>
 </section>

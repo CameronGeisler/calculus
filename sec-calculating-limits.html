@@ -14,7 +14,7 @@
 <!--******************************************-->
 <head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<title>Calculating Limits</title>
+<title>Finding Limits Algebraically</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
@@ -152,7 +152,7 @@ eBookConfig.runestone_version = '8.4.8';
 </ul>
 </li>
 <li class="toc-item toc-section contains-active">
-<div class="toc-title-box"><a href="sec-calculating-limits.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Calculating Limits</span></a></div>
+<div class="toc-title-box"><a href="sec-calculating-limits.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Finding Limits Algebraically</span></a></div>
 <ul class="structural toc-item-list active" id="ptx-toc-group-sec-calculating-limits">
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-calculating-limits.html#subsec-simple-limits" class="internal"><span class="codenumber">1.2.1</span> <span class="title">Simple Limits (Direct Substitution)</span></a></div></li>
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-calculating-limits.html#subsec-indeterminate-form" class="internal"><span class="codenumber">1.2.2</span> <span class="title">Limits in Indeterminate Form</span></a></div></li>
@@ -418,7 +418,7 @@ eBookConfig.runestone_version = '8.4.8';
 <main class="ptx-main"><div id="ptx-content" class="ptx-content">
 <section class="section" id="sec-calculating-limits">
 <h1 class="heading hide-type">
-<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Calculating Limits</span>
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Finding Limits Algebraically</span>
 </h1>
 <section class="introduction" id="sec-calculating-limits-2">
 <div class="para" id="sec-calculating-limits-2-1">We can evaluate limits using algebraic techniques, which is more systematic than using a table of values.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-calculating-limits-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -457,7 +457,13 @@ eBookConfig.runestone_version = '8.4.8';
 </h3></summary>
 <article class="example example-like knowl__content">
 <div class="para logical" id="ex-direct-sub-quadratic-2">
-<div class="para">Consider <span class="process-math">\(\lim_{x \to 2} (2x^2+x-1)\text{.}\)</span> We know that this function <span class="process-math">\(f(x)=2x^2+x-1\)</span> is a parabola. In a similar way, as <span class="process-math">\(x\)</span> approaches 2, the <span class="process-math">\(y\)</span>-value will approach the function’s <span class="process-math">\(y\)</span>-value at <span class="process-math">\(x=2\text{,}\)</span> which we can get by just plugging in <span class="process-math">\(x=2\text{,}\)</span>
+<div class="para">Consider</div>
+<div class="displaymath process-math" id="ex-direct-sub-quadratic-2-1">
+\begin{equation*}
+\lim_{x \to 2} (2x^2+x-1)
+\end{equation*}
+</div>
+<div class="para">We know that this function <span class="process-math">\(f(x)=2x^2+x-1\)</span> is a parabola. In a similar way, as <span class="process-math">\(x\)</span> approaches 2, the <span class="process-math">\(y\)</span>-value will approach the function’s <span class="process-math">\(y\)</span>-value at <span class="process-math">\(x=2\text{,}\)</span> which we can get by just plugging in <span class="process-math">\(x=2\text{,}\)</span>
 </div>
 <div class="displaymath process-math" id="ex-direct-sub-quadratic-2-8">
 \begin{align*}
@@ -469,7 +475,7 @@ eBookConfig.runestone_version = '8.4.8';
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Example 1.2.2: Direct Substitution with a Quadratic Function"><a tabindex="-1" href="#ex-direct-sub-quadratic" title="Copy heading and permalink for Example 1.2.2: Direct Substitution with a Quadratic Function" aria-label="Copy heading and permalink for Example 1.2.2: Direct Substitution with a Quadratic Function">🔗</a></div>
 </article></details>
-<div class="para" id="subsec-simple-limits-5">In general, if you can plug in the limit point and get a number (as opposed to something where you divide by 0), then that will be the limit value. This works almost always. These functions are “nice” in that there are no holes, asymptotes, jumps, or anything strange that would make the limits be more challenging to find.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-simple-limits-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-simple-limits-5">In general, if you can plug in the <span class="process-math">\(x\)</span> value of the limit, and get a number (as opposed to something where you divide by 0), then that will be the limit value. This works almost always. These functions are “nice” in that there are no holes, asymptotes, jumps, or anything strange that would make the limits be more challenging to find.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-simple-limits-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <details id="ex-direct-sub-rational" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.2.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Direct Substitution with a Rational Function.</span>
@@ -2190,7 +2196,7 @@ f(x) = \begin{cases} 1 \amp  x \gt  0 \\ -1 \amp  x \lt  0 \end{cases}
 <div class="autopermalink" aria-hidden="true" data-description="Task 1.2.19.n"><a tabindex="-1" href="#proj-limits-practice-3-16" title="Copy heading and permalink for Task 1.2.19.n" aria-label="Copy heading and permalink for Task 1.2.19.n">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Exercise Group 1.2.19: Mixed Practice (\star\star\star)"><a tabindex="-1" href="#proj-limits-practice-3" title="Copy heading and permalink for Exercise Group 1.2.19: Mixed Practice (\star\star\star)" aria-label="Copy heading and permalink for Exercise Group 1.2.19: Mixed Practice (\star\star\star)">🔗</a></div>
 </article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 1.2.7: Practice Problems"><a tabindex="-1" href="#subsec-calculating-limits-practice" title="Copy heading and permalink for Subsection 1.2.7: Practice Problems" aria-label="Copy heading and permalink for Subsection 1.2.7: Practice Problems">🔗</a></div>
-</section><div class="autopermalink" aria-hidden="true" data-description="Section 1.2: Calculating Limits"><a tabindex="-1" href="#sec-calculating-limits" title="Copy heading and permalink for Section 1.2: Calculating Limits" aria-label="Copy heading and permalink for Section 1.2: Calculating Limits">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section 1.2: Finding Limits Algebraically"><a tabindex="-1" href="#sec-calculating-limits" title="Copy heading and permalink for Section 1.2: Finding Limits Algebraically" aria-label="Copy heading and permalink for Section 1.2: Finding Limits Algebraically">🔗</a></div>
 </section>
 </div>
 <div id="ptx-content-footer" class="ptx-content-footer">
