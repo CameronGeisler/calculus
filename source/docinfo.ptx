@@ -24,6 +24,8 @@
     \renewcommand{\neg}{\sim}
     \newcommand{\brac}[1]{\left( #1 \right)}
     \newcommand{\eval}[1]{\left. #1 \right|}
+    %% crosses out a smaller term that gets dropped
+    \newcommand{\drop}[1]{\cancel[mathcolor=crimson,data-thickness=.1em,data-padding=.12em]{\color{var(--body-text-color)}#1}}
     
     \newcommand{\Area}[1]{\operatorname{Area}\left( #1 \right)}
 

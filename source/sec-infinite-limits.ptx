@@ -1504,19 +1504,7 @@
       </introduction>
       <task>
         <statement>
-          <p><m>\lim_{x \to 5} \frac{11}{x^2-25}</m></p>
-        </statement>
-        <answer><p>DNE</p></answer>
-      </task>
-      <task>
-        <statement>
           <p><m>\lim_{x \to 1} \frac{2-x}{(x-1)^2}</m></p>
-        </statement>
-        <answer><p><m>\infty</m></p></answer>
-      </task>
-      <task>
-        <statement>
-          <p><m>\lim_{x \to -2^+} \frac{x}{x^2-4}</m></p>
         </statement>
         <answer><p><m>\infty</m></p></answer>
       </task>
@@ -1525,12 +1513,6 @@
           <p><m>\lim_{x \to {\frac{1}{2}}^+} \frac{x}{2x-1}</m></p>
         </statement>
         <answer><p><m>\infty</m></p></answer>
-      </task>
-      <task>
-        <statement>
-          <p><m>\lim_{x \to -3^+} \frac{10}{x^2-x-12}</m></p>
-        </statement>
-        <answer><p><m>-\infty</m></p></answer>
       </task>
       <task>
         <statement>
@@ -1546,37 +1528,7 @@
       </task>
       <task>
         <statement>
-          <p><m>\lim_{x \to 3^-} \frac{x-4}{x^2-3x}</m></p>
-        </statement>
-        <answer><p><m>\infty</m></p></answer>
-      </task>
-      <task>
-        <statement>
-          <p><m>\lim_{x \to 3} \frac{1}{\abs{x-3}}</m></p>
-        </statement>
-        <answer><p><m>\infty</m></p></answer>
-      </task>
-      <task>
-        <statement>
-          <p><m>\lim_{x \to 7^+} \frac{x}{x^2-49}</m></p>
-        </statement>
-        <answer><p><m>\infty</m></p></answer>
-      </task>
-      <task>
-        <statement>
-          <p><m>\lim_{x \to 3^-} \frac{x^2}{x^2-9}</m></p>
-        </statement>
-        <answer><p><m>-\infty</m></p></answer>
-      </task>
-      <task>
-        <statement>
           <p><m>\lim_{x \to 4} \frac{2x}{(x-4)^2}</m></p>
-        </statement>
-        <answer><p><m>\infty</m></p></answer>
-      </task>
-      <task>
-        <statement>
-          <p><m>\lim_{x \to -2^+} \frac{x-1}{x^2-4}</m></p>
         </statement>
         <answer><p><m>\infty</m></p></answer>
       </task>
@@ -1594,27 +1546,87 @@
       </task>
       <task>
         <statement>
-          <p><m>\lim_{x \to 5^-} \frac{x+3}{x^2-4x-5}</m></p>
-        </statement>
-        <answer><p><m>-\infty</m></p></answer>
-      </task>
-      <task>
-        <statement>
           <p><m>\lim_{x \to 2^-} \frac{x^2}{x^2+4}</m></p>
         </statement>
         <answer><p><m>\frac{1}{2}</m></p></answer>
       </task>
       <task>
         <statement>
-          <p><m>\lim_{x \to 5^-} \frac{x^2}{x^2-25}</m></p>
+          <p><m>\lim_{x \to 1} \frac{x+2}{(x-1)^4}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 1^+} \frac{x^2-5x+6}{x-1}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 5} \frac{x-7}{x(x-5)^2}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+    </project>
+    <project xml:id="proj-inf-factoring">
+      <title>Factoring the Denominator (<m>\star\star</m>)</title>
+      <introduction>
+        <p>Evaluate each limit, by factoring the denominator first.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 5} \frac{11}{x^2-25}</m></p>
+        </statement>
+        <answer><p>DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -2^+} \frac{x}{x^2-4}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -3^+} \frac{10}{x^2-x-12}</m></p>
         </statement>
         <answer><p><m>-\infty</m></p></answer>
       </task>
       <task>
         <statement>
-          <p><m>\lim_{x \to 1} \frac{x+2}{(x-1)^4}</m></p>
+          <p><m>\lim_{x \to 3^-} \frac{x-4}{x^2-3x}</m></p>
         </statement>
         <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 7^+} \frac{x}{x^2-49}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 3^-} \frac{x^2}{x^2-9}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -2^+} \frac{x-1}{x^2-4}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 5^-} \frac{x+3}{x^2-4x-5}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 5^-} \frac{x^2}{x^2-25}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
       </task>
       <task>
         <statement>
@@ -1630,21 +1642,9 @@
       </task>
       <task>
         <statement>
-          <p><m>\lim_{x \to 1^+} \frac{x^2-5x+6}{x-1}</m></p>
-        </statement>
-        <answer><p><m>\infty</m></p></answer>
-      </task>
-      <task>
-        <statement>
           <p><m>\lim_{x \to -2^-} \frac{2x^2+1}{x^2+3x+2}</m></p>
         </statement>
         <answer><p><m>\infty</m></p></answer>
-      </task>
-      <task>
-        <statement>
-          <p><m>\lim_{x \to 5} \frac{x-7}{x(x-5)^2}</m></p>
-        </statement>
-        <answer><p><m>-\infty</m></p></answer>
       </task>
       <task>
         <statement>
@@ -1690,12 +1690,6 @@
       </task>
       <task>
         <statement>
-          <p><m>f(x)=\frac{x}{\abs{x-1}}</m>, as <m>x \to 1</m>.</p>
-        </statement>
-        <answer><p><m>\infty</m> (both sides)</p></answer>
-      </task>
-      <task>
-        <statement>
           <p><m>f(x)=\frac{x-4}{x(x+2)}</m>, as <m>x \to -2</m>.</p>
         </statement>
         <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
@@ -1714,12 +1708,6 @@
       </task>
       <task>
         <statement>
-          <p><m>f(x)=2\abs{\frac{x}{x^2-4}}</m>, as <m>x \to -2</m>.</p>
-        </statement>
-        <answer><p><m>\infty</m> (both sides)</p></answer>
-      </task>
-      <task>
-        <statement>
           <p><m>f(x)=\frac{x^2-1}{x^2-x-6}</m>, as <m>x \to 3</m>.</p>
         </statement>
         <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
@@ -1729,32 +1717,6 @@
           <p><m>f(x)=\frac{1}{x^3-1}</m>, as <m>x \to 1</m>.</p>
         </statement>
         <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
-      </task>
-      <task>
-        <statement>
-          <p><m>f(x)=\frac{x^2-11x+30}{x^3-4x^2-3x+18}</m>, as <m>x \to 3</m>.</p>
-        </statement>
-        <hint><p>The denominator factors as <m>(x-3)^2(x+2)</m></p></hint>
-        <answer><p><m>\infty</m> (both sides)</p></answer>
-      </task>
-      <task>
-        <statement>
-          <p><m>f(x)=\frac{x^2+5x-36}{x^3-5x^2+3x+9}</m>, as <m>x \to 3</m>.</p>
-        </statement>
-        <hint><p>The denominator factors as <m>(x-3)^2(x+1)</m></p></hint>
-        <answer><p><m>-\infty</m> (both sides)</p></answer>
-      </task>
-      <task>
-        <statement>
-          <p><m>f(x)=\frac{1}{\sqrt{x(x-2)}}</m>, as <m>x \to 2</m>.</p>
-        </statement>
-        <answer><p>Undefined (left), <m>\infty</m> (right), so DNE</p></answer>
-      </task>
-      <task>
-        <statement>
-          <p><m>f(x)=\frac{x-3}{\sqrt{x^2-5x+4}}</m>, as <m>x \to 1</m>.</p>
-        </statement>
-        <answer><p><m>-\infty</m> (left), undefined (right), so DNE</p></answer>
       </task>
     </project>
     <project xml:id="proj-inf-asymptotes-2">
@@ -1971,36 +1933,6 @@
           <p><m>\lim_{x \to 3^-} \frac{\sqrt{x}}{(x-3)^2}</m></p>
         </statement>
         <answer><p><m>\infty</m></p></answer>
-      </task>
-      <task>
-        <statement>
-          <p><m>\lim_{x \to 9^+} \frac{5-x}{\sqrt{x-9}}</m></p>
-        </statement>
-        <answer><p><m>-\infty</m></p></answer>
-      </task>
-      <task>
-        <statement>
-          <p><m>\lim_{x \to 6^+} \frac{x-7}{\sqrt{x-6}}</m></p>
-        </statement>
-        <answer><p><m>-\infty</m></p></answer>
-      </task>
-      <task>
-        <statement>
-          <p><m>\lim_{x \to 10^+} \frac{x}{\sqrt{x^2-100}}</m></p>
-        </statement>
-        <answer><p><m>\infty</m></p></answer>
-      </task>
-      <task>
-        <statement>
-          <p><m>\lim_{x \to 2^-} \frac{x-1}{\sqrt{(x-3)(x-2)}}</m></p>
-        </statement>
-        <answer><p><m>\infty</m></p></answer>
-      </task>
-      <task>
-        <statement>
-          <p><m>\lim_{x \to 2^-} \frac{1}{\sqrt[3]{x^2-4}}</m></p>
-        </statement>
-        <answer><p><m>-\infty</m></p></answer>
       </task>
       <task>
         <statement>
@@ -2240,27 +2172,124 @@
       </task>
       <task>
         <statement>
-          <p><m>f(x)=\frac{x-5}{x^2+2x-4}</m></p>
-        </statement>
-        <answer><p><m>x=-1-\sqrt{5}</m>: <m>-\infty</m> (left), <m>\infty</m> (right); <m>x=-1+\sqrt{5}</m>: <m>\infty</m> (left), <m>-\infty</m> (right)</p></answer>
-      </task>
-      <task>
-        <statement>
           <p><m>f(x)=\frac{1}{(x+4)^2+1}</m></p>
         </statement>
         <answer><p>None</p></answer>
       </task>
       <task>
         <statement>
-          <p><m>f(x)=\frac{x-2}{x^2-12x+12}</m></p>
-        </statement>
-        <answer><p><m>x=6-2\sqrt{6}</m>: <m>-\infty</m> (left), <m>\infty</m> (right); <m>x=6+2\sqrt{6}</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
-      </task>
-      <task>
-        <statement>
           <p><m>f(x)=\frac{x-2}{x^4+8}</m></p>
         </statement>
         <answer><p>None</p></answer>
+      </task>
+    </project>
+  </subsection>
+
+  <subsection xml:id="subsec-infinite-limits-advanced">
+    <title>Advanced Examples</title>
+
+    <project xml:id="proj-inf-adv-evaluate">
+      <title>Absolute Values and Roots</title>
+      <introduction>
+        <p>Evaluate each limit.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 3} \frac{1}{\abs{x-3}}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 9^+} \frac{5-x}{\sqrt{x-9}}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 6^+} \frac{x-7}{\sqrt{x-6}}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 10^+} \frac{x}{\sqrt{x^2-100}}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 2^-} \frac{x-1}{\sqrt{(x-3)(x-2)}}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 2^-} \frac{1}{\sqrt[3]{x^2-4}}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+    </project>
+    <project xml:id="proj-inf-adv-two-sided">
+      <title>Trickier Left, Right, and Two-Sided Limits</title>
+      <introduction>
+        <p>For each function, find the limit from the left, the limit from the right, and the two-sided limit.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x}{\abs{x-1}}</m>, as <m>x \to 1</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=2\abs{\frac{x}{x^2-4}}</m>, as <m>x \to -2</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2-11x+30}{x^3-4x^2-3x+18}</m>, as <m>x \to 3</m>.</p>
+        </statement>
+        <hint><p>The denominator factors as <m>(x-3)^2(x+2)</m></p></hint>
+        <answer><p><m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2+5x-36}{x^3-5x^2+3x+9}</m>, as <m>x \to 3</m>.</p>
+        </statement>
+        <hint><p>The denominator factors as <m>(x-3)^2(x+1)</m></p></hint>
+        <answer><p><m>-\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{\sqrt{x(x-2)}}</m>, as <m>x \to 2</m>.</p>
+        </statement>
+        <answer><p>Undefined (left), <m>\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x-3}{\sqrt{x^2-5x+4}}</m>, as <m>x \to 1</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), undefined (right), so DNE</p></answer>
+      </task>
+    </project>
+    <project xml:id="proj-inf-adv-asymptotes">
+      <title>Trickier Vertical Asymptotes</title>
+      <introduction>
+        <p>Find the vertical asymptotes of each function, and the limits on each side.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x-5}{x^2+2x-4}</m></p>
+        </statement>
+        <answer><p><m>x=-1-\sqrt{5}</m>: <m>-\infty</m> (left), <m>\infty</m> (right); <m>x=-1+\sqrt{5}</m>: <m>\infty</m> (left), <m>-\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x-2}{x^2-12x+12}</m></p>
+        </statement>
+        <answer><p><m>x=6-2\sqrt{6}</m>: <m>-\infty</m> (left), <m>\infty</m> (right); <m>x=6+2\sqrt{6}</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
       </task>
       <task>
         <statement>

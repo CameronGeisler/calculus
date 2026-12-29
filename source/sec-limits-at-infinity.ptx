@@ -71,7 +71,7 @@
       </tabular>
       <p>Observe that as <m>x</m> gets larger, the top and the bottom are about the same size. So, when you divide them, you get about 1.</p>
       <p>This is because when <m>x</m> is large, <m>x^2</m> is much bigger than everything else. For example, when <m>x = 1000</m>, <m>x^2</m> is <m>1\,000\,000</m>, but <m>3x</m> is only 3000, and the <m>-1</m> barely matters at all. In other words, <em>the bigger power wins</em>. We say that <m>x^2</m> is the <term>dominant term</term>, on both the top and the bottom. You may recall from precalculus that the leading term of a polynomial dominates the other terms. So, for large <m>x</m>,
-      <md>\frac{x^2 + 3x}{x^2 - 1} \approx \frac{x^2}{x^2} = 1</md>
+      <md>\frac{x^2 + \drop{3x}}{x^2 - \drop{1}} \approx \frac{x^2}{x^2} = 1</md>
       To describe this with limits, we say that,
       <md>\lim_{x \to \infty} \frac{x^2 + 3x}{x^2 - 1} = 1</md>
       Here, <m>x \to \infty</m> means that <m>x</m> is getting bigger and bigger, or is increasing without bound. Notice that the top and the bottom can both be factored,
@@ -190,6 +190,30 @@
         </ul>
       </statement>
     </definition>
+    <p>Intuitively, <m>x \to \infty</m> means <m>x</m> is going far to the right on the number line (and <m>x \to -\infty</m> means <m>x</m> going far to the left on the number line).</p>
+    <image xml:id="img-infinity-number-line" width="100%">
+      <shortdescription>Number line with both ends shaded. Jumps to the right get bigger toward infinity, and to the left toward negative infinity.</shortdescription>
+      <latex-image>
+        \begin{tikzpicture}[font=\sffamily\small]
+            % shading that gets bolder towards the two ends
+            \shade[left color=white,right color=niceblue] (3,-0.13) rectangle (7,0.13);
+            \shade[left color=niceorange,right color=white] (-7,-0.13) rectangle (-3,0.13);
+            \fill[niceblue] (6.98,0.28)--(7.55,0)--(6.98,-0.28)--cycle;
+            \fill[niceorange] (-6.98,0.28)--(-7.55,0)--(-6.98,-0.28)--cycle;
+            % number line, with many small ticks so that it looks zoomed out
+            \draw[semithick,black!65] (-7,0)--(7,0);
+            \foreach \x in {-27,...,27} \draw[black!65] (0.25*\x,0.07)--(0.25*\x,-0.07);
+            % jumps that get bigger and bigger
+            \foreach \a/\b/\s in {1.75/2.25/30,2.25/3/42,3/4/56,4/5.25/74,5.25/6.75/95} {
+                \draw[niceblue!\s,semithick,-{Stealth[length=1.8mm]}] (\a,0.18) to[bend left=35] (\b,0.18);
+                \draw[niceorange!\s,semithick,-{Stealth[length=1.8mm]}] (-\a,0.18) to[bend right=35] (-\b,0.18);
+            }
+            % labels
+            \node[niceblue,above] at (6,0.52) {$x \to \infty$};
+            \node[niceorange,above] at (-6,0.52) {$x \to -\infty$};
+        \end{tikzpicture}
+      </latex-image>
+    </image>
     <definition xml:id="def-horizontal-asymptotes">
       <title>Horizontal Asymptotes</title>
       <statement>
@@ -197,7 +221,7 @@
         <md>\lim_{x \to \infty} f(x) = b \qquad \text{or} \qquad \lim_{x \to -\infty} f(x) = b \qquad \text{(or both)}</md></p>
       </statement>
     </definition>
-    <p>In other words,</p>
+    <p>In other words, limits at infinity and horizontal asymptotes are both describing the same behavior,</p>
     <image xml:id="img-limit-equals-asymptote" width="100%">
       <shortdescription>Two boxes joined by an arrow labeled same thing: a limit at infinity equal to b, and a graph approaching the line y = b.</shortdescription>
       <latex-image>
@@ -220,30 +244,6 @@
             \end{scope}
             % the link
             \draw[{Stealth[length=3mm]}-{Stealth[length=3mm]},line width=1.6pt,black!60] (5.75,0)--(7.85,0) node[midway,above] {same thing};
-        \end{tikzpicture}
-      </latex-image>
-    </image>
-    <p>Intuitively, <m>x \to \infty</m> means <m>x</m> is going far to the right on the number line (and <m>x \to -\infty</m> means <m>x</m> going far to the left on the number line).</p>
-    <image xml:id="img-infinity-number-line" width="100%">
-      <shortdescription>Number line with both ends shaded. Jumps to the right get bigger toward infinity, and to the left toward negative infinity.</shortdescription>
-      <latex-image>
-        \begin{tikzpicture}[font=\sffamily\small]
-            % shading that gets bolder towards the two ends
-            \shade[left color=white,right color=niceblue] (3,-0.13) rectangle (7,0.13);
-            \shade[left color=niceorange,right color=white] (-7,-0.13) rectangle (-3,0.13);
-            \fill[niceblue] (6.98,0.28)--(7.55,0)--(6.98,-0.28)--cycle;
-            \fill[niceorange] (-6.98,0.28)--(-7.55,0)--(-6.98,-0.28)--cycle;
-            % number line, with many small ticks so that it looks zoomed out
-            \draw[semithick,black!65] (-7,0)--(7,0);
-            \foreach \x in {-27,...,27} \draw[black!65] (0.25*\x,0.07)--(0.25*\x,-0.07);
-            % jumps that get bigger and bigger
-            \foreach \a/\b/\s in {1.75/2.25/30,2.25/3/42,3/4/56,4/5.25/74,5.25/6.75/95} {
-                \draw[niceblue!\s,semithick,-{Stealth[length=1.8mm]}] (\a,0.18) to[bend left=35] (\b,0.18);
-                \draw[niceorange!\s,semithick,-{Stealth[length=1.8mm]}] (-\a,0.18) to[bend right=35] (-\b,0.18);
-            }
-            % labels
-            \node[niceblue,above] at (6,0.52) {$x \to \infty$};
-            \node[niceorange,above] at (-6,0.52) {$x \to -\infty$};
         \end{tikzpicture}
       </latex-image>
     </image>
@@ -470,12 +470,52 @@
         </latex-image>
       </image>
     </sidebyside>
-    <p>For polynomials with multiple terms, they behave like their highest degree term (or <em>leading term</em>). Intuitively, this is because the highest degree term is the biggest in size (or <term>dominant</term>) when <m>x</m> is large, so it is the most <q>influential</q> when determining the limit. Therefore, to find the end behavior of a polynomial, you should just look at its leading term.</p>
-  </subsection>
-
-  <subsection xml:id="subsec-polynomial-end-behavior">
-    <title>Summary of Polynomials and End Behavior</title>
-
+    <example xml:id="ex-bigger-power-wins">
+      <title>The Bigger Power Wins</title>
+      <p>Consider the limit,
+      <md>\lim_{x \to \infty} \brac{x^3 - 100x^2}</md>
+      At first, it seems like <m>100x^2</m> is winning,</p>
+      <tabular halign="center">
+        <col right="minor"/>
+        <col right="minor"/>
+        <col right="minor"/>
+        <col/>
+        <row bottom="minor">
+          <cell><m>x</m></cell>
+          <cell><m>x^3</m></cell>
+          <cell><m>100x^2</m></cell>
+          <cell><m>x^3 - 100x^2</m></cell>
+        </row>
+        <row>
+          <cell><m>10</m></cell>
+          <cell><m>1\,000</m></cell>
+          <cell><m>10\,000</m></cell>
+          <cell><m>-9\,000</m></cell>
+        </row>
+        <row>
+          <cell><m>100</m></cell>
+          <cell><m>1\,000\,000</m></cell>
+          <cell><m>1\,000\,000</m></cell>
+          <cell><m>0</m></cell>
+        </row>
+        <row>
+          <cell><m>1000</m></cell>
+          <cell><m>1\,000\,000\,000</m></cell>
+          <cell><m>100\,000\,000</m></cell>
+          <cell><m>900\,000\,000</m></cell>
+        </row>
+      </tabular>
+      <p>However, the bigger power eventually wins, no matter what the coefficients are. The dominant term is <m>x^3</m>, so
+      <md>\lim_{x \to \infty} \brac{x^3 - 100x^2} = \lim_{x \to \infty} x^3 = \infty</md></p>
+    </example>
+    <example xml:id="ex-negative-leading-coefficient">
+      <title>A Negative Leading Coefficient</title>
+      <p>Consider the limit,
+      <md>\lim_{x \to -\infty} \brac{-2x^5 - 7x^4 + 1}</md>
+      The dominant term is <m>-2x^5</m>. When <m>x</m> is a large negative number, <m>x^5</m> is also negative (because 5 is odd), and then multiplying by <m>-2</m> makes it positive. So,
+      <md>\lim_{x \to -\infty} \brac{-2x^5 - 7x^4 + 1} = \lim_{x \to -\infty} \brac{-2x^5} = \infty</md></p>
+    </example>
+    <p>In general, for polynomials with multiple terms, they behave like their highest degree term (or <em>leading term</em>). Intuitively, this is because the highest degree term is the biggest in size (or <term>dominant</term>) when <m>x</m> is large, so it is the most <q>influential</q> when determining the limit. Therefore, to find the end behavior of a polynomial, you should just look at its leading term.</p>
     <theorem xml:id="thm-polynomial-leading-term">
       <statement>
         <p>The limit of a polynomial is the same as just the limit of its leading term, or,
@@ -486,6 +526,11 @@
       </statement>
     </theorem>
     <p>Therefore, every polynomial function approaches either <m>\infty</m> or <m>-\infty</m> as <m>x</m> increases without bound in either direction, depending on the degree of the polynomial, and the sign of its leading coefficient (positive or negative).</p>
+  </subsection>
+
+  <subsection xml:id="subsec-polynomial-end-behavior">
+    <title>Summary of Polynomials and End Behavior</title>
+
     <p>In summary,</p>
     <theorem xml:id="thm-polynomial-end-behavior">
       <statement>
@@ -544,51 +589,6 @@
         </image>
       </statement>
     </theorem>
-    <example xml:id="ex-bigger-power-wins">
-      <title>The Bigger Power Wins</title>
-      <p>Consider the limit,
-      <md>\lim_{x \to \infty} \brac{x^3 - 100x^2}</md>
-      At first, it seems like <m>100x^2</m> is winning,</p>
-      <tabular halign="center">
-        <col right="minor"/>
-        <col right="minor"/>
-        <col right="minor"/>
-        <col/>
-        <row bottom="minor">
-          <cell><m>x</m></cell>
-          <cell><m>x^3</m></cell>
-          <cell><m>100x^2</m></cell>
-          <cell><m>x^3 - 100x^2</m></cell>
-        </row>
-        <row>
-          <cell><m>10</m></cell>
-          <cell><m>1\,000</m></cell>
-          <cell><m>10\,000</m></cell>
-          <cell><m>-9\,000</m></cell>
-        </row>
-        <row>
-          <cell><m>100</m></cell>
-          <cell><m>1\,000\,000</m></cell>
-          <cell><m>1\,000\,000</m></cell>
-          <cell><m>0</m></cell>
-        </row>
-        <row>
-          <cell><m>1000</m></cell>
-          <cell><m>1\,000\,000\,000</m></cell>
-          <cell><m>100\,000\,000</m></cell>
-          <cell><m>900\,000\,000</m></cell>
-        </row>
-      </tabular>
-      <p>However, the bigger power eventually wins, no matter what the coefficients are. The dominant term is <m>x^3</m>, so
-      <md>\lim_{x \to \infty} \brac{x^3 - 100x^2} = \lim_{x \to \infty} x^3 = \infty</md></p>
-    </example>
-    <example xml:id="ex-negative-leading-coefficient">
-      <title>A Negative Leading Coefficient</title>
-      <p>Consider the limit,
-      <md>\lim_{x \to -\infty} \brac{-2x^5 - 7x^4 + 1}</md>
-      The dominant term is <m>-2x^5</m>. When <m>x</m> is a large negative number, <m>x^5</m> is also negative (because 5 is odd), and then multiplying by <m>-2</m> makes it positive. So,
-      <md>\lim_{x \to -\infty} \brac{-2x^5 - 7x^4 + 1} = \lim_{x \to -\infty} \brac{-2x^5} = \infty</md></p>
-    </example>
   </subsection>
 
   <subsection xml:id="subsec-powers-in-denominator">
@@ -668,7 +668,7 @@
     <theorem xml:id="thm-powers-in-denominator">
       <title>Powers of <m>x</m> in the Denominator</title>
       <statement>
-        <p><md>\lim_{x \to \infty} \frac{1}{x^n} = 0 \qquad \text{and} \qquad \lim_{x \to -\infty} \frac{1}{x^n} = 0 \qquad \text{for any $n\gt 0$}</md>
+        <p><md>\boxed{\lim_{x \to \infty} \frac{1}{x^n} = 0} \qquad \text{and} \qquad \boxed{\lim_{x \to -\infty} \frac{1}{x^n} = 0} \qquad \text{for any $n\gt 0$}</md>
         (for <m>x \to -\infty</m>, as long as <m>x^n</m> is defined for negative <m>x</m>).</p>
       </statement>
     </theorem>
@@ -678,47 +678,49 @@
   <subsection xml:id="subsec-rational-limits-at-infinity">
     <title>Limits at Infinity for Rational Functions</title>
 
-    <p>Recall that a rational function is a function of the form,
-    <md>f(x) = \frac{p(x)}{q(x)}</md>
-    where <m>p, q</m> are polynomials.</p>
-    <p>Intuitively, from pre-calculus, the polynomials <m>p(x)</m> and <m>q(x)</m> behave like their highest degree terms, <m>a_n x^n</m> and <m>b_m x^m</m>, respectively. Then, the ratio <m>\frac{p(x)}{q(x)}</m> behaves like their ratio,
-    <md>\frac{a_n x^n}{b_m x^m} = \frac{a_n}{b_m} x^{n-m}</md></p>
-    <p>So, it depends on which one wins, the top or the bottom. In the first example, the top and the bottom had the same power, so it was a tie, and the limit was <m>\frac{x^2}{x^2} = 1</m>. Next, consider what happens when one of them wins.</p>
+    <p>For rational functions (functions which are written as fractions), we can use the same dominance analysis as with polynomials, applied to both the numerator and denominator.</p>
+    <p>So, it depends on which one wins, the top or the bottom, or if it's a tie.</p>
+    <example xml:id="ex-tie">
+      <title>A Tie</title>
+      <p>Consider the limit,
+      <md>\lim_{x \to \infty} \frac{2x^3 - 5x}{3x^3 + x^2 + 4}</md>
+      The dominant term on the top is <m>2x^3</m>, and on the bottom is <m>3x^3</m>. Similar to the first example, they have the same power, so it's a tie. So, for large <m>x</m>,
+      <md>\frac{2x^3 - \drop{5x}}{3x^3 + \drop{x^2} + \drop{4}} \approx \frac{2x^3}{3x^3} = \frac{2}{3}</md>
+      The <m>x^3</m> cancels, and what is left is just the ratio of the leading coefficients. So,
+      <md>\lim_{x \to \infty} \frac{2x^3 - 5x}{3x^3 + x^2 + 4} = \frac{2}{3}</md>
+      Similarly, the limit as <m>x \to -\infty</m> is also <m>\frac{2}{3}</m>.</p>
+    </example>
     <example xml:id="ex-bottom-wins">
       <title>The Bottom Wins</title>
       <p>Consider the limit,
       <md>\lim_{x \to \infty} \frac{4x - 1}{x^2 + 5x + 6}</md>
       The dominant term on the top is <m>4x</m>, and on the bottom is <m>x^2</m>. So, for large <m>x</m>,
-      <md>\frac{4x - 1}{x^2 + 5x + 6} \approx \frac{4x}{x^2} = \frac{4}{x}</md>
+      <md>\frac{4x - \drop{1}}{x^2 + \drop{5x} + \drop{6}} \approx \frac{4x}{x^2} = \frac{4}{x}</md>
       and <m>\frac{4}{x}</m> approaches 0. For example, when <m>x = 1000</m>, the top is about 4000, but the bottom is about a million. So,
       <md>\lim_{x \to \infty} \frac{4x - 1}{x^2 + 5x + 6} = 0</md>
       Similarly, the limit as <m>x \to -\infty</m> is also 0.</p>
     </example>
     <example xml:id="ex-top-wins">
       <title>The Top Wins</title>
-      <p>When the top wins, the limit is infinite. However, it could be <m>\infty</m> or <m>-\infty</m>, and it depends on if <m>x</m> is approaching <m>\infty</m> or <m>-\infty</m>. To determine which one, look at what is left after simplifying the dominant terms.</p>
-      <ul>
-        <li>
-          <p>For large <m>x</m>,
-          <md>\frac{x^2 - 9}{2x + 1} \approx \frac{x^2}{2x} = \frac{x}{2}</md>
-          So, it behaves like <m>\frac{x}{2}</m>. On the right, it goes up, and on the left, it goes down,
-          <md>\lim_{x \to \infty} \frac{x^2 - 9}{2x + 1} = \infty \qquad \text{and} \qquad \lim_{x \to -\infty} \frac{x^2 - 9}{2x + 1} = -\infty</md></p>
-        </li>
-        <li>
-          <p>For large <m>x</m>,
-          <md>\frac{3x^5 - x^2}{x^3 + 8} \approx \frac{3x^5}{x^3} = 3x^2</md>
-          So, it behaves like <m>3x^2</m>, which goes up on both sides,
-          <md>\lim_{x \to \infty} \frac{3x^5 - x^2}{x^3 + 8} = \infty \qquad \text{and} \qquad \lim_{x \to -\infty} \frac{3x^5 - x^2}{x^3 + 8} = \infty</md></p>
-        </li>
-        <li>
-          <p>For large <m>x</m>,
-          <md>\frac{5 - 2x^3}{x^2 + x} \approx \frac{-2x^3}{x^2} = -2x</md>
-          So, it behaves like <m>-2x</m>, which goes down on the right, and up on the left,
-          <md>\lim_{x \to \infty} \frac{5 - 2x^3}{x^2 + x} = -\infty \qquad \text{and} \qquad \lim_{x \to -\infty} \frac{5 - 2x^3}{x^2 + x} = \infty</md></p>
-        </li>
-      </ul>
+      <p>When the top wins, the limit is infinite. However, it could be <m>\infty</m> or <m>-\infty</m>, and it depends on if <m>x</m> is approaching <m>\infty</m> or <m>-\infty</m>. To determine which one, look at what is left after simplifying the dominant terms. For example, consider the function,
+      <md>f(x) = \frac{x^2 - 9}{2x + 1}</md>
+      For large <m>x</m>,
+      <md>\frac{x^2 - \drop{9}}{2x + \drop{1}} \approx \frac{x^2}{2x} = \frac{x}{2}</md>
+      So, it behaves like <m>\frac{x}{2}</m>. On the right, it goes up, and on the left, it goes down,
+      <md>\lim_{x \to \infty} \frac{x^2 - 9}{2x + 1} = \infty \qquad \text{and} \qquad \lim_{x \to -\infty} \frac{x^2 - 9}{2x + 1} = -\infty</md></p>
     </example>
-    <p>In summary, a rational function behaves like the ratio of the terms of highest degree in the numerator and denominator, as <m>x \to \pm \infty</m>.</p>
+    <example xml:id="ex-top-wins-both">
+      <title>The Top Wins, Same on Both Sides</title>
+      <p>Consider the function,
+      <md>f(x) = \frac{3x^5 - x^2}{x^3 + 8}</md>
+      For large <m>x</m>,
+      <md>\frac{3x^5 - \drop{x^2}}{x^3 + \drop{8}} \approx \frac{3x^5}{x^3} = 3x^2</md>
+      So, it behaves like <m>3x^2</m>, which goes up on both sides,
+      <md>\lim_{x \to \infty} \frac{3x^5 - x^2}{x^3 + 8} = \infty \qquad \text{and} \qquad \lim_{x \to -\infty} \frac{3x^5 - x^2}{x^3 + 8} = \infty</md></p>
+    </example>
+    <p>In summary, recall that a rational function is of the form,
+    <md>f(x) = \frac{p(x)}{q(x)} \quad \text{where $p(x), q(x)$ are polynomials}</md>
+    A rational function behaves like the ratio of the terms of highest degree in the numerator and denominator, as <m>x \to \pm \infty</m>.</p>
     <theorem xml:id="thm-rational-at-infinity">
       <statement>
         <p>Let <m>p, q</m> be polynomial functions,
@@ -737,18 +739,7 @@
             <md>\lim_{x \to \pm \infty} \frac{p(x)}{q(x)} = \frac{a_n}{b_m} \qquad \text{The horizontal asymptote is $y=\frac{a_n}{b_m}$}</md></p>
           </li>
           <li>
-            <p>If <m>n \gt  m</m> (degree of numerator is <em>greater than</em> degree of the denominator), then the limits at infinity do not exist, and are equal to <m>\infty</m> or <m>-\infty</m>, based on,</p>
-            <ul>
-              <li>
-                <p>If <m>\frac{a_n}{b_m} \gt  0</m>, then
-                <md>\lim_{x \to \infty} \frac{p(x)}{q(x)} = \infty \quad \text{and} \quad \lim_{x \to -\infty} \frac{p(x)}{q(x)} = \begin{cases} -\infty \amp  \text{if $n - m$ is odd} \\ \infty \amp  \text{if $n - m$ is even} \end{cases}</md></p>
-              </li>
-              <li>
-                <p>If <m>\frac{a_n}{b_m} \lt  0</m>, then
-                <md>\lim_{x \to \infty} \frac{p(x)}{q(x)} = -\infty \quad \text{and} \quad \lim_{x \to -\infty} \frac{p(x)}{q(x)} = \begin{cases} \infty \amp  \text{if $n - m$ is odd} \\ -\infty \amp  \text{if $n - m$ is even} \end{cases}</md>
-                And there is no horizontal asymptote.</p>
-              </li>
-            </ul>
+            <p>If <m>n \gt  m</m> (degree of numerator is <em>greater than</em> degree of the denominator), then the limits at infinity do not exist, but instead are equal to <m>\infty</m> or <m>-\infty</m>, based on their signs (positive or negative) and difference between the powers. Also, there is no horizontal asymptote.</p>
           </li>
         </ul>
       </statement>
@@ -856,7 +847,7 @@
         </tabular>
       </sidebyside>
       <p>Observe that on the right, it approaches 2, but on the left, it approaches <m>-2</m>. This is because for large <m>x</m>,
-      <md>f(x) = \frac{2x}{\abs{x}+1} \approx \frac{2x}{\abs{x}}</md></p>
+      <md>f(x) = \frac{2x}{\abs{x} + \drop{1}} \approx \frac{2x}{\abs{x}}</md></p>
       <ul>
         <li>
           <p>On the right, <m>\abs{x} = x</m>, so this is <m>\frac{2x}{x} = 2</m></p>
