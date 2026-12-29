@@ -439,7 +439,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "1.3",
   "title": "Infinite Limits and Vertical Asymptotes",
-  "body": " Infinite Limits and Vertical Asymptotes   Limits can also be equal to infinity.   Motivational Example for Infinite Limits  Consider the limit, Substituting gives which is undefined, but it's also not , like we have seen in many previous examples. Consider the graph of this function: Graph of .  Observe that at , the function doesn't really approach anything. More precisely,    As you approach from the right , the function's values go up and up .    As you approach from the left , the function's values go down and down .    You may recall from precalculus that this is called a vertical asymptote . Another way of analyzing this is with a table of values,                                  Recall that means approaching 3 from the right, and means approaching 3 from the left. Then, we can say,    As , we say that the values increase without bound , which means they grow larger than any number.    In a similar way, as , we say that values decrease without bound , which means they grow smaller (more negative) than any number.    To describe this with limits and symbols, we use infinity ( ) and negative infinity ( ), and say that, Also, the one-sided limits approach different things, so the two-sided limit does not exist (DNE). In other words,    Reciprocal Function and Its Limits  Consider the function . You may recall from precalculus the graph of this function: Graph of , and that it is called the reciprocal function .                                                      This function is undefined at , and if you plug in , you get , which is undefined, and in particular, similar to the previous example, it is not .    As , the values increase without bound.    As , the values decrease without bound.    In other words,   Graph of y = 1\/x. Points close to x = 0 go up without bound on the right and down without bound on the left.    The one-sided limits are not equal, so therefore, the two-sided limit does not exist (DNE), or, .    Infinite Limits for  Consider the function and its graph: Graph of . Again, this function is undefined at , and plugging in gives . However, as and as , the values both increase without bound. Consider a table of values,                                      In other words,   Graph of y = 1\/x^2. Points close to x = 0 go up without bound on both sides.    On both sides of , the values increase without bound. The one-sided limits are equal (and both ), so we can say that the two-sided limit exists, and is also equal to , Again, is a vertical asymptote of the function.   In summary,   Limits of and        Infinite Limits   Infinite Limits      approaches infinity as approaches , or, if increases without bound as approaches (but is not equal to ).     approaches negative infinity as approaches , or, if decreases without bound as approaches (but is not equal to ).      Intuitively, increases without bound means that no matter what very big value you choose, the function's -values will eventually be bigger than that number, as you get closer to .  Put another way, it means that the values of can be made arbitrarily large (as large as we want) by taking close enough to .  Similarly, for , it means that can be made arbitrarily large negative, by taking close enough to .   Collectively, both of these can be called an infinite limit .    Sometimes, textbooks write as to emphasize that it is positive infinity. However, both and mean the same thing.     A curve that goes up on both sides of the dashed vertical line x = a.     A curve that goes down on both sides of the dashed vertical line x = a.     For one-sided limits, there are similar definitions for infinite limits.     A curve that goes up along the left side of the dashed vertical line x = a.     A curve that goes up along the right side of the dashed vertical line x = a.       A curve that goes down along the left side of the dashed vertical line x = a.     A curve that goes down along the right side of the dashed vertical line x = a.      You may recall from precalculus that some functions had asymptotes , which are, roughly speaking, lines which the function approaches closely, and that there are both vertical asymptotes and horizontal asymptotes. Also, vertical asymptotes usually occur at -values where the denominator is 0, and the function is undefined.  We can define vertical asymptotes using infinite limits. In particular, a vertical asymptote is when at least one of the one-sided limits is or .   Vertical Asymptote   A vertical line is a vertical asymptote of a function if approaches infinity or negative infinity as approaches from the left or right. In other words, if at least one of the following is true:    In each of these situations, the graph of approaches the vertical line .   Technically, when we write that a limit equals  or , we are not saying that the limit exists, because a limit only exists if it approaches a real number, and or is not a real number. Put another way, in the traditional limit concept, the -values get closer and closer to , but here, the -values are not getting closer and closer to something called infinity .  However, this notation is still useful to describe how the function behaves near that value. Instead, we are saying that the limit does not exist, but also specifying how particularly it doesn't exist, which is because it approaches arbitrarily large positive or large negative values.    Using the Signs of the Numerator and Denominator  Consider the limit, Substituting gives , which is undefined, but again, it's not . So, consider the one-sided limits, by plugging in numbers close to ,    From the right , say , then, Without a calculator, we can think of it as, Because, when you divide by a small number, you get a big number. And when you divide a negative number by a positive number, you get a negative number.    Similarly, from the left , say , then, Because again, dividing a number by a small number gives a big number, and dividing 2 negative numbers gives a positive.    To describe this in symbols, we can use the symbols and to represent a small positive and small negative number. Roughly, Then, for this example, The one-sided limits are not equal, so the two-sided limit does not exist (DNE).   In summary,   Using the Symbols and  Substituting gives . Again, the denominator is 0, but the numerator is not 0. Using symbols, So, the two-sided limit does not exist (DNE).    A Squared Denominator  Substituting gives . This time, the denominator is squared, so it is positive on both sides of . In other words, it is on both sides, The one-sided limits are equal, so,   In summary, notice the pattern,    If the denominator is just a regular denominator, like , then it has opposite signs on each side. One side is and the other side is , so one side goes to and the other side goes to .    If the denominator is a square, like , then it is positive on both sides, because squares are always positive. Both sides are , so both sides go to , or both sides go to , depending on the sign of the numerator.     Function with a Hole and Vertical Asymptote  Consider the function, Vertical asymptotes usually occur where the denominator is 0, so first, factor the numerator and denominator, The denominator is 0 at and , so consider the limit at each one. At , substituting gives . So, cancel the common factor of , This limit is just a number, not or . So, there is no vertical asymptote at . Instead, there is a hole at .  At , substituting into the simplified function gives , which is not . Using symbols, So, the only vertical asymptote is . In other words, the denominator being 0 doesn't always mean that there is a vertical asymptote. It could also be a hole.   Graph with a dashed vertical asymptote at x = -1 and a hole at (1, -1\/2).      Finding Vertical Asymptotes  Find the vertical asymptotes of the function, and the limits on each side, First, factor the denominator, The denominator is 0 at and . Notice that by itself is a factor, so is one of the values. The numerator is not 0 at either of these, so both are vertical asymptotes.  At , the factor is a regular factor, so it is on the right and on the left. The numerator approaches 1, and the other factor just approaches 4. So, So, the two-sided limit at does not exist (DNE).  At , the factor is a square, so it is on both sides. The numerator approaches 3, and the other factor just approaches 2. So, The one-sided limits are equal, so,   Graph with vertical asymptotes x = 0, going opposite ways on each side, and x = 2, going up on both sides.       Summary of Infinite Limits and Vertical Asymptotes  In summary, when evaluating a limit, if you get an expression of the form , where (so it's not ), the limits on each side will pretty much always either be or (there is a vertical asymptote).    On each side, the denominator is either or , so each one-sided limit is either or .    To determine which one, look at the signs of the numerator and denominator. If the fraction is positive, then the limit is , and if it's negative, then the limit is .    If the one-sided limits are equal, then the two-sided limit is the same thing. Otherwise, it does not exist (DNE).     The rule of leading to \/ is true for all functions you're going to see, but isn't technically true always. One exception is if the denominator oscillates infinitely between positive and negative values, while also getting bigger. For example, , where for , both one-sided limits do not exist. Graph of . For example, approaching from the right, the function switches from a large positive to a large negative back and forth infinitely, so it doesn't approach nor .     Examples   Infinite Limits from a Graph ( )   Use the graph of to find each value.   Graph of f on a grid from x = -1 to 7, in three pieces, with dashed vertical lines at x = 2 and x = 4.                     DNE           Find the vertical asymptotes.   and     Four Vertical Asymptotes ( )   Use the graph of to find each value.   Graph of f on a grid from x = -8 to 8, in five pieces, with four dashed vertical lines.                                       DNE     Find the vertical asymptotes.   , , , and     Infinite Limits from a Table ( )   Use the table of values of to find each limit.                       undefined                                 DNE     Another Infinite Limit from a Table ( )   Use the table of values of to find each limit.                       undefined                                     Filling in a Table ( )   Fill in the table, and use it to find .                                          Evaluating Infinite Limits ( )   Evaluate each limit.                               DNE                                                                                                                                   Left, Right, and Two-Sided Limits ( )   For each function, find the limit from the left, the limit from the right, and the two-sided limit.     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     Infinity or Negative Infinity ( )   Determine whether approaches or , from the left and from the right.     , as .   (left), (right)     , as .   (left), (right)     , as .   (both sides)     , as .   (both sides)     , as .   (left), (right)     , as .   (both sides)     , as .   (left), (right)     , as .   (left), (right)     , as .   (left), (right)     , as .   (left), (right)     Vertical Asymptotes ( )   Find the vertical asymptotes of each function, if any, and the limits on each side.       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (both sides)       : (both sides)       : (both sides)       : (both sides)       : (both sides)       : (both sides)       : (both sides)       : (both sides)       : (left), (right)       : (both sides)       : (left), (right)       : (left), (right)     Holes, Jumps, and an Asymptote ( )   Use the graph of to find each value.   Graph of f from x = -4 to 6. Open circles at (-3, 2), (-1, 1), (1, 1), (3, -1). Dots at (-3, 0), (-1, -1), (3, 2).                                       Undefined       DNE                       A Jump and Two Asymptotes ( )   Use the graph of to find each value.   Graph of f from x = -4 to 6. Open circles at (-2, -1), (-2, 1) and (0, 2), and a dot at (3, 1).         DNE       Undefined                                         Find the vertical asymptotes.   and     Evaluating Infinite Limits ( )   Evaluate each limit.       DNE                                                                                                                                                 DNE           Left, Right, and Two-Sided Limits ( )   For each function, find the limit from the left, the limit from the right, and the two-sided limit.     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   The denominator factors as  (both sides)     , as .   The denominator factors as  (both sides)     , as .   Undefined (left), (right), so DNE     , as .   (left), undefined (right), so DNE     Vertical Asymptotes ( )   Find the vertical asymptotes of each function, if any, and the limits on each side.       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (both sides)       : (both sides)       : (both sides)     Evaluating Infinite Limits ( )   Evaluate each limit.                                                                                                       DNE     One Function, Several Limits ( )   Evaluate each limit, for each of the given values.     , as , , , .   , , ,     , as , , , .   , , ,     , as , , , .   , , ,     , as , , , .   , , 0,     , as , .   ,     , as , .   ,     , as , , , .   , , 0,     , as , , , .   , , ,     , as , .   ,     , as , .   ,     , as , .   ,     , as , .   ,     , as , , , .   , , ,     , as , , , .   , , ,     , as , , , .   , , ,     A Piecewise Function ( )   Consider the function, Find each value.                   DNE           Vertical Asymptotes ( )   Find the vertical asymptotes of each function, if any, and the limits on each side.       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       None       : (left), (right); : (both sides)       : (both sides); : (left), (right)       None       : (left), (right); : (both sides)       None       : (left), (right); : (both sides); : (left), (right)       None       None       : (left), (right); : (left), (right)       None       : (left), (right); : (left), (right)       None       : (left), undefined (right)     "
+  "body": " Infinite Limits and Vertical Asymptotes   Limits can also be equal to infinity.   Motivational Example for Infinite Limits  Consider the limit, Substituting gives which is undefined, but it's also not , like we have seen in many previous examples. Consider the graph of this function: Graph of .  Observe that at , the function doesn't really approach anything. More precisely,    As you approach from the right , the function's values go up and up .    As you approach from the left , the function's values go down and down .    You may recall from precalculus that this is called a vertical asymptote . Another way of analyzing this is with a table of values,                                  Recall that means approaching 3 from the right, and means approaching 3 from the left. Then, we can say,    As , we say that the values increase without bound , which means they grow larger than any number.    In a similar way, as , we say that values decrease without bound , which means they grow smaller (more negative) than any number.    To describe this with limits and symbols, we use infinity ( ) and negative infinity ( ), and say that, Also, the one-sided limits approach different things, so the two-sided limit does not exist (DNE). In other words,    Reciprocal Function and Its Limits  Consider the function . You may recall from precalculus the graph of this function: Graph of , and that it is called the reciprocal function .                                                      This function is undefined at , and if you plug in , you get , which is undefined, and in particular, similar to the previous example, it is not .    As , the values increase without bound.    As , the values decrease without bound.    In other words,   Graph of y = 1\/x. Points close to x = 0 go up without bound on the right and down without bound on the left.    The one-sided limits are not equal, so therefore, the two-sided limit does not exist (DNE), or, .    Infinite Limits for  Consider the function and its graph: Graph of . Again, this function is undefined at , and plugging in gives . However, as and as , the values both increase without bound. Consider a table of values,                                      In other words,   Graph of y = 1\/x^2. Points close to x = 0 go up without bound on both sides.    On both sides of , the values increase without bound. The one-sided limits are equal (and both ), so we can say that the two-sided limit exists, and is also equal to , Again, is a vertical asymptote of the function.   In summary,   Limits of and        Infinite Limits   Infinite Limits      approaches infinity as approaches , or, if increases without bound as approaches (but is not equal to ).     approaches negative infinity as approaches , or, if decreases without bound as approaches (but is not equal to ).      Intuitively, increases without bound means that no matter what very big value you choose, the function's -values will eventually be bigger than that number, as you get closer to .  Put another way, it means that the values of can be made arbitrarily large (as large as we want) by taking close enough to .  Similarly, for , it means that can be made arbitrarily large negative, by taking close enough to .   Collectively, both of these can be called an infinite limit .    Sometimes, textbooks write as to emphasize that it is positive infinity. However, both and mean the same thing.     A curve that goes up on both sides of the dashed vertical line x = a.     A curve that goes down on both sides of the dashed vertical line x = a.     For one-sided limits, there are similar definitions for infinite limits.     A curve that goes up along the left side of the dashed vertical line x = a.     A curve that goes up along the right side of the dashed vertical line x = a.       A curve that goes down along the left side of the dashed vertical line x = a.     A curve that goes down along the right side of the dashed vertical line x = a.      You may recall from precalculus that some functions had asymptotes , which are, roughly speaking, lines which the function approaches closely, and that there are both vertical asymptotes and horizontal asymptotes. Also, vertical asymptotes usually occur at -values where the denominator is 0, and the function is undefined.  We can define vertical asymptotes using infinite limits. In particular, a vertical asymptote is when at least one of the one-sided limits is or .   Vertical Asymptote   A vertical line is a vertical asymptote of a function if approaches infinity or negative infinity as approaches from the left or right. In other words, if at least one of the following is true:    In each of these situations, the graph of approaches the vertical line .   Technically, when we write that a limit equals  or , we are not saying that the limit exists, because a limit only exists if it approaches a real number, and or is not a real number. Put another way, in the traditional limit concept, the -values get closer and closer to , but here, the -values are not getting closer and closer to something called infinity .  However, this notation is still useful to describe how the function behaves near that value. Instead, we are saying that the limit does not exist, but also specifying how particularly it doesn't exist, which is because it approaches arbitrarily large positive or large negative values.    Using the Signs of the Numerator and Denominator  Consider the limit, Substituting gives , which is undefined, but again, it's not . So, consider the one-sided limits, by plugging in numbers close to ,    From the right , say , then, Without a calculator, we can think of it as, Because, when you divide by a small number, you get a big number. And when you divide a negative number by a positive number, you get a negative number.    Similarly, from the left , say , then, Because again, dividing a number by a small number gives a big number, and dividing 2 negative numbers gives a positive.    To describe this in symbols, we can use the symbols and to represent a small positive and small negative number. Roughly, Then, for this example, The one-sided limits are not equal, so the two-sided limit does not exist (DNE).   In summary,   Using the Symbols and  Substituting gives . Again, the denominator is 0, but the numerator is not 0. Using symbols, So, the two-sided limit does not exist (DNE).    A Squared Denominator  Substituting gives . This time, the denominator is squared, so it is positive on both sides of . In other words, it is on both sides, The one-sided limits are equal, so,   In summary, notice the pattern,    If the denominator is just a regular denominator, like , then it has opposite signs on each side. One side is and the other side is , so one side goes to and the other side goes to .    If the denominator is a square, like , then it is positive on both sides, because squares are always positive. Both sides are , so both sides go to , or both sides go to , depending on the sign of the numerator.     Function with a Hole and Vertical Asymptote  Consider the function, Vertical asymptotes usually occur where the denominator is 0, so first, factor the numerator and denominator, The denominator is 0 at and , so consider the limit at each one. At , substituting gives . So, cancel the common factor of , This limit is just a number, not or . So, there is no vertical asymptote at . Instead, there is a hole at .  At , substituting into the simplified function gives , which is not . Using symbols, So, the only vertical asymptote is . In other words, the denominator being 0 doesn't always mean that there is a vertical asymptote. It could also be a hole.   Graph with a dashed vertical asymptote at x = -1 and a hole at (1, -1\/2).      Finding Vertical Asymptotes  Find the vertical asymptotes of the function, and the limits on each side, First, factor the denominator, The denominator is 0 at and . Notice that by itself is a factor, so is one of the values. The numerator is not 0 at either of these, so both are vertical asymptotes.  At , the factor is a regular factor, so it is on the right and on the left. The numerator approaches 1, and the other factor just approaches 4. So, So, the two-sided limit at does not exist (DNE).  At , the factor is a square, so it is on both sides. The numerator approaches 3, and the other factor just approaches 2. So, The one-sided limits are equal, so,   Graph with vertical asymptotes x = 0, going opposite ways on each side, and x = 2, going up on both sides.       Summary of Infinite Limits and Vertical Asymptotes  In summary, when evaluating a limit, if you get an expression of the form , where (so it's not ), the limits on each side will pretty much always either be or (there is a vertical asymptote).    On each side, the denominator is either or , so each one-sided limit is either or .    To determine which one, look at the signs of the numerator and denominator. If the fraction is positive, then the limit is , and if it's negative, then the limit is .    If the one-sided limits are equal, then the two-sided limit is the same thing. Otherwise, it does not exist (DNE).     The rule of leading to \/ is true for all functions you're going to see, but isn't technically true always. One exception is if the denominator oscillates infinitely between positive and negative values, while also getting bigger. For example, , where for , both one-sided limits do not exist. Graph of . For example, approaching from the right, the function switches from a large positive to a large negative back and forth infinitely, so it doesn't approach nor .     Examples   Infinite Limits from a Graph ( )   Use the graph of to find each value.   Graph of f on a grid from x = -1 to 7, in three pieces, with dashed vertical lines at x = 2 and x = 4.                     DNE           Find the vertical asymptotes.   and     Four Vertical Asymptotes ( )   Use the graph of to find each value.   Graph of f on a grid from x = -8 to 8, in five pieces, with four dashed vertical lines.                                       DNE     Find the vertical asymptotes.   , , , and     Infinite Limits from a Table ( )   Use the table of values of to find each limit.                       undefined                                 DNE     Another Infinite Limit from a Table ( )   Use the table of values of to find each limit.                       undefined                                     Filling in a Table ( )   Fill in the table, and use it to find .                                          Evaluating Infinite Limits ( )   Evaluate each limit.                               DNE                                                                                                                                   Left, Right, and Two-Sided Limits ( )   For each function, find the limit from the left, the limit from the right, and the two-sided limit.     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     Infinity or Negative Infinity ( )   Determine whether approaches or , from the left and from the right.     , as .   (left), (right)     , as .   (left), (right)     , as .   (both sides)     , as .   (both sides)     , as .   (left), (right)     , as .   (both sides)     , as .   (left), (right)     , as .   (left), (right)     , as .   (left), (right)     , as .   (left), (right)     Vertical Asymptotes ( )   Find the vertical asymptotes of each function, if any, and the limits on each side.       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (both sides)       : (both sides)       : (both sides)       : (both sides)       : (both sides)       : (both sides)       : (both sides)       : (both sides)       : (left), (right)       : (both sides)       : (left), (right)       : (left), (right)     Holes, Jumps, and an Asymptote ( )   Use the graph of to find each value.   Graph of f from x = -4 to 6. Open circles at (-3, 2), (-1, 1), (1, 1), (3, -1). Dots at (-3, 0), (-1, -1), (3, 2).                                       Undefined       DNE                       A Jump and Two Asymptotes ( )   Use the graph of to find each value.   Graph of f from x = -4 to 6. Open circles at (-2, -1), (-2, 1) and (0, 2), and a dot at (3, 1).         DNE       Undefined                                         Find the vertical asymptotes.   and     Evaluating Infinite Limits ( )   Evaluate each limit.                                                                       Factoring the Denominator ( )   Evaluate each limit, by factoring the denominator first.       DNE                                                                         DNE           Left, Right, and Two-Sided Limits ( )   For each function, find the limit from the left, the limit from the right, and the two-sided limit.     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     Vertical Asymptotes ( )   Find the vertical asymptotes of each function, if any, and the limits on each side.       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (both sides)       : (both sides)       : (both sides)     Evaluating Infinite Limits ( )   Evaluate each limit.                                                                         DNE     One Function, Several Limits ( )   Evaluate each limit, for each of the given values.     , as , , , .   , , ,     , as , , , .   , , ,     , as , , , .   , , ,     , as , , , .   , , 0,     , as , .   ,     , as , .   ,     , as , , , .   , , 0,     , as , , , .   , , ,     , as , .   ,     , as , .   ,     , as , .   ,     , as , .   ,     , as , , , .   , , ,     , as , , , .   , , ,     , as , , , .   , , ,     A Piecewise Function ( )   Consider the function, Find each value.                   DNE           Vertical Asymptotes ( )   Find the vertical asymptotes of each function, if any, and the limits on each side.       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       None       : (left), (right); : (both sides)       : (both sides); : (left), (right)       None       : (left), (right); : (both sides)       None       : (left), (right); : (both sides); : (left), (right)       None       None       None       None      Advanced Examples   Absolute Values and Roots   Evaluate each limit.                                         Trickier Left, Right, and Two-Sided Limits   For each function, find the limit from the left, the limit from the right, and the two-sided limit.     , as .   (both sides)     , as .   (both sides)     , as .   The denominator factors as  (both sides)     , as .   The denominator factors as  (both sides)     , as .   Undefined (left), (right), so DNE     , as .   (left), undefined (right), so DNE     Trickier Vertical Asymptotes   Find the vertical asymptotes of each function, and the limits on each side.       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), undefined (right)     "
 },
 {
   "id": "ex-infinite-limit-intro",
@@ -682,23 +682,32 @@ var ptx_lunr_docs = [
   "type": "Exercise Group",
   "number": "1.3.27",
   "title": "Evaluating Infinite Limits (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
-  "body": " Evaluating Infinite Limits ( )   Evaluate each limit.       DNE                                                                                                                                                 DNE         "
+  "body": " Evaluating Infinite Limits ( )   Evaluate each limit.                                                                     "
+},
+{
+  "id": "proj-inf-factoring",
+  "level": "2",
+  "url": "sec-infinite-limits.html#proj-inf-factoring",
+  "type": "Exercise Group",
+  "number": "1.3.28",
+  "title": "Factoring the Denominator (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
+  "body": " Factoring the Denominator ( )   Evaluate each limit, by factoring the denominator first.       DNE                                                                         DNE         "
 },
 {
   "id": "proj-inf-two-sided-2",
   "level": "2",
   "url": "sec-infinite-limits.html#proj-inf-two-sided-2",
   "type": "Exercise Group",
-  "number": "1.3.28",
+  "number": "1.3.29",
   "title": "Left, Right, and Two-Sided Limits (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
-  "body": " Left, Right, and Two-Sided Limits ( )   For each function, find the limit from the left, the limit from the right, and the two-sided limit.     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   The denominator factors as  (both sides)     , as .   The denominator factors as  (both sides)     , as .   Undefined (left), (right), so DNE     , as .   (left), undefined (right), so DNE   "
+  "body": " Left, Right, and Two-Sided Limits ( )   For each function, find the limit from the left, the limit from the right, and the two-sided limit.     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE     , as .   (both sides)     , as .   (left), (right), so DNE     , as .   (left), (right), so DNE   "
 },
 {
   "id": "proj-inf-asymptotes-2",
   "level": "2",
   "url": "sec-infinite-limits.html#proj-inf-asymptotes-2",
   "type": "Exercise Group",
-  "number": "1.3.29",
+  "number": "1.3.30",
   "title": "Vertical Asymptotes (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Vertical Asymptotes ( )   Find the vertical asymptotes of each function, if any, and the limits on each side.       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (both sides)       : (both sides)       : (both sides)   "
 },
@@ -707,16 +716,16 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-infinite-limits.html#proj-inf-evaluate-3",
   "type": "Exercise Group",
-  "number": "1.3.30",
+  "number": "1.3.31",
   "title": "Evaluating Infinite Limits (<span class=\"process-math\">\\(\\star\\star\\star\\)<\/span>).",
-  "body": " Evaluating Infinite Limits ( )   Evaluate each limit.                                                                                                       DNE   "
+  "body": " Evaluating Infinite Limits ( )   Evaluate each limit.                                                                         DNE   "
 },
 {
   "id": "proj-inf-many-values",
   "level": "2",
   "url": "sec-infinite-limits.html#proj-inf-many-values",
   "type": "Exercise Group",
-  "number": "1.3.31",
+  "number": "1.3.32",
   "title": "One Function, Several Limits (<span class=\"process-math\">\\(\\star\\star\\star\\)<\/span>).",
   "body": " One Function, Several Limits ( )   Evaluate each limit, for each of the given values.     , as , , , .   , , ,     , as , , , .   , , ,     , as , , , .   , , ,     , as , , , .   , , 0,     , as , .   ,     , as , .   ,     , as , , , .   , , 0,     , as , , , .   , , ,     , as , .   ,     , as , .   ,     , as , .   ,     , as , .   ,     , as , , , .   , , ,     , as , , , .   , , ,     , as , , , .   , , ,   "
 },
@@ -725,7 +734,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-infinite-limits.html#proj-inf-piecewise",
   "type": "Exercise Group",
-  "number": "1.3.32",
+  "number": "1.3.33",
   "title": "A Piecewise Function (<span class=\"process-math\">\\(\\star\\star\\star\\)<\/span>).",
   "body": " A Piecewise Function ( )   Consider the function, Find each value.                   DNE         "
 },
@@ -734,9 +743,36 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-infinite-limits.html#proj-inf-asymptotes-3",
   "type": "Exercise Group",
-  "number": "1.3.33",
+  "number": "1.3.34",
   "title": "Vertical Asymptotes (<span class=\"process-math\">\\(\\star\\star\\star\\)<\/span>).",
-  "body": " Vertical Asymptotes ( )   Find the vertical asymptotes of each function, if any, and the limits on each side.       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       None       : (left), (right); : (both sides)       : (both sides); : (left), (right)       None       : (left), (right); : (both sides)       None       : (left), (right); : (both sides); : (left), (right)       None       None       : (left), (right); : (left), (right)       None       : (left), (right); : (left), (right)       None       : (left), undefined (right)   "
+  "body": " Vertical Asymptotes ( )   Find the vertical asymptotes of each function, if any, and the limits on each side.       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       None       : (left), (right); : (both sides)       : (both sides); : (left), (right)       None       : (left), (right); : (both sides)       None       : (left), (right); : (both sides); : (left), (right)       None       None       None       None   "
+},
+{
+  "id": "proj-inf-adv-evaluate",
+  "level": "2",
+  "url": "sec-infinite-limits.html#proj-inf-adv-evaluate",
+  "type": "Exercise Group",
+  "number": "1.3.35",
+  "title": "Absolute Values and Roots.",
+  "body": " Absolute Values and Roots   Evaluate each limit.                                       "
+},
+{
+  "id": "proj-inf-adv-two-sided",
+  "level": "2",
+  "url": "sec-infinite-limits.html#proj-inf-adv-two-sided",
+  "type": "Exercise Group",
+  "number": "1.3.36",
+  "title": "Trickier Left, Right, and Two-Sided Limits.",
+  "body": " Trickier Left, Right, and Two-Sided Limits   For each function, find the limit from the left, the limit from the right, and the two-sided limit.     , as .   (both sides)     , as .   (both sides)     , as .   The denominator factors as  (both sides)     , as .   The denominator factors as  (both sides)     , as .   Undefined (left), (right), so DNE     , as .   (left), undefined (right), so DNE   "
+},
+{
+  "id": "proj-inf-adv-asymptotes",
+  "level": "2",
+  "url": "sec-infinite-limits.html#proj-inf-adv-asymptotes",
+  "type": "Exercise Group",
+  "number": "1.3.37",
+  "title": "Trickier Vertical Asymptotes.",
+  "body": " Trickier Vertical Asymptotes   Find the vertical asymptotes of each function, and the limits on each side.       : (left), (right); : (left), (right)       : (left), (right); : (left), (right)       : (left), undefined (right)   "
 },
 {
   "id": "sec-limits-at-infinity",
@@ -745,7 +781,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "1.4",
   "title": "Limits at Infinity and End Behavior",
-  "body": " Limits at Infinity and End Behavior    Motivational Example for Limits at Infinity  Consider the function, and its graph: Graph of .   Graph of y = (x^2+3x)\/(x^2-1). Far to the right, the curve flattens out and gets close to the dashed line y = 1.    Previously, we would look at what happens near the vertical asymptotes, and . We can also consider what happens to the function as increases far to the right. As gets larger and larger, the graph flattens out, and gets closer and closer to a value of 1.  To see why, consider the values of the top and the bottom separately, as gets bigger and bigger,                                      Observe that as gets larger, the top and the bottom are about the same size. So, when you divide them, you get about 1.  This is because when is large, is much bigger than everything else. For example, when , is , but is only 3000, and the barely matters at all. In other words, the bigger power wins . We say that is the dominant term , on both the top and the bottom. You may recall from precalculus that the leading term of a polynomial dominates the other terms. So, for large , To describe this with limits, we say that, Here, means that is getting bigger and bigger, or is increasing without bound. Notice that the top and the bottom can both be factored, This is useful for finding the -intercepts and the vertical asymptotes, but it doesn't matter here. For large , only the dominant terms matter.  Similarly, look at what happens far to the left . For example, when , . Again, the dominant terms are and , so the function also approaches 1, We can also say that is a horizontal asymptote of the function.    Reciprocal Function  Consider the function again. Previously, we considered . This time, consider and .                                                    The top is always 1, but the bottom gets larger and larger. When you divide 1 by a bigger and bigger number, you get closer and closer to 0.   Graph of y = 1\/x. Far to the right and far to the left, the points get close to the x-axis.    In other words,     Limits at Infinity, Horizontal Asymptotes, and End Behavior  In summary,   Limits at Infinity      approaches as approaches infinity , or, if gets closer and closer to , as gets larger and larger (increases without bound).     approaches as approaches negative infinity , or, if gets closer and closer to , as gets larger and larger negative (decreases without bound).       Horizontal Asymptotes   A line is a horizontal asymptote of if approaches as approaches or . In other words, either,    In other words,   Two boxes joined by an arrow labeled same thing: a limit at infinity equal to b, and a graph approaching the line y = b.    Intuitively, means is going far to the right on the number line (and means going far to the left on the number line).   Number line with both ends shaded. Jumps to the right get bigger toward infinity, and to the left toward negative infinity.      Curve that approaches the dashed line y = L from below on the right only.     Curve that approaches the dashed line y = L from above on the left only.      Curve that approaches the dashed line y = L from above on both sides.     Similar to infinite limits, the symbol is not a number. Instead, it is used to describe the behavior of a function when the value of its input grows very large.  Related to this, recall that with the standard limit , approaches in that the distance from to gets smaller and smaller. With ,  approaches infinity doesn't similarly mean that the distance between and becomes smaller and smaller , because that doesn't make sense. Instead,    approaches means becomes larger and larger positive    Similarly, approaches means becomes larger and larger negative     The end behavior of a function are the limits and .  Substitute values which are large positive or large negative, and this will typically approximate the end behavior.    Infinite Limits at Infinity  Some functions do not approach any number as increases, because the function just keeps going up, or keeps going down. To describe this, we can use infinite limits, from the previous section.   End Behavior of  Consider the function .   Graph of y = x^2, which goes up on the left and up on the right.    As you go to the right, goes up. For example, , , and . It never settles down to a number, it just keeps increasing without bound. So, we say that the limit is infinity, As you go to the left, also goes up, because the square of a negative number is positive. So,    End Behavior of  Consider the function .   Graph of y = x^3, which goes down on the left and up on the right.    As you go to the right, goes up. However, as you go to the left, goes down , because the cube of a negative number is negative. For example, . So,   You may recall this from precalculus, as the end behavior of a polynomial function. There, we would say that goes up on both sides ( ), and goes down on the left and up on the right ( ). Limits are just another way to write this.  In general, a function can go up or down, on the right or on the left, so there are 4 possibilities.   Infinite Limits at Infinity    approaches infinity as approaches infinity , or , if increases without bound as increases without bound. The other 3 are similar,     Curve that goes up as x goes to the right.     Curve that goes down as x goes to the right.       Curve that goes up as x goes to the left.     Curve that goes down as x goes to the left.        For powers of , it depends on if the power is even or odd. Every even power behaves like , and every odd power behaves like .   Limits at Infinity for Powers of   Let be a positive integer.    If is even, then    If is odd, then        Graphs of x^2, x^4 and x^6, which all go up on both sides.     Graphs of x^3, x^5 and x^7, which all go down on the left and up on the right.     For polynomials with multiple terms, they behave like their highest degree term (or leading term ). Intuitively, this is because the highest degree term is the biggest in size (or dominant ) when is large, so it is the most influential when determining the limit. Therefore, to find the end behavior of a polynomial, you should just look at its leading term.    Summary of Polynomials and End Behavior    The limit of a polynomial is the same as just the limit of its leading term, or,    Therefore, every polynomial function approaches either or as increases without bound in either direction, depending on the degree of the polynomial, and the sign of its leading coefficient (positive or negative).  In summary,    For a polynomial function , its end behavior is given by,   Table of the end behavior of a polynomial, for even or odd degree, and a positive or negative leading coefficient.       The Bigger Power Wins  Consider the limit, At first, it seems like is winning,                                However, the bigger power eventually wins, no matter what the coefficients are. The dominant term is , so    A Negative Leading Coefficient  Consider the limit, The dominant term is . When is a large negative number, is also negative (because 5 is odd), and then multiplying by makes it positive. So,     Powers of in the Denominator  Previously, we saw that approaches 0. What about bigger powers of in the denominator, like and ?   Comparing Powers of in the Denominator  Consider a table of values,                                Observe that they all approach 0. In fact, the bigger the power, the faster it approaches 0. This is because and get very large, and when you divide 1 by a very large number, you get a number very close to 0.    Graph of y = 1\/x^2, which approaches 0 from above on both sides.     Graph of y = 1\/x^3, which approaches 0 from above on the right and from below on the left.     The only difference is on the left. There, is positive, so it approaches 0 from above, and is negative, so it approaches 0 from below. Either way, the limit is 0.   In summary, just like , will also go to 0 as and . Similarly, will do the same thing. In general, any power of in the denominator will go to 0, as long as that power is positive.  Also, the number on the top doesn't matter. For example, also approaches 0, because 5 divided by a very large number is still very close to 0. In general,   Powers of in the Denominator   (for , as long as is defined for negative ).    The power doesn't have to be a whole number. For example, approaches 0 as . However, technically we can't consider , because is not defined for negative .    Limits at Infinity for Rational Functions  Recall that a rational function is a function of the form, where are polynomials.  Intuitively, from pre-calculus, the polynomials and behave like their highest degree terms, and , respectively. Then, the ratio behaves like their ratio,  So, it depends on which one wins, the top or the bottom. In the first example, the top and the bottom had the same power, so it was a tie, and the limit was . Next, consider what happens when one of them wins.   The Bottom Wins  Consider the limit, The dominant term on the top is , and on the bottom is . So, for large , and approaches 0. For example, when , the top is about 4000, but the bottom is about a million. So, Similarly, the limit as is also 0.    The Top Wins  When the top wins, the limit is infinite. However, it could be or , and it depends on if is approaching or . To determine which one, look at what is left after simplifying the dominant terms.    For large , So, it behaves like . On the right, it goes up, and on the left, it goes down,    For large , So, it behaves like , which goes up on both sides,    For large , So, it behaves like , which goes down on the right, and up on the left,     In summary, a rational function behaves like the ratio of the terms of highest degree in the numerator and denominator, as .    Let be polynomial functions, so the degree of is , the degree of is , the leading coefficient of is , and the leading coefficient of is . Then,    If (degree of numerator is less than degree of the denominator), then,    If (degree of numerator is equal to degree of the denominator), then,    If (degree of numerator is greater than degree of the denominator), then the limits at infinity do not exist, and are equal to or , based on,    If , then    If , then And there is no horizontal asymptote.          Dividing by the Highest Power of  So far, we ignored the smaller terms, because they barely matter. To show this algebraically, to determine the limit at infinity of a rational function, divide the numerator and denominator by the highest power of appearing in the denominator. Combined with the fact that .   Dividing When the Powers Are Equal  Consider the limit, The highest power of in the denominator is , so divide every term by , The smaller terms turned into and , which approach 0. This is why we can ignore them.    Dividing When the Bottom Wins  Consider the limit, The highest power of in the denominator is , so divide every term by ,    Dividing When the Top Wins  Consider the limit, The highest power of in the denominator is , so divide every term by , The bottom approaches 5, but the top increases without bound, because of the . So, the limit is .   In summary, to find the limit of a rational function,    Divide the numerator and denominator by the highest power of in the denominator    Use the fact that (if )      More on Horizontal Asymptotes  So far, the graph approached the same number on both sides, or it didn't approach a number at all. However, there are a few other possibilities.   Different on Each Side  Consider the function, and a table of values, on the right and on the left,                                            Observe that on the right, it approaches 2, but on the left, it approaches . This is because for large ,    On the right, , so this is    On the left, , so this is .     Graph that approaches the dashed line y = 2 on the right and the dashed line y = -2 on the left.    Therefore, and the function has two horizontal asymptotes, and .   In general, a function can have 0, 1, or 2 horizontal asymptotes. This is because horizontal asymptotes come from the limit at and , and there are only at most 2 of these. In other words, the number of horizontal asymptotes depends on whether the function has limits as and as , and if they are the same or not.  In contrast, a function can have infinitely many vertical asymptotes (because vertical asymptotes come from values not included in the domain, and there can be infinitely many of these).  It turns out that a rational function (a ratio of two polynomial functions) can have at most 1 horizontal asymptote.   Crossing the Asymptote  Consider the function, The dominant terms are and , so it approaches 1 on both sides, and the horizontal asymptote is .   Graph that crosses the dashed line y = 1 at (-1, 1) and (1, 1), and approaches it on both sides.    This function actually crosses its horizontal asymptote, as pictured in the graph, at and . To find where it crosses algebraically, we want to find where , so set the function equal to 1, and solve for ,   In general, a function can intersect its horizontal asymptotes. A common simplified definition in textbooks is that an asymptote is a line that is approached but never touched by the function, which is technically not true, and is a common misconception. However, it is true that a function cannot intersect its vertical asymptote. This is because a vertical asymptote represents an value that is not in the domain of the function, so it cannot have a point at that value.  In fact, a function can intersect its horizontal asymptote infinitely many times, as shown in the next example.   Crossing Infinitely Many Times  For example, the function has a horizontal asymptote of (the -axis), and the function has infinitely many -intercepts. In particular, it has -intercepts at where is an integer.   Graph of y = (sin x)\/x, a wave that gets smaller on both sides and keeps crossing the x-axis.    The top is always between and 1, but the bottom gets larger and larger, so the function gets closer and closer to 0, even though it keeps crossing it.   In general, these are some of the possibilities,     Curve that approaches the dashed line y = L on the right and the dashed line y = M on the left.     Curve that crosses the dashed line y = L in the middle, and approaches it on both sides.       Wave that keeps crossing the dashed line y = L, and gets closer to it on the right.     Curve that goes up on the right and down on the left.        Examples   Horizontal Asymptotes from a Graph ( )   Use the graph of to find each value.   Graph of f from x = -15 to 15, with two dashed horizontal lines.                   Find the horizontal asymptotes.   and     Horizontal and Vertical Asymptotes from a Graph ( )   Use the graph of to find each value.   Graph of f from x = -4 to 6, in two pieces, with two dashed horizontal lines and one dashed vertical line.                               Find the horizontal asymptotes.   and     Find the vertical asymptotes.       Limits at Infinity from a Table ( )   Use the table of values of to estimate each limit.                                               Filling in a Table ( )   Fill in the table, and use it to estimate and .                                    3 (both)    Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                                                                                 Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                                                                                 Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                                                               Limits on Both Ends ( )   For each function, find and .       (both)       (both)       (both)       and       (both)       0 (both)       2 (both)       and       2 (both)       and       1 (both)       (both)       (both)       0 (both)       and       (both)       and       5 (both)       0 (both)     Horizontal Asymptotes ( )   Find the horizontal asymptote of each function, if any.                                                                 Horizontal and Vertical Asymptotes ( )   Find the horizontal and vertical asymptotes of each function, if any.       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;     Horizontal and Vertical Asymptotes ( )   Find the horizontal and vertical asymptotes of each function, if any.       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;     Asymptotes from a Graph ( )   Use the graph of to find each value.   Graph of f from x = -7 to 8, in four pieces, with a dot at (-2, 1).                                           Find the horizontal asymptotes.   and     Find the vertical asymptotes.   , , and     Asymptotes and Jumps from a Graph ( )   Use the graph of to find each value.   Graph of f from x = -7 to 10. Dots at (-3, -2), (2, 3) and (4, 1), and open circles at (-3, 0) and (4, 2).                                 DNE                                   Find the horizontal asymptotes.   and     Find the vertical asymptotes.   and     Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                                                                                 Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                                                                                 Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                                                                                 Limits on Both Ends ( )   For each function, find and .       (both)       and       and       0 (both)       (both)       (both)       (both)       (both)       2 (both)       (both)       0 (both)       3 (both)       and       and       7 (both)       0 (both)       and       2 (both)       and       and       (both)       0 (both)       and       (both)       4 (both)       (both)     Dominant Terms ( )   For each function, use the dominant terms to find the simpler function that it behaves like for large . Then, find the horizontal asymptote, if any.       , no horizontal asymptote       , so the horizontal asymptote is       , no horizontal asymptote       3, so the horizontal asymptote is       , no horizontal asymptote       , so the horizontal asymptote is       2, so the horizontal asymptote is       , no horizontal asymptote       , no horizontal asymptote       , no horizontal asymptote       2, so the horizontal asymptote is       , no horizontal asymptote       , no horizontal asymptote       , no horizontal asymptote       , no horizontal asymptote       , no horizontal asymptote       , so the horizontal asymptote is       , no horizontal asymptote     Horizontal Asymptotes ( )   Find the horizontal asymptote of each function, if any.                                     None                       Horizontal and Vertical Asymptotes ( )   Find the horizontal and vertical asymptotes of each function, if any.       ; and       ; and       ; and       ;       ; and       ; and       ; and       ; and       ;       ; and       ; and       ; and       ;       ; and       ; and       ;       ;       ; and       ; and       ;       ; and       ; and       ;       ; and       ; and       ; and     Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                           Limits on Both Ends ( )   For each function, find and .       (both)       (both)       and       (both)       (both)       (both)       (both)       (both)       (both)       (both)       4 (both)       5 (both)       (both)       and       1 (both)     Horizontal and Vertical Asymptotes ( )   Find the horizontal and vertical asymptotes of each function, if any.       , no vertical asymptotes       ;       None       , no vertical asymptotes       ; and       No horizontal asymptote;       No horizontal asymptote;       ; and       ;       ;       ; and       None       ; and       ; and       ; , , and       ; and       ; and       No horizontal asymptote; and      Advanced Examples   A Piecewise Function   Consider the function, Find each value.                             Another Piecewise Function   Consider the function, Find each value.                             Trickier Limits at Infinity   Evaluate each limit.                             Factored Polynomials   For each function, find and .       (both)       and       and       and     Factored Rational Functions   Find the horizontal asymptote of each function, if any.                 An Unknown Power   Let , where is a whole number. For which values of is the horizontal asymptote ?      A Cubic Denominator   Find the horizontal and vertical asymptotes of .   is a zero of the denominator  ; , , and    Crossing the Horizontal Asymptote   Find the point where the graph of crosses its horizontal asymptote.   Find the horizontal asymptote first, then set equal to it     "
+  "body": " Limits at Infinity and End Behavior    Motivational Example for Limits at Infinity  Consider the function, and its graph: Graph of .   Graph of y = (x^2+3x)\/(x^2-1). Far to the right, the curve flattens out and gets close to the dashed line y = 1.    Previously, we would look at what happens near the vertical asymptotes, and . We can also consider what happens to the function as increases far to the right. As gets larger and larger, the graph flattens out, and gets closer and closer to a value of 1.  To see why, consider the values of the top and the bottom separately, as gets bigger and bigger,                                      Observe that as gets larger, the top and the bottom are about the same size. So, when you divide them, you get about 1.  This is because when is large, is much bigger than everything else. For example, when , is , but is only 3000, and the barely matters at all. In other words, the bigger power wins . We say that is the dominant term , on both the top and the bottom. You may recall from precalculus that the leading term of a polynomial dominates the other terms. So, for large , To describe this with limits, we say that, Here, means that is getting bigger and bigger, or is increasing without bound. Notice that the top and the bottom can both be factored, This is useful for finding the -intercepts and the vertical asymptotes, but it doesn't matter here. For large , only the dominant terms matter.  Similarly, look at what happens far to the left . For example, when , . Again, the dominant terms are and , so the function also approaches 1, We can also say that is a horizontal asymptote of the function.    Reciprocal Function  Consider the function again. Previously, we considered . This time, consider and .                                                    The top is always 1, but the bottom gets larger and larger. When you divide 1 by a bigger and bigger number, you get closer and closer to 0.   Graph of y = 1\/x. Far to the right and far to the left, the points get close to the x-axis.    In other words,     Limits at Infinity, Horizontal Asymptotes, and End Behavior  In summary,   Limits at Infinity      approaches as approaches infinity , or, if gets closer and closer to , as gets larger and larger (increases without bound).     approaches as approaches negative infinity , or, if gets closer and closer to , as gets larger and larger negative (decreases without bound).      Intuitively, means is going far to the right on the number line (and means going far to the left on the number line).   Number line with both ends shaded. Jumps to the right get bigger toward infinity, and to the left toward negative infinity.     Horizontal Asymptotes   A line is a horizontal asymptote of if approaches as approaches or . In other words, either,    In other words, limits at infinity and horizontal asymptotes are both describing the same behavior,   Two boxes joined by an arrow labeled same thing: a limit at infinity equal to b, and a graph approaching the line y = b.      Curve that approaches the dashed line y = L from below on the right only.     Curve that approaches the dashed line y = L from above on the left only.      Curve that approaches the dashed line y = L from above on both sides.     Similar to infinite limits, the symbol is not a number. Instead, it is used to describe the behavior of a function when the value of its input grows very large.  Related to this, recall that with the standard limit , approaches in that the distance from to gets smaller and smaller. With ,  approaches infinity doesn't similarly mean that the distance between and becomes smaller and smaller , because that doesn't make sense. Instead,    approaches means becomes larger and larger positive    Similarly, approaches means becomes larger and larger negative     The end behavior of a function are the limits and .  Substitute values which are large positive or large negative, and this will typically approximate the end behavior.    Infinite Limits at Infinity  Some functions do not approach any number as increases, because the function just keeps going up, or keeps going down. To describe this, we can use infinite limits, from the previous section.   End Behavior of  Consider the function .   Graph of y = x^2, which goes up on the left and up on the right.    As you go to the right, goes up. For example, , , and . It never settles down to a number, it just keeps increasing without bound. So, we say that the limit is infinity, As you go to the left, also goes up, because the square of a negative number is positive. So,    End Behavior of  Consider the function .   Graph of y = x^3, which goes down on the left and up on the right.    As you go to the right, goes up. However, as you go to the left, goes down , because the cube of a negative number is negative. For example, . So,   You may recall this from precalculus, as the end behavior of a polynomial function. There, we would say that goes up on both sides ( ), and goes down on the left and up on the right ( ). Limits are just another way to write this.  In general, a function can go up or down, on the right or on the left, so there are 4 possibilities.   Infinite Limits at Infinity    approaches infinity as approaches infinity , or , if increases without bound as increases without bound. The other 3 are similar,     Curve that goes up as x goes to the right.     Curve that goes down as x goes to the right.       Curve that goes up as x goes to the left.     Curve that goes down as x goes to the left.        For powers of , it depends on if the power is even or odd. Every even power behaves like , and every odd power behaves like .   Limits at Infinity for Powers of   Let be a positive integer.    If is even, then    If is odd, then        Graphs of x^2, x^4 and x^6, which all go up on both sides.     Graphs of x^3, x^5 and x^7, which all go down on the left and up on the right.      The Bigger Power Wins  Consider the limit, At first, it seems like is winning,                                However, the bigger power eventually wins, no matter what the coefficients are. The dominant term is , so    A Negative Leading Coefficient  Consider the limit, The dominant term is . When is a large negative number, is also negative (because 5 is odd), and then multiplying by makes it positive. So,   In general, for polynomials with multiple terms, they behave like their highest degree term (or leading term ). Intuitively, this is because the highest degree term is the biggest in size (or dominant ) when is large, so it is the most influential when determining the limit. Therefore, to find the end behavior of a polynomial, you should just look at its leading term.    The limit of a polynomial is the same as just the limit of its leading term, or,    Therefore, every polynomial function approaches either or as increases without bound in either direction, depending on the degree of the polynomial, and the sign of its leading coefficient (positive or negative).    Summary of Polynomials and End Behavior  In summary,    For a polynomial function , its end behavior is given by,   Table of the end behavior of a polynomial, for even or odd degree, and a positive or negative leading coefficient.        Powers of in the Denominator  Previously, we saw that approaches 0. What about bigger powers of in the denominator, like and ?   Comparing Powers of in the Denominator  Consider a table of values,                                Observe that they all approach 0. In fact, the bigger the power, the faster it approaches 0. This is because and get very large, and when you divide 1 by a very large number, you get a number very close to 0.    Graph of y = 1\/x^2, which approaches 0 from above on both sides.     Graph of y = 1\/x^3, which approaches 0 from above on the right and from below on the left.     The only difference is on the left. There, is positive, so it approaches 0 from above, and is negative, so it approaches 0 from below. Either way, the limit is 0.   In summary, just like , will also go to 0 as and . Similarly, will do the same thing. In general, any power of in the denominator will go to 0, as long as that power is positive.  Also, the number on the top doesn't matter. For example, also approaches 0, because 5 divided by a very large number is still very close to 0. In general,   Powers of in the Denominator   (for , as long as is defined for negative ).    The power doesn't have to be a whole number. For example, approaches 0 as . However, technically we can't consider , because is not defined for negative .    Limits at Infinity for Rational Functions  For rational functions (functions which are written as fractions), we can use the same dominance analysis as with polynomials, applied to both the numerator and denominator.  So, it depends on which one wins, the top or the bottom, or if it's a tie.   A Tie  Consider the limit, The dominant term on the top is , and on the bottom is . Similar to the first example, they have the same power, so it's a tie. So, for large , The cancels, and what is left is just the ratio of the leading coefficients. So, Similarly, the limit as is also .    The Bottom Wins  Consider the limit, The dominant term on the top is , and on the bottom is . So, for large , and approaches 0. For example, when , the top is about 4000, but the bottom is about a million. So, Similarly, the limit as is also 0.    The Top Wins  When the top wins, the limit is infinite. However, it could be or , and it depends on if is approaching or . To determine which one, look at what is left after simplifying the dominant terms. For example, consider the function, For large , So, it behaves like . On the right, it goes up, and on the left, it goes down,    The Top Wins, Same on Both Sides  Consider the function, For large , So, it behaves like , which goes up on both sides,   In summary, recall that a rational function is of the form, A rational function behaves like the ratio of the terms of highest degree in the numerator and denominator, as .    Let be polynomial functions, so the degree of is , the degree of is , the leading coefficient of is , and the leading coefficient of is . Then,    If (degree of numerator is less than degree of the denominator), then,    If (degree of numerator is equal to degree of the denominator), then,    If (degree of numerator is greater than degree of the denominator), then the limits at infinity do not exist, but instead are equal to or , based on their signs (positive or negative) and difference between the powers. Also, there is no horizontal asymptote.        Dividing by the Highest Power of  So far, we ignored the smaller terms, because they barely matter. To show this algebraically, to determine the limit at infinity of a rational function, divide the numerator and denominator by the highest power of appearing in the denominator. Combined with the fact that .   Dividing When the Powers Are Equal  Consider the limit, The highest power of in the denominator is , so divide every term by , The smaller terms turned into and , which approach 0. This is why we can ignore them.    Dividing When the Bottom Wins  Consider the limit, The highest power of in the denominator is , so divide every term by ,    Dividing When the Top Wins  Consider the limit, The highest power of in the denominator is , so divide every term by , The bottom approaches 5, but the top increases without bound, because of the . So, the limit is .   In summary, to find the limit of a rational function,    Divide the numerator and denominator by the highest power of in the denominator    Use the fact that (if )      More on Horizontal Asymptotes  So far, the graph approached the same number on both sides, or it didn't approach a number at all. However, there are a few other possibilities.   Different on Each Side  Consider the function, and a table of values, on the right and on the left,                                            Observe that on the right, it approaches 2, but on the left, it approaches . This is because for large ,    On the right, , so this is    On the left, , so this is .     Graph that approaches the dashed line y = 2 on the right and the dashed line y = -2 on the left.    Therefore, and the function has two horizontal asymptotes, and .   In general, a function can have 0, 1, or 2 horizontal asymptotes. This is because horizontal asymptotes come from the limit at and , and there are only at most 2 of these. In other words, the number of horizontal asymptotes depends on whether the function has limits as and as , and if they are the same or not.  In contrast, a function can have infinitely many vertical asymptotes (because vertical asymptotes come from values not included in the domain, and there can be infinitely many of these).  It turns out that a rational function (a ratio of two polynomial functions) can have at most 1 horizontal asymptote.   Crossing the Asymptote  Consider the function, The dominant terms are and , so it approaches 1 on both sides, and the horizontal asymptote is .   Graph that crosses the dashed line y = 1 at (-1, 1) and (1, 1), and approaches it on both sides.    This function actually crosses its horizontal asymptote, as pictured in the graph, at and . To find where it crosses algebraically, we want to find where , so set the function equal to 1, and solve for ,   In general, a function can intersect its horizontal asymptotes. A common simplified definition in textbooks is that an asymptote is a line that is approached but never touched by the function, which is technically not true, and is a common misconception. However, it is true that a function cannot intersect its vertical asymptote. This is because a vertical asymptote represents an value that is not in the domain of the function, so it cannot have a point at that value.  In fact, a function can intersect its horizontal asymptote infinitely many times, as shown in the next example.   Crossing Infinitely Many Times  For example, the function has a horizontal asymptote of (the -axis), and the function has infinitely many -intercepts. In particular, it has -intercepts at where is an integer.   Graph of y = (sin x)\/x, a wave that gets smaller on both sides and keeps crossing the x-axis.    The top is always between and 1, but the bottom gets larger and larger, so the function gets closer and closer to 0, even though it keeps crossing it.   In general, these are some of the possibilities,     Curve that approaches the dashed line y = L on the right and the dashed line y = M on the left.     Curve that crosses the dashed line y = L in the middle, and approaches it on both sides.       Wave that keeps crossing the dashed line y = L, and gets closer to it on the right.     Curve that goes up on the right and down on the left.        Examples   Horizontal Asymptotes from a Graph ( )   Use the graph of to find each value.   Graph of f from x = -15 to 15, with two dashed horizontal lines.                   Find the horizontal asymptotes.   and     Horizontal and Vertical Asymptotes from a Graph ( )   Use the graph of to find each value.   Graph of f from x = -4 to 6, in two pieces, with two dashed horizontal lines and one dashed vertical line.                               Find the horizontal asymptotes.   and     Find the vertical asymptotes.       Limits at Infinity from a Table ( )   Use the table of values of to estimate each limit.                                               Filling in a Table ( )   Fill in the table, and use it to estimate and .                                    3 (both)    Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                                                                                 Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                                                                                 Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                                                               Limits on Both Ends ( )   For each function, find and .       (both)       (both)       (both)       and       (both)       0 (both)       2 (both)       and       2 (both)       and       1 (both)       (both)       (both)       0 (both)       and       (both)       and       5 (both)       0 (both)     Horizontal Asymptotes ( )   Find the horizontal asymptote of each function, if any.                                                                 Horizontal and Vertical Asymptotes ( )   Find the horizontal and vertical asymptotes of each function, if any.       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;     Horizontal and Vertical Asymptotes ( )   Find the horizontal and vertical asymptotes of each function, if any.       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;     Asymptotes from a Graph ( )   Use the graph of to find each value.   Graph of f from x = -7 to 8, in four pieces, with a dot at (-2, 1).                                           Find the horizontal asymptotes.   and     Find the vertical asymptotes.   , , and     Asymptotes and Jumps from a Graph ( )   Use the graph of to find each value.   Graph of f from x = -7 to 10. Dots at (-3, -2), (2, 3) and (4, 1), and open circles at (-3, 0) and (4, 2).                                 DNE                                   Find the horizontal asymptotes.   and     Find the vertical asymptotes.   and     Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                                                                                 Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                                                                                 Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                                                                                 Limits on Both Ends ( )   For each function, find and .       (both)       and       and       0 (both)       (both)       (both)       (both)       (both)       2 (both)       (both)       0 (both)       3 (both)       and       and       7 (both)       0 (both)       and       2 (both)       and       and       (both)       0 (both)       and       (both)       4 (both)       (both)     Dominant Terms ( )   For each function, use the dominant terms to find the simpler function that it behaves like for large . Then, find the horizontal asymptote, if any.       , no horizontal asymptote       , so the horizontal asymptote is       , no horizontal asymptote       3, so the horizontal asymptote is       , no horizontal asymptote       , so the horizontal asymptote is       2, so the horizontal asymptote is       , no horizontal asymptote       , no horizontal asymptote       , no horizontal asymptote       2, so the horizontal asymptote is       , no horizontal asymptote       , no horizontal asymptote       , no horizontal asymptote       , no horizontal asymptote       , no horizontal asymptote       , so the horizontal asymptote is       , no horizontal asymptote     Horizontal Asymptotes ( )   Find the horizontal asymptote of each function, if any.                                     None                       Horizontal and Vertical Asymptotes ( )   Find the horizontal and vertical asymptotes of each function, if any.       ; and       ; and       ; and       ;       ; and       ; and       ; and       ; and       ;       ; and       ; and       ; and       ;       ; and       ; and       ;       ;       ; and       ; and       ;       ; and       ; and       ;       ; and       ; and       ; and     Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                           Limits on Both Ends ( )   For each function, find and .       (both)       (both)       and       (both)       (both)       (both)       (both)       (both)       (both)       (both)       4 (both)       5 (both)       (both)       and       1 (both)     Horizontal and Vertical Asymptotes ( )   Find the horizontal and vertical asymptotes of each function, if any.       , no vertical asymptotes       ;       None       , no vertical asymptotes       ; and       No horizontal asymptote;       No horizontal asymptote;       ; and       ;       ;       ; and       None       ; and       ; and       ; , , and       ; and       ; and       No horizontal asymptote; and      Advanced Examples   A Piecewise Function   Consider the function, Find each value.                             Another Piecewise Function   Consider the function, Find each value.                             Trickier Limits at Infinity   Evaluate each limit.                             Factored Polynomials   For each function, find and .       (both)       and       and       and     Factored Rational Functions   Find the horizontal asymptote of each function, if any.                 An Unknown Power   Let , where is a whole number. For which values of is the horizontal asymptote ?      A Cubic Denominator   Find the horizontal and vertical asymptotes of .   is a zero of the denominator  ; , , and    Crossing the Horizontal Asymptote   Find the point where the graph of crosses its horizontal asymptote.   Find the horizontal asymptote first, then set equal to it     "
 },
 {
   "id": "ex-limit-at-infinity-intro",
@@ -838,9 +874,27 @@ var ptx_lunr_docs = [
   "body": " Limits at Infinity for Powers of   Let be a positive integer.    If is even, then    If is odd, then     "
 },
 {
-  "id": "subsec-infinite-limits-at-infinity-11",
+  "id": "ex-bigger-power-wins",
   "level": "2",
-  "url": "sec-limits-at-infinity.html#subsec-infinite-limits-at-infinity-11",
+  "url": "sec-limits-at-infinity.html#ex-bigger-power-wins",
+  "type": "Example",
+  "number": "1.4.10",
+  "title": "The Bigger Power Wins.",
+  "body": " The Bigger Power Wins  Consider the limit, At first, it seems like is winning,                                However, the bigger power eventually wins, no matter what the coefficients are. The dominant term is , so  "
+},
+{
+  "id": "ex-negative-leading-coefficient",
+  "level": "2",
+  "url": "sec-limits-at-infinity.html#ex-negative-leading-coefficient",
+  "type": "Example",
+  "number": "1.4.11",
+  "title": "A Negative Leading Coefficient.",
+  "body": " A Negative Leading Coefficient  Consider the limit, The dominant term is . When is a large negative number, is also negative (because 5 is odd), and then multiplying by makes it positive. So,  "
+},
+{
+  "id": "subsec-infinite-limits-at-infinity-13",
+  "level": "2",
+  "url": "sec-limits-at-infinity.html#subsec-infinite-limits-at-infinity-13",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -851,7 +905,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#thm-polynomial-leading-term",
   "type": "Theorem",
-  "number": "1.4.10",
+  "number": "1.4.12",
   "title": "",
   "body": "  The limit of a polynomial is the same as just the limit of its leading term, or,   "
 },
@@ -860,27 +914,9 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#thm-polynomial-end-behavior",
   "type": "Theorem",
-  "number": "1.4.11",
+  "number": "1.4.13",
   "title": "",
   "body": "  For a polynomial function , its end behavior is given by,   Table of the end behavior of a polynomial, for even or odd degree, and a positive or negative leading coefficient.     "
-},
-{
-  "id": "ex-bigger-power-wins",
-  "level": "2",
-  "url": "sec-limits-at-infinity.html#ex-bigger-power-wins",
-  "type": "Example",
-  "number": "1.4.12",
-  "title": "The Bigger Power Wins.",
-  "body": " The Bigger Power Wins  Consider the limit, At first, it seems like is winning,                                However, the bigger power eventually wins, no matter what the coefficients are. The dominant term is , so  "
-},
-{
-  "id": "ex-negative-leading-coefficient",
-  "level": "2",
-  "url": "sec-limits-at-infinity.html#ex-negative-leading-coefficient",
-  "type": "Example",
-  "number": "1.4.13",
-  "title": "A Negative Leading Coefficient.",
-  "body": " A Negative Leading Coefficient  Consider the limit, The dominant term is . When is a large negative number, is also negative (because 5 is odd), and then multiplying by makes it positive. So,  "
 },
 {
   "id": "ex-powers-in-denominator",
@@ -901,11 +937,20 @@ var ptx_lunr_docs = [
   "body": " Powers of in the Denominator   (for , as long as is defined for negative ).   "
 },
 {
+  "id": "ex-tie",
+  "level": "2",
+  "url": "sec-limits-at-infinity.html#ex-tie",
+  "type": "Example",
+  "number": "1.4.16",
+  "title": "A Tie.",
+  "body": " A Tie  Consider the limit, The dominant term on the top is , and on the bottom is . Similar to the first example, they have the same power, so it's a tie. So, for large , The cancels, and what is left is just the ratio of the leading coefficients. So, Similarly, the limit as is also .  "
+},
+{
   "id": "ex-bottom-wins",
   "level": "2",
   "url": "sec-limits-at-infinity.html#ex-bottom-wins",
   "type": "Example",
-  "number": "1.4.16",
+  "number": "1.4.17",
   "title": "The Bottom Wins.",
   "body": " The Bottom Wins  Consider the limit, The dominant term on the top is , and on the bottom is . So, for large , and approaches 0. For example, when , the top is about 4000, but the bottom is about a million. So, Similarly, the limit as is also 0.  "
 },
@@ -914,25 +959,34 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#ex-top-wins",
   "type": "Example",
-  "number": "1.4.17",
+  "number": "1.4.18",
   "title": "The Top Wins.",
-  "body": " The Top Wins  When the top wins, the limit is infinite. However, it could be or , and it depends on if is approaching or . To determine which one, look at what is left after simplifying the dominant terms.    For large , So, it behaves like . On the right, it goes up, and on the left, it goes down,    For large , So, it behaves like , which goes up on both sides,    For large , So, it behaves like , which goes down on the right, and up on the left,    "
+  "body": " The Top Wins  When the top wins, the limit is infinite. However, it could be or , and it depends on if is approaching or . To determine which one, look at what is left after simplifying the dominant terms. For example, consider the function, For large , So, it behaves like . On the right, it goes up, and on the left, it goes down,  "
+},
+{
+  "id": "ex-top-wins-both",
+  "level": "2",
+  "url": "sec-limits-at-infinity.html#ex-top-wins-both",
+  "type": "Example",
+  "number": "1.4.19",
+  "title": "The Top Wins, Same on Both Sides.",
+  "body": " The Top Wins, Same on Both Sides  Consider the function, For large , So, it behaves like , which goes up on both sides,  "
 },
 {
   "id": "thm-rational-at-infinity",
   "level": "2",
   "url": "sec-limits-at-infinity.html#thm-rational-at-infinity",
   "type": "Theorem",
-  "number": "1.4.18",
+  "number": "1.4.20",
   "title": "",
-  "body": "  Let be polynomial functions, so the degree of is , the degree of is , the leading coefficient of is , and the leading coefficient of is . Then,    If (degree of numerator is less than degree of the denominator), then,    If (degree of numerator is equal to degree of the denominator), then,    If (degree of numerator is greater than degree of the denominator), then the limits at infinity do not exist, and are equal to or , based on,    If , then    If , then And there is no horizontal asymptote.       "
+  "body": "  Let be polynomial functions, so the degree of is , the degree of is , the leading coefficient of is , and the leading coefficient of is . Then,    If (degree of numerator is less than degree of the denominator), then,    If (degree of numerator is equal to degree of the denominator), then,    If (degree of numerator is greater than degree of the denominator), then the limits at infinity do not exist, but instead are equal to or , based on their signs (positive or negative) and difference between the powers. Also, there is no horizontal asymptote.     "
 },
 {
   "id": "ex-divide-tie",
   "level": "2",
   "url": "sec-limits-at-infinity.html#ex-divide-tie",
   "type": "Example",
-  "number": "1.4.19",
+  "number": "1.4.21",
   "title": "Dividing When the Powers Are Equal.",
   "body": " Dividing When the Powers Are Equal  Consider the limit, The highest power of in the denominator is , so divide every term by , The smaller terms turned into and , which approach 0. This is why we can ignore them.  "
 },
@@ -941,7 +995,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#ex-divide-bottom-wins",
   "type": "Example",
-  "number": "1.4.20",
+  "number": "1.4.22",
   "title": "Dividing When the Bottom Wins.",
   "body": " Dividing When the Bottom Wins  Consider the limit, The highest power of in the denominator is , so divide every term by ,  "
 },
@@ -950,7 +1004,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#ex-divide-top-wins",
   "type": "Example",
-  "number": "1.4.21",
+  "number": "1.4.23",
   "title": "Dividing When the Top Wins.",
   "body": " Dividing When the Top Wins  Consider the limit, The highest power of in the denominator is , so divide every term by , The bottom approaches 5, but the top increases without bound, because of the . So, the limit is .  "
 },
@@ -959,7 +1013,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#ex-different-each-side",
   "type": "Example",
-  "number": "1.4.22",
+  "number": "1.4.24",
   "title": "Different on Each Side.",
   "body": " Different on Each Side  Consider the function, and a table of values, on the right and on the left,                                            Observe that on the right, it approaches 2, but on the left, it approaches . This is because for large ,    On the right, , so this is    On the left, , so this is .     Graph that approaches the dashed line y = 2 on the right and the dashed line y = -2 on the left.    Therefore, and the function has two horizontal asymptotes, and .  "
 },
@@ -968,7 +1022,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#ex-crossing-asymptote",
   "type": "Example",
-  "number": "1.4.23",
+  "number": "1.4.25",
   "title": "Crossing the Asymptote.",
   "body": " Crossing the Asymptote  Consider the function, The dominant terms are and , so it approaches 1 on both sides, and the horizontal asymptote is .   Graph that crosses the dashed line y = 1 at (-1, 1) and (1, 1), and approaches it on both sides.    This function actually crosses its horizontal asymptote, as pictured in the graph, at and . To find where it crosses algebraically, we want to find where , so set the function equal to 1, and solve for ,  "
 },
@@ -977,7 +1031,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#ex-crossing-infinitely",
   "type": "Example",
-  "number": "1.4.24",
+  "number": "1.4.26",
   "title": "Crossing Infinitely Many Times.",
   "body": " Crossing Infinitely Many Times  For example, the function has a horizontal asymptote of (the -axis), and the function has infinitely many -intercepts. In particular, it has -intercepts at where is an integer.   Graph of y = (sin x)\/x, a wave that gets smaller on both sides and keeps crossing the x-axis.    The top is always between and 1, but the bottom gets larger and larger, so the function gets closer and closer to 0, even though it keeps crossing it.  "
 },
@@ -986,7 +1040,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-graph-1",
   "type": "Exercise Group",
-  "number": "1.4.25",
+  "number": "1.4.27",
   "title": "Horizontal Asymptotes from a Graph (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " Horizontal Asymptotes from a Graph ( )   Use the graph of to find each value.   Graph of f from x = -15 to 15, with two dashed horizontal lines.                   Find the horizontal asymptotes.   and   "
 },
@@ -995,7 +1049,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-graph-2",
   "type": "Exercise Group",
-  "number": "1.4.26",
+  "number": "1.4.28",
   "title": "Horizontal and Vertical Asymptotes from a Graph (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " Horizontal and Vertical Asymptotes from a Graph ( )   Use the graph of to find each value.   Graph of f from x = -4 to 6, in two pieces, with two dashed horizontal lines and one dashed vertical line.                               Find the horizontal asymptotes.   and     Find the vertical asymptotes.     "
 },
@@ -1004,7 +1058,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-table",
   "type": "Exercise Group",
-  "number": "1.4.27",
+  "number": "1.4.29",
   "title": "Limits at Infinity from a Table (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " Limits at Infinity from a Table ( )   Use the table of values of to estimate each limit.                                             "
 },
@@ -1013,7 +1067,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#exer-end-fill-table",
   "type": "Checkpoint",
-  "number": "1.4.28",
+  "number": "1.4.30",
   "title": "Filling in a Table (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " Filling in a Table ( )   Fill in the table, and use it to estimate and .                                    3 (both)  "
 },
@@ -1022,7 +1076,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-evaluate-1",
   "type": "Exercise Group",
-  "number": "1.4.29",
+  "number": "1.4.31",
   "title": "Evaluating Limits at Infinity (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                                                                               "
 },
@@ -1031,7 +1085,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-evaluate-2",
   "type": "Exercise Group",
-  "number": "1.4.30",
+  "number": "1.4.32",
   "title": "Evaluating Limits at Infinity (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                                                                               "
 },
@@ -1040,7 +1094,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-evaluate-3",
   "type": "Exercise Group",
-  "number": "1.4.31",
+  "number": "1.4.33",
   "title": "Evaluating Limits at Infinity (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                                                             "
 },
@@ -1049,7 +1103,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-both-1",
   "type": "Exercise Group",
-  "number": "1.4.32",
+  "number": "1.4.34",
   "title": "Limits on Both Ends (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " Limits on Both Ends ( )   For each function, find and .       (both)       (both)       (both)       and       (both)       0 (both)       2 (both)       and       2 (both)       and       1 (both)       (both)       (both)       0 (both)       and       (both)       and       5 (both)       0 (both)   "
 },
@@ -1058,7 +1112,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-ha-1",
   "type": "Exercise Group",
-  "number": "1.4.33",
+  "number": "1.4.35",
   "title": "Horizontal Asymptotes (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " Horizontal Asymptotes ( )   Find the horizontal asymptote of each function, if any.                                                               "
 },
@@ -1067,7 +1121,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-asymptotes-1",
   "type": "Exercise Group",
-  "number": "1.4.34",
+  "number": "1.4.36",
   "title": "Horizontal and Vertical Asymptotes (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " Horizontal and Vertical Asymptotes ( )   Find the horizontal and vertical asymptotes of each function, if any.       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;   "
 },
@@ -1076,7 +1130,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-asymptotes-2",
   "type": "Exercise Group",
-  "number": "1.4.35",
+  "number": "1.4.37",
   "title": "Horizontal and Vertical Asymptotes (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " Horizontal and Vertical Asymptotes ( )   Find the horizontal and vertical asymptotes of each function, if any.       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;       ;   "
 },
@@ -1085,7 +1139,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-graph-3",
   "type": "Exercise Group",
-  "number": "1.4.36",
+  "number": "1.4.38",
   "title": "Asymptotes from a Graph (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Asymptotes from a Graph ( )   Use the graph of to find each value.   Graph of f from x = -7 to 8, in four pieces, with a dot at (-2, 1).                                           Find the horizontal asymptotes.   and     Find the vertical asymptotes.   , , and   "
 },
@@ -1094,7 +1148,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-graph-4",
   "type": "Exercise Group",
-  "number": "1.4.37",
+  "number": "1.4.39",
   "title": "Asymptotes and Jumps from a Graph (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Asymptotes and Jumps from a Graph ( )   Use the graph of to find each value.   Graph of f from x = -7 to 10. Dots at (-3, -2), (2, 3) and (4, 1), and open circles at (-3, 0) and (4, 2).                                 DNE                                   Find the horizontal asymptotes.   and     Find the vertical asymptotes.   and   "
 },
@@ -1103,7 +1157,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-evaluate-4",
   "type": "Exercise Group",
-  "number": "1.4.38",
+  "number": "1.4.40",
   "title": "Evaluating Limits at Infinity (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                                                                               "
 },
@@ -1112,7 +1166,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-evaluate-5",
   "type": "Exercise Group",
-  "number": "1.4.39",
+  "number": "1.4.41",
   "title": "Evaluating Limits at Infinity (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                                                                               "
 },
@@ -1121,7 +1175,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-evaluate-6",
   "type": "Exercise Group",
-  "number": "1.4.40",
+  "number": "1.4.42",
   "title": "Evaluating Limits at Infinity (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                                                                               "
 },
@@ -1130,7 +1184,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-both-2",
   "type": "Exercise Group",
-  "number": "1.4.41",
+  "number": "1.4.43",
   "title": "Limits on Both Ends (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Limits on Both Ends ( )   For each function, find and .       (both)       and       and       0 (both)       (both)       (both)       (both)       (both)       2 (both)       (both)       0 (both)       3 (both)       and       and       7 (both)       0 (both)       and       2 (both)       and       and       (both)       0 (both)       and       (both)       4 (both)       (both)   "
 },
@@ -1139,7 +1193,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-dominant",
   "type": "Exercise Group",
-  "number": "1.4.42",
+  "number": "1.4.44",
   "title": "Dominant Terms (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Dominant Terms ( )   For each function, use the dominant terms to find the simpler function that it behaves like for large . Then, find the horizontal asymptote, if any.       , no horizontal asymptote       , so the horizontal asymptote is       , no horizontal asymptote       3, so the horizontal asymptote is       , no horizontal asymptote       , so the horizontal asymptote is       2, so the horizontal asymptote is       , no horizontal asymptote       , no horizontal asymptote       , no horizontal asymptote       2, so the horizontal asymptote is       , no horizontal asymptote       , no horizontal asymptote       , no horizontal asymptote       , no horizontal asymptote       , no horizontal asymptote       , so the horizontal asymptote is       , no horizontal asymptote   "
 },
@@ -1148,7 +1202,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-ha-2",
   "type": "Exercise Group",
-  "number": "1.4.43",
+  "number": "1.4.45",
   "title": "Horizontal Asymptotes (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Horizontal Asymptotes ( )   Find the horizontal asymptote of each function, if any.                                     None                     "
 },
@@ -1157,7 +1211,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-asymptotes-3",
   "type": "Exercise Group",
-  "number": "1.4.44",
+  "number": "1.4.46",
   "title": "Horizontal and Vertical Asymptotes (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Horizontal and Vertical Asymptotes ( )   Find the horizontal and vertical asymptotes of each function, if any.       ; and       ; and       ; and       ;       ; and       ; and       ; and       ; and       ;       ; and       ; and       ; and       ;       ; and       ; and       ;       ;       ; and       ; and       ;       ; and       ; and       ;       ; and       ; and       ; and   "
 },
@@ -1166,7 +1220,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-evaluate-7",
   "type": "Exercise Group",
-  "number": "1.4.45",
+  "number": "1.4.47",
   "title": "Evaluating Limits at Infinity (<span class=\"process-math\">\\(\\star\\star\\star\\)<\/span>).",
   "body": " Evaluating Limits at Infinity ( )   Evaluate each limit.                                                                                                         "
 },
@@ -1175,7 +1229,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-both-3",
   "type": "Exercise Group",
-  "number": "1.4.46",
+  "number": "1.4.48",
   "title": "Limits on Both Ends (<span class=\"process-math\">\\(\\star\\star\\star\\)<\/span>).",
   "body": " Limits on Both Ends ( )   For each function, find and .       (both)       (both)       and       (both)       (both)       (both)       (both)       (both)       (both)       (both)       4 (both)       5 (both)       (both)       and       1 (both)   "
 },
@@ -1184,7 +1238,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-end-asymptotes-4",
   "type": "Exercise Group",
-  "number": "1.4.47",
+  "number": "1.4.49",
   "title": "Horizontal and Vertical Asymptotes (<span class=\"process-math\">\\(\\star\\star\\star\\)<\/span>).",
   "body": " Horizontal and Vertical Asymptotes ( )   Find the horizontal and vertical asymptotes of each function, if any.       , no vertical asymptotes       ;       None       , no vertical asymptotes       ; and       No horizontal asymptote;       No horizontal asymptote;       ; and       ;       ;       ; and       None       ; and       ; and       ; , , and       ; and       ; and       No horizontal asymptote; and   "
 },
@@ -1193,7 +1247,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-adv-piecewise-1",
   "type": "Exercise Group",
-  "number": "1.4.48",
+  "number": "1.4.50",
   "title": "A Piecewise Function.",
   "body": " A Piecewise Function   Consider the function, Find each value.                           "
 },
@@ -1202,7 +1256,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-adv-piecewise-2",
   "type": "Exercise Group",
-  "number": "1.4.49",
+  "number": "1.4.51",
   "title": "Another Piecewise Function.",
   "body": " Another Piecewise Function   Consider the function, Find each value.                           "
 },
@@ -1211,7 +1265,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-adv-evaluate",
   "type": "Exercise Group",
-  "number": "1.4.50",
+  "number": "1.4.52",
   "title": "Trickier Limits at Infinity.",
   "body": " Trickier Limits at Infinity   Evaluate each limit.                           "
 },
@@ -1220,7 +1274,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-adv-both",
   "type": "Exercise Group",
-  "number": "1.4.51",
+  "number": "1.4.53",
   "title": "Factored Polynomials.",
   "body": " Factored Polynomials   For each function, find and .       (both)       and       and       and   "
 },
@@ -1229,7 +1283,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#proj-adv-ha",
   "type": "Exercise Group",
-  "number": "1.4.52",
+  "number": "1.4.54",
   "title": "Factored Rational Functions.",
   "body": " Factored Rational Functions   Find the horizontal asymptote of each function, if any.               "
 },
@@ -1238,7 +1292,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#exer-adv-unknown-power",
   "type": "Checkpoint",
-  "number": "1.4.53",
+  "number": "1.4.55",
   "title": "An Unknown Power.",
   "body": " An Unknown Power   Let , where is a whole number. For which values of is the horizontal asymptote ?    "
 },
@@ -1247,7 +1301,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#exer-adv-cubic",
   "type": "Checkpoint",
-  "number": "1.4.54",
+  "number": "1.4.56",
   "title": "A Cubic Denominator.",
   "body": " A Cubic Denominator   Find the horizontal and vertical asymptotes of .   is a zero of the denominator  ; , , and  "
 },
@@ -1256,7 +1310,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-limits-at-infinity.html#exer-adv-crossing",
   "type": "Checkpoint",
-  "number": "1.4.55",
+  "number": "1.4.57",
   "title": "Crossing the Horizontal Asymptote.",
   "body": " Crossing the Horizontal Asymptote   Find the point where the graph of crosses its horizontal asymptote.   Find the horizontal asymptote first, then set equal to it   "
 },
