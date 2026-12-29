@@ -1,0 +1,2274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-infinite-limits" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Infinite Limits and Vertical Asymptotes</title>
+
+  <introduction>
+    <p>Limits can also be <q>equal</q> to infinity.</p>
+    <example xml:id="ex-infinite-limit-intro">
+      <title>Motivational Example for Infinite Limits</title>
+      <p>Consider the limit,
+      <md>\lim_{x \to 3} \frac{x+1}{x-3}</md>
+      Substituting <m>x = 3</m> gives <m>\frac{4}{0}</m> which is undefined, but it's also not <m>\frac{0}{0}</m>, like we have seen in many previous examples. Consider the graph of this function: <url href="https://www.desmos.com/calculator/k6aoexaibw">Graph of <m>f(x) = \frac{x+1}{x-3}</m></url>.</p>
+      <p>Observe that at <m>x=3</m>, the function doesn't really approach anything. More precisely,</p>
+      <ul>
+        <li>
+          <p>As you approach <m>x=3</m> from the <em>right</em>, the function's <m>y</m> values go <em>up and up</em>.</p>
+        </li>
+        <li>
+          <p>As you approach <m>x=3</m> from the <em>left</em>, the function's <m>y</m> values go <em>down and down</em>.</p>
+        </li>
+      </ul>
+      <p>You may recall from precalculus that this is called a <em>vertical asymptote</em>. Another way of analyzing this is with a table of values,</p>
+      <tabular halign="center">
+        <col right="minor"/>
+        <col/>
+        <row bottom="minor">
+          <cell><m>x</m></cell>
+          <cell><m>f(x) = \frac{x+1}{x-3}</m></cell>
+        </row>
+        <row>
+          <cell><m>2.9</m></cell>
+          <cell><m>-39</m></cell>
+        </row>
+        <row>
+          <cell><m>2.99</m></cell>
+          <cell><m>-399</m></cell>
+        </row>
+        <row>
+          <cell><m>2.999</m></cell>
+          <cell><m>-3999</m></cell>
+        </row>
+        <row>
+          <cell><m>3.001</m></cell>
+          <cell><m>4001</m></cell>
+        </row>
+        <row>
+          <cell><m>3.01</m></cell>
+          <cell><m>401</m></cell>
+        </row>
+        <row>
+          <cell><m>3.1</m></cell>
+          <cell><m>41</m></cell>
+        </row>
+      </tabular>
+      <p>Recall that <q><m>x \to 3+</m></q> means approaching 3 from the right, and <q><m>x \to 3-</m></q> means approaching 3 from the left. Then, we can say,</p>
+      <ul>
+        <li>
+          <p>As <m>x \to 3+</m>, we say that the <m>y</m> values <em>increase without bound</em>, which means they grow larger than any number.</p>
+        </li>
+        <li>
+          <p>In a similar way, as <m>x \to 3-</m>, we say that <m>y</m> values <em>decrease without bound</em>, which means they grow smaller (more negative) than any number.</p>
+        </li>
+      </ul>
+      <p>To describe this with limits and symbols, we use infinity (<m>\infty</m>) and negative infinity (<m>-\infty</m>), and say that,
+      <md>\lim_{x \to 3^-} \frac{x+1}{x-3} = -\infty \qquad \text{and} \qquad \lim_{x \to 3^+} \frac{x+1}{x-3} = \infty</md>
+      Also, the one-sided limits approach different things, so the two-sided limit does not exist (DNE). In other words,
+      <md>\lim_{x \to 3} \frac{x+1}{x-3} = DNE</md></p>
+    </example>
+    <example xml:id="ex-reciprocal-infinite-limits">
+      <title>Reciprocal Function and Its Limits</title>
+      <p>Consider the function <m>f(x) = \frac{1}{x}</m>. You may recall from precalculus the graph of this function: <url href="https://www.desmos.com/calculator/alagdekxzx">Graph of <m>f(x) = \frac{1}{x}</m></url>, and that it is called the <em>reciprocal function</em>.</p>
+      <tabular halign="center">
+        <col right="minor"/>
+        <col/>
+        <row bottom="minor">
+          <cell><m>x</m></cell>
+          <cell><m>f(x) = \frac{1}{x}</m></cell>
+        </row>
+        <row>
+          <cell><m>-2</m></cell>
+          <cell><m>-0.5</m></cell>
+        </row>
+        <row>
+          <cell><m>-1</m></cell>
+          <cell><m>-1</m></cell>
+        </row>
+        <row>
+          <cell><m>-0.5</m></cell>
+          <cell><m>-2</m></cell>
+        </row>
+        <row>
+          <cell><m>-0.1</m></cell>
+          <cell><m>-10</m></cell>
+        </row>
+        <row>
+          <cell><m>-0.01</m></cell>
+          <cell><m>-100</m></cell>
+        </row>
+        <row>
+          <cell><m>0</m></cell>
+          <cell><m>\text{undefined}</m></cell>
+        </row>
+        <row>
+          <cell><m>0.01</m></cell>
+          <cell><m>100</m></cell>
+        </row>
+        <row>
+          <cell><m>0.1</m></cell>
+          <cell><m>10</m></cell>
+        </row>
+        <row>
+          <cell><m>0.5</m></cell>
+          <cell><m>2</m></cell>
+        </row>
+        <row>
+          <cell><m>1</m></cell>
+          <cell><m>1</m></cell>
+        </row>
+        <row>
+          <cell><m>2</m></cell>
+          <cell><m>0.5</m></cell>
+        </row>
+      </tabular>
+      <p>This function is undefined at <m>x = 0</m>, and if you plug in <m>x=0</m>, you get <m>\frac{1}{0}</m>, which is undefined, and in particular, similar to the previous example, it is not <m>\frac{0}{0}</m>.</p>
+      <ul>
+        <li>
+          <p>As <m>x \to 0+</m>, the <m>y</m> values <em>increase</em> without bound.</p>
+        </li>
+        <li>
+          <p>As <m>x \to 0-</m>, the <m>y</m> values <em>decrease</em> without bound.</p>
+        </li>
+      </ul>
+      <p>In other words,
+      <md>\lim_{x \to 0^+} \frac{1}{x} = \infty \qquad \text{and} \qquad \lim_{x \to 0^-} \frac{1}{x} = -\infty</md></p>
+      <image xml:id="img-reciprocal-vertical-asymptote" width="90%">
+        <shortdescription>Graph of y = 1/x. Points close to x = 0 go up without bound on the right and down without bound on the left.</shortdescription>
+        <latex-image>
+          \begin{tikzpicture}[x=1.5cm,y=0.68cm,font=\sffamily\small]
+              % axes, with the vertical asymptote dashed
+              \draw[-&gt;,black!60] (-3,0)--(3.1,0) node[right] {$x$};
+              \draw[dashed,thick,black!60] (0,-5.3)--(0,5.3) node[above] {$y$};
+              \node[black!60,left,align=right] at (-0.1,4.6) {vertical asymptote\\$x=0$};
+              % points getting closer to x=0
+              \foreach \x in {2,1,0.5,0.25} {
+                  \draw[black!35] (\x,0)--(\x,{1/\x});
+                  \draw[black!35] (-\x,0)--(-\x,{-1/\x});
+                  \fill[niceorange] (\x,0) circle (1.6pt);
+                  \fill[niceorange] (-\x,0) circle (1.6pt);
+              }
+              % the function
+              \draw[niceblue,very thick,-&gt;,domain=2.9:0.195,samples=100] plot (\x,{1/\x});
+              \draw[niceblue,very thick,-&gt;,domain=-2.9:-0.195,samples=100] plot (\x,{1/\x});
+              \foreach \x in {2,1,0.5,0.25,-2,-1,-0.5,-0.25} \fill[niceblue] (\x,{1/\x}) circle (2.2pt);
+              \node[niceblue,above] at (2.5,0.5) {$y=\frac{1}{x}$};
+              % right side
+              \draw[niceorange,thick,-&gt;] (2,-0.45)--(0.15,-0.45) node[midway,below] {$x \to 0^+$};
+              \draw[niceorange,thick,-&gt;] (0.75,2.3)--(0.75,4.8) node[midway,right] {$y \to \infty$};
+              % left side
+              \draw[niceorange,thick,-&gt;] (-2,0.45)--(-0.15,0.45) node[midway,above] {$x \to 0^-$};
+              \draw[niceorange,thick,-&gt;] (-0.75,-2.3)--(-0.75,-4.8) node[midway,left] {$y \to -\infty$};
+          \end{tikzpicture}
+        </latex-image>
+      </image>
+      <p>The one-sided limits are not equal, so therefore, the two-sided limit does not exist (DNE), or, <m>\lim_{x \to 0} \frac{1}{x} = DNE</m>.</p>
+    </example>
+    <example xml:id="ex-infinite-limits-one-over-x-squared">
+      <title>Infinite Limits for <m>1/x^2</m></title>
+      <p>Consider the function <m>f(x) = \frac{1}{x^2}</m> and its graph: <url href="https://www.desmos.com/calculator/uxcni9alrp">Graph of <m>f(x) = \frac{1}{x^2}</m></url>. Again, this function is undefined at <m>x = 0</m>, and plugging in <m>x=0</m> gives <m>\frac{1}{0}</m>. However, as <m>x \to 0+</m> and as <m>x \to 0-</m>, the <m>y</m> values both <em>increase</em> without bound. Consider a table of values,</p>
+      <tabular halign="center">
+        <col right="minor"/>
+        <col/>
+        <row bottom="minor">
+          <cell><m>x</m></cell>
+          <cell><m>f(x)=\frac{1}{x^2}</m></cell>
+        </row>
+        <row>
+          <cell><m>\pm 1</m></cell>
+          <cell><m>1</m></cell>
+        </row>
+        <row>
+          <cell><m>\pm 0.5</m></cell>
+          <cell><m>4</m></cell>
+        </row>
+        <row>
+          <cell><m>\pm 0.2</m></cell>
+          <cell><m>25</m></cell>
+        </row>
+        <row>
+          <cell><m>\pm 0.1</m></cell>
+          <cell><m>100</m></cell>
+        </row>
+        <row>
+          <cell><m>\pm 0.05</m></cell>
+          <cell><m>400</m></cell>
+        </row>
+        <row>
+          <cell><m>\pm 0.01</m></cell>
+          <cell><m>10\,000</m></cell>
+        </row>
+        <row>
+          <cell><m>\pm 0.001</m></cell>
+          <cell><m>1\,000\,000</m></cell>
+        </row>
+      </tabular>
+      <p>In other words,
+      <md>\lim_{x \to 0^+} \frac{1}{x^2} = \infty \qquad \text{and} \qquad \lim_{x \to 0^-} \frac{1}{x^2} = \infty</md></p>
+      <image xml:id="img-one-over-x-squared-asymptote" width="90%">
+        <shortdescription>Graph of y = 1/x^2. Points close to x = 0 go up without bound on both sides.</shortdescription>
+        <latex-image>
+          \begin{tikzpicture}[x=1.5cm,y=0.68cm,font=\sffamily\small]
+              % axes, with the vertical asymptote dashed
+              \draw[-&gt;,black!60] (-3,0)--(3.1,0) node[right] {$x$};
+              \draw[dashed,thick,black!60] (0,-1.6)--(0,7) node[above] {$y$};
+              \node[black!60,below] at (0,-1.6) {vertical asymptote $x=0$};
+              % points getting closer to x=0
+              \foreach \x in {2,1,0.7,0.5} {
+                  \draw[black!35] (\x,0)--(\x,{1/(\x*\x)});
+                  \draw[black!35] (-\x,0)--(-\x,{1/(\x*\x)});
+                  \fill[niceorange] (\x,0) circle (1.6pt);
+                  \fill[niceorange] (-\x,0) circle (1.6pt);
+              }
+              % the function
+              \draw[niceblue,very thick,-&gt;,domain=2.9:0.383,samples=100] plot (\x,{1/(\x*\x)});
+              \draw[niceblue,very thick,-&gt;,domain=-2.9:-0.383,samples=100] plot (\x,{1/(\x*\x)});
+              \foreach \x in {2,1,0.7,0.5,-2,-1,-0.7,-0.5} \fill[niceblue] (\x,{1/(\x*\x)}) circle (2.2pt);
+              \node[niceblue,above] at (2.4,0.4) {$y=\frac{1}{x^2}$};
+              % right side
+              \draw[niceorange,thick,-&gt;] (2,-0.45)--(0.15,-0.45) node[midway,below] {$x \to 0^+$};
+              \draw[niceorange,thick,-&gt;] (0.95,3)--(0.95,6.3) node[midway,right] {$y \to \infty$};
+              % left side
+              \draw[niceorange,thick,-&gt;] (-2,-0.45)--(-0.15,-0.45) node[midway,below] {$x \to 0^-$};
+              \draw[niceorange,thick,-&gt;] (-0.95,3)--(-0.95,6.3) node[midway,left] {$y \to \infty$};
+          \end{tikzpicture}
+        </latex-image>
+      </image>
+      <p>On both sides of <m>x=0</m>, the <m>y</m> values increase without bound. The one-sided limits are equal (and both <m>\infty</m>), so we can say that the two-sided limit exists, and is also equal to <m>\infty</m>,
+      <md>\lim_{x \to 0} \frac{1}{x^2} = \infty</md>
+      Again, <m>x=0</m> is a vertical asymptote of the function.</p>
+    </example>
+    <p>In summary,</p>
+    <theorem xml:id="thm-limits-one-over-x">
+      <title>Limits of <m>\frac{1}{x}</m> and <m>\frac{1}{x^2}</m></title>
+      <statement>
+        <p><md>
+          <mrow>\lim_{x\to0^+}\frac{1}{x}=\infty \qquad \lim_{x\to0^-}\frac{1}{x}=-\infty \qquad \lim_{x\to0}\frac{1}{x}=DNE</mrow>
+          <mrow>\lim_{x\to0^+}\frac{1}{x^2}=\infty \qquad \lim_{x\to0^-}\frac{1}{x^2}=\infty \qquad \lim_{x\to0}\frac{1}{x^2}=+\infty</mrow>
+        </md></p>
+      </statement>
+    </theorem>
+  </introduction>
+
+  <subsection xml:id="subsec-infinite-limits-definition">
+    <title>Infinite Limits</title>
+
+    <definition xml:id="def-infinite-limits">
+      <title>Infinite Limits</title>
+      <statement>
+        <ul>
+          <li>
+            <p><m>f(x)</m> <term>approaches infinity as <m>x</m> approaches <m>a</m></term>, or,
+            <md>\lim_{x \to a} f(x) = \infty \qquad \text{“the limit of $f(x)$, as $x$ approaches $a$, is infinity”}</md>
+            if <m>f(x)</m> increases without bound as <m>x</m> approaches <m>a</m> (but is not equal to <m>a</m>).</p>
+          </li>
+          <li>
+            <p><m>f(x)</m> <term>approaches negative infinity as <m>x</m> approaches <m>a</m></term>, or,
+            <md>\lim_{x \to a} f(x) = -\infty \qquad \text{“the limit of $f(x)$, as $x$ approaches $a$, is negative infinity”}</md>
+            if <m>f(x)</m> decreases without bound as <m>x</m> approaches <m>a</m> (but is not equal to <m>a</m>).</p>
+          </li>
+        </ul>
+      </statement>
+    </definition>
+    <p>Intuitively, <q>increases without bound</q> means that no matter what very big <m>y</m> value you choose, the function's <m>y</m>-values will eventually be bigger than that number, as you get closer to <m>x = a</m>.</p>
+    <p>Put another way, it means that the values of <m>f(x)</m> can be made arbitrarily large (as large as we want) by taking <m>x</m> close enough to <m>a</m>.</p>
+    <p>Similarly, for <m>-\infty</m>, it means that <m>f(x)</m> can be made arbitrarily large negative, by taking <m>x</m> close enough to <m>a</m>.</p>
+    <remark>
+      <p>Collectively, both of these can be called an <term>infinite limit</term>.</p>
+    </remark>
+    <remark>
+      <p>Sometimes, textbooks write <m>\infty</m> as <q><m>+\infty</m></q> to emphasize that it is positive infinity. However, both <m>\infty</m> and <m>+\infty</m> mean the same thing.</p>
+    </remark>
+    <sidebyside widths="47% 47%" margins="auto" valign="top">
+      <image xml:id="img-infinite-limit">
+        <shortdescription>A curve that goes up on both sides of the dashed vertical line x = a.</shortdescription>
+        <latex-image>
+          \begin{tikzpicture}[x=0.9cm,y=0.8cm,font=\small]
+              \draw[-&gt;,black!45] (-0.6,0)--(4.4,0) node[below] {$x$};
+              \draw[-&gt;,black!45] (0,-0.5)--(0,3.1) node[left] {$y$};
+              \draw[dashed,thick,black!45] (2,-0.5)--(2,3);
+              \draw[niceblue,very thick,-&gt;,domain=-0.4:1.6,samples=80] plot (\x,{0.45/(2-\x)^2+0.05+0.15*\x});
+              \draw[niceblue,very thick,-&gt;,domain=4.2:2.42,samples=80] plot (\x,{0.45/(\x-2)^2+0.35});
+              \node[below left] at (2,0) {$x=a$};
+              \node[anchor=north,font=\normalsize] at ([yshift=-3pt]current bounding box.south) {$\displaystyle \lim_{x\to a}f(x)=\infty$};
+          \end{tikzpicture}
+        </latex-image>
+      </image>
+      <image xml:id="img-negative-infinite-limit">
+        <shortdescription>A curve that goes down on both sides of the dashed vertical line x = a.</shortdescription>
+        <latex-image>
+          \begin{tikzpicture}[x=0.9cm,y=0.8cm,font=\small]
+              \draw[-&gt;,black!45] (-0.6,0)--(4.4,0) node[above] {$x$};
+              \draw[-&gt;,black!45] (0,-3)--(0,0.6) node[left] {$y$};
+              \draw[dashed,thick,black!45] (2,-3)--(2,0.5);
+              \draw[niceblue,very thick,-&gt;,domain=-0.4:1.6,samples=80] plot (\x,{-0.45/(2-\x)^2-0.05-0.15*\x});
+              \draw[niceblue,very thick,-&gt;,domain=4.2:2.42,samples=80] plot (\x,{-0.45/(\x-2)^2-0.35});
+              \node[above left] at (2,0) {$x=a$};
+              \node[anchor=north,font=\normalsize] at ([yshift=-3pt]current bounding box.south) {$\displaystyle \lim_{x\to a}f(x)=-\infty$};
+          \end{tikzpicture}
+        </latex-image>
+      </image>
+    </sidebyside>
+    <p>For one-sided limits, there are similar definitions for infinite limits.</p>
+    <sbsgroup>
+      <sidebyside widths="47% 47%" margins="auto" valign="top">
+        <image xml:id="img-left-infinite">
+          <shortdescription>A curve that goes up along the left side of the dashed vertical line x = a.</shortdescription>
+          <latex-image>
+            \begin{tikzpicture}[x=0.9cm,y=0.8cm,font=\small]
+                \draw[-&gt;,black!45] (-0.6,0)--(4.4,0) node[below] {$x$};
+                \draw[-&gt;,black!45] (0,-1.8)--(0,1.9000000000000001) node[left] {$y$};
+                \draw[dashed,thick,black!45] (2,-1.8)--(2,1.8);
+                \draw[niceblue,very thick,-&gt;,domain=-0.4:1.8,samples=80] plot (\x,{0.4/(2-\x)-0.5});
+                \node[below right] at (2,0) {$x=a$};
+                \node[anchor=north,font=\normalsize] at ([yshift=-3pt]current bounding box.south) {$\displaystyle \lim_{x\to a^-}f(x)=\infty$};
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+        <image xml:id="img-right-infinite">
+          <shortdescription>A curve that goes up along the right side of the dashed vertical line x = a.</shortdescription>
+          <latex-image>
+            \begin{tikzpicture}[x=0.9cm,y=0.8cm,font=\small]
+                \draw[-&gt;,black!45] (-0.6,0)--(4.4,0) node[below] {$x$};
+                \draw[-&gt;,black!45] (0,-1.8)--(0,1.9000000000000001) node[left] {$y$};
+                \draw[dashed,thick,black!45] (2,-1.8)--(2,1.8);
+                \draw[niceblue,very thick,-&gt;,domain=4.2:2.2,samples=80] plot (\x,{0.4/(\x-2)-0.5});
+                \node[below left] at (2,0) {$x=a$};
+                \node[anchor=north,font=\normalsize] at ([yshift=-3pt]current bounding box.south) {$\displaystyle \lim_{x\to a^+}f(x)=\infty$};
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+      </sidebyside>
+      <sidebyside widths="47% 47%" margins="auto" valign="top">
+        <image xml:id="img-left-negative-infinite">
+          <shortdescription>A curve that goes down along the left side of the dashed vertical line x = a.</shortdescription>
+          <latex-image>
+            \begin{tikzpicture}[x=0.9cm,y=0.8cm,font=\small]
+                \draw[-&gt;,black!45] (-0.6,0)--(4.4,0) node[below] {$x$};
+                \draw[-&gt;,black!45] (0,-1.8)--(0,1.9000000000000001) node[left] {$y$};
+                \draw[dashed,thick,black!45] (2,-1.8)--(2,1.8);
+                \draw[niceblue,very thick,-&gt;,domain=-0.4:1.8,samples=80] plot (\x,{-0.4/(2-\x)+0.5});
+                \node[below right] at (2,0) {$x=a$};
+                \node[anchor=north,font=\normalsize] at ([yshift=-3pt]current bounding box.south) {$\displaystyle \lim_{x\to a^-}f(x)=-\infty$};
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+        <image xml:id="img-right-negative-infinite">
+          <shortdescription>A curve that goes down along the right side of the dashed vertical line x = a.</shortdescription>
+          <latex-image>
+            \begin{tikzpicture}[x=0.9cm,y=0.8cm,font=\small]
+                \draw[-&gt;,black!45] (-0.6,0)--(4.4,0) node[below] {$x$};
+                \draw[-&gt;,black!45] (0,-1.8)--(0,1.9000000000000001) node[left] {$y$};
+                \draw[dashed,thick,black!45] (2,-1.8)--(2,1.8);
+                \draw[niceblue,very thick,-&gt;,domain=4.2:2.2,samples=80] plot (\x,{-0.4/(\x-2)+0.5});
+                \node[below left] at (2,0) {$x=a$};
+                \node[anchor=north,font=\normalsize] at ([yshift=-3pt]current bounding box.south) {$\displaystyle \lim_{x\to a^+}f(x)=-\infty$};
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+      </sidebyside>
+    </sbsgroup>
+    <p>You may recall from precalculus that some functions had <em>asymptotes</em>, which are, roughly speaking, lines which the function approaches closely, and that there are both vertical asymptotes and horizontal asymptotes. Also, vertical asymptotes usually occur at <m>x</m>-values where the denominator is 0, and the function is undefined.</p>
+    <p>We can define vertical asymptotes using infinite limits. In particular, a vertical asymptote is when at least one of the one-sided limits is <m>\infty</m> or <m>-\infty</m>.</p>
+    <definition xml:id="def-vertical-asymptote">
+      <title>Vertical Asymptote</title>
+      <statement>
+        <p>A vertical line <m>x=a</m> is a <term>vertical asymptote</term> of a function <m>f(x)</m> if <m>f(x)</m> approaches infinity or negative infinity as <m>x</m> approaches <m>a</m> from the left or right. In other words, if at least one of the following is true:
+        <md>
+          <mrow>\lim_{x\to a^-} f(x) \amp = \infty \amp  \lim_{x\to a^+} f(x) \amp = \infty</mrow>
+          <mrow>\lim_{x\to a^-} f(x) \amp = -\infty \amp  \lim_{x\to a^+} f(x) \amp = -\infty</mrow>
+        </md></p>
+      </statement>
+    </definition>
+    <p>In each of these situations, the graph of <m>f</m> approaches the vertical line <m>x=a</m>.</p>
+    <remark>
+      <p>Technically, when we write that a limit <q>equals</q> <m>\infty</m> or <m>-\infty</m>, we are not saying that the limit exists, because a limit only exists if it approaches a real number, and <m>\infty</m> or <m>-\infty</m> is not a real number. Put another way, in the traditional limit concept, the <m>y</m>-values get closer and closer to <m>L</m>, but here, the <m>y</m>-values are not getting <q>closer and closer</q> to something called <q>infinity</q>.</p>
+      <p>However, this notation is still useful to describe how the function behaves near that <m>x</m> value. Instead, we are saying that the limit does not exist, but also specifying how particularly it doesn't exist, which is because it approaches arbitrarily large positive or large negative values.</p>
+    </remark>
+    <example xml:id="ex-infinite-limit-signs">
+      <title>Using the Signs of the Numerator and Denominator</title>
+      <p>Consider the limit,
+      <md>\lim_{x \to 2} \frac{x-5}{x-2}</md>
+      Substituting <m>x = 2</m> gives <m>\frac{-3}{0}</m>, which is undefined, but again, it's not <m>\frac{0}{0}</m>. So, consider the one-sided limits, by plugging in numbers close to <m>x = 2</m>,</p>
+      <ul>
+        <li>
+          <p>From the <em>right</em>, say <m>x = 2.01</m>, then,
+          <md>\frac{x-5}{x-2} = \frac{-2.99}{0.01} = -299 \quad \text{which is a big negative number}</md>
+          Without a calculator, we can think of it as,
+          <md>\frac{x-5}{x-2} = \frac{2.01-5}{2.01-2} = \frac{\text{negative}}{\text{small positive}} = -\infty</md>
+          Because, when you divide by a small number, you get a big number. And when you divide a negative number by a positive number, you get a negative number.</p>
+        </li>
+        <li>
+          <p>Similarly, from the <em>left</em>, say <m>x = 1.99</m>, then,
+          <md>\frac{x-5}{x-2} = \frac{1.99-5}{1.99-2} = \frac{\text{negative}}{\text{small negative}} = \infty</md>
+          Because again, dividing a number by a small number gives a big number, and dividing 2 negative numbers gives a positive.</p>
+        </li>
+      </ul>
+      <p>To describe this in symbols, we can use the symbols <m>0+</m> and <m>0-</m> to represent a small positive and small negative number. Roughly,
+      <md>\frac{1}{0+} = \infty \qquad \text{and} \qquad \frac{1}{0-} = -\infty</md>
+      Then, for this example,
+      <md>
+        <mrow>\lim_{x \to 2^+} \frac{x-5}{x-2} \amp  = \frac{-3}{0+} = -\infty</mrow>
+        <mrow>\text{and} \qquad \lim_{x \to 2^-} \frac{x-5}{x-2} \amp  = \frac{-3}{0-} = \infty</mrow>
+      </md>
+      The one-sided limits are not equal, so the two-sided limit does not exist (DNE).</p>
+    </example>
+    <p>In summary,
+    <md>\boxed{\frac{1}{0+} = \infty \qquad \text{and} \qquad \frac{1}{0-} = -\infty}</md></p>
+    <example xml:id="ex-infinite-limit-symbols">
+      <title>Using the Symbols <m>0+</m> and <m>0-</m></title>
+      <p><md>\lim_{x \to 2} \frac{x^2 - x + 5}{x - 2}</md>
+      Substituting <m>x = 2</m> gives <m>\frac{7}{0}</m>. Again, the denominator is 0, but the numerator is not 0. Using symbols,
+      <md>
+        <mrow>\lim_{x \to 2^+} \frac{x^2 - x + 5}{x - 2} \amp  = \frac{7}{0+} = \infty</mrow>
+        <mrow>\text{and} \qquad \lim_{x \to 2^-} \frac{x^2 - x + 5}{x - 2} \amp  = \frac{7}{0-} = -\infty</mrow>
+      </md>
+      So, the two-sided limit does not exist (DNE).</p>
+    </example>
+    <example xml:id="ex-infinite-limit-squared">
+      <title>A Squared Denominator</title>
+      <p><md>\lim_{x \to 4} \frac{x-5}{(x-4)^2}</md>
+      Substituting <m>x = 4</m> gives <m>\frac{-1}{0}</m>. This time, the denominator is squared, so it is positive on both sides of <m>x = 4</m>. In other words, it is <m>0+</m> on both sides,
+      <md>
+        <mrow>\lim_{x \to 4^+} \frac{x-5}{(x-4)^2} \amp  = \frac{-1}{0+} = -\infty</mrow>
+        <mrow>\text{and} \qquad \lim_{x \to 4^-} \frac{x-5}{(x-4)^2} \amp  = \frac{-1}{0+} = -\infty</mrow>
+      </md>
+      The one-sided limits are equal, so,
+      <md>\lim_{x \to 4} \frac{x-5}{(x-4)^2} = -\infty</md></p>
+    </example>
+    <p>In summary, notice the pattern,</p>
+    <ul>
+      <li>
+        <p>If the denominator is just a regular denominator, like <m>x-2</m>, then it has opposite signs on each side. One side is <m>0+</m> and the other side is <m>0-</m>, so one side goes to <m>\infty</m> and the other side goes to <m>-\infty</m>.</p>
+      </li>
+      <li>
+        <p>If the denominator is a square, like <m>(x-4)^2</m>, then it is positive on both sides, because squares are always positive. Both sides are <m>0+</m>, so both sides go to <m>\infty</m>, or both sides go to <m>-\infty</m>, depending on the sign of the numerator.</p>
+      </li>
+    </ul>
+    <example xml:id="ex-hole-and-asymptote">
+      <title>Function with a Hole and Vertical Asymptote</title>
+      <p>Consider the function,
+      <md>f(x) = \frac{x^2-3x+2}{x^2-1}</md>
+      Vertical asymptotes usually occur where the denominator is 0, so first, factor the numerator and denominator,
+      <md>f(x) = \frac{(x-1)(x-2)}{(x-1)(x+1)}</md>
+      The denominator is 0 at <m>x=1</m> and <m>x=-1</m>, so consider the limit at each one. At <m>x=1</m>, substituting gives <m>\frac{0}{0}</m>. So, cancel the common factor of <m>x-1</m>,
+      <md>\lim_{x \to 1} \frac{(x-1)(x-2)}{(x-1)(x+1)} = \lim_{x \to 1} \frac{x-2}{x+1} = \frac{-1}{2} = -\frac{1}{2}</md>
+      This limit is just a number, not <m>\infty</m> or <m>-\infty</m>. So, there is no vertical asymptote at <m>x=1</m>. Instead, there is a <em>hole</em> at <m>\brac{1, -\frac{1}{2}}</m>.</p>
+      <p>At <m>x=-1</m>, substituting into the simplified function <m>\frac{x-2}{x+1}</m> gives <m>\frac{-3}{0}</m>, which is not <m>\frac{0}{0}</m>. Using symbols,
+      <md>
+        <mrow>\lim_{x \to -1^+} \frac{x-2}{x+1} \amp  = \frac{-3}{0+} = -\infty</mrow>
+        <mrow>\text{and} \qquad \lim_{x \to -1^-} \frac{x-2}{x+1} \amp  = \frac{-3}{0-} = \infty</mrow>
+      </md>
+      So, the only vertical asymptote is <m>x=-1</m>. In other words, the denominator being 0 doesn't always mean that there is a vertical asymptote. It could also be a hole.</p>
+      <image xml:id="img-hole-and-asymptote" width="90%">
+        <shortdescription>Graph with a dashed vertical asymptote at x = -1 and a hole at (1, -1/2).</shortdescription>
+        <latex-image>
+          \begin{tikzpicture}[x=1.1cm,y=0.62cm,font=\sffamily\small]
+              % axes and the vertical asymptote
+              \draw[-&gt;,black!60] (-5.3,0)--(5.4,0) node[right] {$x$};
+              \draw[-&gt;,black!60] (0,-5)--(0,6) node[above] {$y$};
+              \draw[dashed,thick,black!60] (-1,-5)--(-1,6);
+              \node[black!60,left,align=right] at (-1.15,-3.6) {vertical asymptote\\$x=-1$};
+              % the function
+              \draw[niceblue,very thick,-&gt;,domain=-5.2:-1.63,samples=100] plot (\x,{(\x-2)/(\x+1)});
+              \draw[niceblue,very thick,-&gt;,domain=5.2:-0.48,samples=150] plot (\x,{(\x-2)/(\x+1)});
+              \node[niceblue,above] at (3.6,0.75) {$y=\frac{x^2-3x+2}{x^2-1}$};
+              % the hole
+              \draw[niceorange,very thick,fill=white] (1,-0.5) circle (2.6pt);
+              \node[niceorange,below right] at (1.05,-0.65) {hole at $\left(1,-\frac{1}{2}\right)$};
+          \end{tikzpicture}
+        </latex-image>
+      </image>
+    </example>
+    <example xml:id="ex-finding-vertical-asymptotes">
+      <title>Finding Vertical Asymptotes</title>
+      <p>Find the vertical asymptotes of the function, and the limits on each side,
+      <md>f(x) = \frac{x+1}{x^3-4x^2+4x}</md>
+      First, factor the denominator,
+      <md>f(x) = \frac{x+1}{x(x^2-4x+4)} = \frac{x+1}{x(x-2)^2}</md>
+      The denominator is 0 at <m>x=0</m> and <m>x=2</m>. Notice that <m>x</m> by itself is a factor, so <m>x=0</m> is one of the values. The numerator is not 0 at either of these, so both are vertical asymptotes.</p>
+      <p>At <m>x=0</m>, the factor <m>x</m> is a regular factor, so it is <m>0+</m> on the right and <m>0-</m> on the left. The numerator approaches 1, and the other factor <m>(x-2)^2</m> just approaches 4. So,
+      <md>
+        <mrow>\lim_{x \to 0^+} \frac{x+1}{x(x-2)^2} \amp  = \frac{1}{(0+)(4)} = \frac{1}{0+} = \infty</mrow>
+        <mrow>\text{and} \qquad \lim_{x \to 0^-} \frac{x+1}{x(x-2)^2} \amp  = \frac{1}{(0-)(4)} = \frac{1}{0-} = -\infty</mrow>
+      </md>
+      So, the two-sided limit at <m>x=0</m> does not exist (DNE).</p>
+      <p>At <m>x=2</m>, the factor <m>(x-2)^2</m> is a square, so it is <m>0+</m> on both sides. The numerator approaches 3, and the other factor <m>x</m> just approaches 2. So,
+      <md>
+        <mrow>\lim_{x \to 2^+} \frac{x+1}{x(x-2)^2} \amp  = \frac{3}{(2)(0+)} = \frac{3}{0+} = \infty</mrow>
+        <mrow>\text{and} \qquad \lim_{x \to 2^-} \frac{x+1}{x(x-2)^2} \amp  = \frac{3}{(2)(0+)} = \frac{3}{0+} = \infty</mrow>
+      </md>
+      The one-sided limits are equal, so,
+      <md>\lim_{x \to 2} \frac{x+1}{x(x-2)^2} = \infty</md></p>
+      <image xml:id="img-two-vertical-asymptotes" width="90%">
+        <shortdescription>Graph with vertical asymptotes x = 0, going opposite ways on each side, and x = 2, going up on both sides.</shortdescription>
+        <latex-image>
+          \begin{tikzpicture}[x=1.7cm,y=0.62cm,font=\sffamily\small]
+              % axes and the vertical asymptotes
+              \draw[-&gt;,black!60] (-2.6,0)--(4.9,0) node[right] {$x$};
+              \draw[dashed,thick,black!60] (0,-4)--(0,6) node[above] {$y$};
+              \draw[dashed,thick,black!60] (2,-4)--(2,6);
+              \node[black!60,left,align=right] at (-0.1,4.4) {vertical asymptote\\$x=0$};
+              \node[black!60,right,align=left] at (2.1,-2.6) {vertical asymptote\\$x=2$};
+              % the function
+              \draw[niceblue,very thick,-&gt;,domain=-2.5:-0.06,samples=150] plot (\x,{(\x+1)/(\x*(\x-2)*(\x-2))});
+              \draw[niceblue,very thick,&lt;-&gt;,domain=0.05:1.45,samples=200] plot (\x,{(\x+1)/(\x*(\x-2)*(\x-2))});
+              \draw[niceblue,very thick,-&gt;,domain=4.7:2.505,samples=150] plot (\x,{(\x+1)/(\x*(\x-2)*(\x-2))});
+              \node[niceblue,right] at (2.95,2.6) {$y=\frac{x+1}{x^3-4x^2+4x}$};
+          \end{tikzpicture}
+        </latex-image>
+      </image>
+    </example>
+  </subsection>
+
+  <subsection xml:id="subsec-infinite-limits-summary">
+    <title>Summary of Infinite Limits and Vertical Asymptotes</title>
+
+    <p>In summary, when evaluating a limit, if you get an expression of the form <m>\frac{a}{0}</m>, where <m>a \neq 0</m> (so it's not <m>\frac{0}{0}</m>), the limits on each side will pretty much always either be <m>\infty</m> or <m>-\infty</m> (there is a vertical asymptote).</p>
+    <ul>
+      <li>
+        <p>On each side, the denominator is either <m>0+</m> or <m>0-</m>, so each one-sided limit is either <m>\infty</m> or <m>-\infty</m>.</p>
+      </li>
+      <li>
+        <p>To determine which one, look at the signs of the numerator and denominator. If the fraction is positive, then the limit is <m>\infty</m>, and if it's negative, then the limit is <m>-\infty</m>.</p>
+      </li>
+      <li>
+        <p>If the one-sided limits are equal, then the two-sided limit is the same thing. Otherwise, it does not exist (DNE).</p>
+      </li>
+    </ul>
+    <remark>
+      <p>The rule of <m>\frac{a}{0}</m> leading to <m>\infty</m>/<m>-\infty</m> is true for all functions you're going to see, but isn't technically true always. One exception is if the denominator oscillates infinitely between positive and negative values, while also getting bigger. For example, <m>f(x)=\frac{1}{x\sin{\brac{\frac{1}{x}}}}</m>, where for <m>x \to 0</m>, both one-sided limits do not exist. <url href="https://www.desmos.com/calculator/fhikoqayeu">Graph of <m>f(x) = \frac{1} {x\sin{\brac{\frac{1}{x}}}}</m></url>. For example, approaching from the right, the function switches from a large positive to a large negative back and forth infinitely, so it doesn't approach <m>\infty</m> nor <m>-\infty</m>.</p>
+    </remark>
+  </subsection>
+
+  <subsection xml:id="subsec-infinite-limits-examples">
+    <title>Examples</title>
+
+    <project xml:id="proj-inf-graph-1">
+      <title>Infinite Limits from a Graph (<m>\star</m>)</title>
+      <introduction>
+        <p>Use the graph of <m>f</m> to find each value.</p>
+        <image xml:id="img-inf-practice-1" width="80%">
+          <shortdescription>Graph of f on a grid from x = -1 to 7, in three pieces, with dashed vertical lines at x = 2 and x = 4.</shortdescription>
+          <latex-image>
+            \begin{tikzpicture}
+            \begin{axis}[limitgraph, ymin=-4.4, ymax=4.4, xmin=-1.4, xmax=7.4]
+                \draw[gray, dashed, thick] (axis cs:2,-4.4) -- (axis cs:2,4.4);
+                \draw[gray, dashed, thick] (axis cs:4,-4.4) -- (axis cs:4,4.4);
+                \addplot[niceblue, very thick, domain=-1.3:1.85, samples=120] {0.8/(2-x)-1};
+                \addplot[niceblue, very thick, domain=2.098:3.902, samples=120] {2-0.6/(x-2)-0.6/(4-x)};
+                \addplot[niceblue, very thick, domain=4.19:7.2, samples=120] {2-1.2/(x-4)};
+            \end{axis}
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 2^-} f(x)</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 2^+} f(x)</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 2} f(x)</m></p>
+        </statement>
+        <answer><p>DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 4} f(x)</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p>Find the vertical asymptotes.</p>
+        </statement>
+        <answer><p><m>x=2</m> and <m>x=4</m></p></answer>
+      </task>
+    </project>
+    <project xml:id="proj-inf-graph-2">
+      <title>Four Vertical Asymptotes (<m>\star</m>)</title>
+      <introduction>
+        <p>Use the graph of <m>f</m> to find each value.</p>
+        <image xml:id="img-inf-practice-2" width="80%">
+          <shortdescription>Graph of f on a grid from x = -8 to 8, in five pieces, with four dashed vertical lines.</shortdescription>
+          <latex-image>
+            \begin{tikzpicture}
+            \begin{axis}[limitgraph, ymin=-4.4, ymax=4.4, xmin=-8.8, xmax=8.8, xtick={-7,-5,-3,-1,2,4,6}, yticklabel style={anchor=west, xshift=4pt, fill=none}]
+                \draw[gray, dashed, thick] (axis cs:-7,-4.4) -- (axis cs:-7,4.4);
+                \draw[gray, dashed, thick] (axis cs:-3,-4.4) -- (axis cs:-3,4.4);
+                \draw[gray, dashed, thick] (axis cs:2,-4.4) -- (axis cs:2,4.4);
+                \draw[gray, dashed, thick] (axis cs:6,-4.4) -- (axis cs:6,4.4);
+                \addplot[niceblue, very thick, domain=-8.6:-7.1, samples=120] {2-0.6/(-7-x)};
+                \addplot[niceblue, very thick, domain=-6.91:-3.09, samples=120] {0.5/(x+7)+0.5/(-3-x)-1.2};
+                \addplot[niceblue, very thick, domain=-2.8:1.8, samples=120] {0.9/(x+3)-0.9/(2-x)};
+                \addplot[niceblue, very thick, domain=2.17:5.76, samples=120] {0.8-0.9/(x-2)+0.9/(6-x)};
+                \addplot[niceblue, very thick, domain=6.125:8.5, samples=120] {3-0.9/(x-6)};
+            \end{axis}
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -7^-} f(x)</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -7^+} f(x)</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -3} f(x)</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 2} f(x)</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 6^-} f(x)</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 6} f(x)</m></p>
+        </statement>
+        <answer><p>DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p>Find the vertical asymptotes.</p>
+        </statement>
+        <answer><p><m>x=-7</m>, <m>x=-3</m>, <m>x=2</m>, and <m>x=6</m></p></answer>
+      </task>
+    </project>
+    <project xml:id="proj-inf-table-1">
+      <title>Infinite Limits from a Table (<m>\star</m>)</title>
+      <introduction>
+        <p>Use the table of values of <m>f</m> to find each limit.</p>
+        <tabular halign="center">
+          <col right="minor"/>
+          <col/>
+          <row bottom="minor">
+            <cell><m>x</m></cell>
+            <cell><m>f(x)</m></cell>
+          </row>
+          <row>
+            <cell><m>-3.03</m></cell>
+            <cell><m>-33.33</m></cell>
+          </row>
+          <row>
+            <cell><m>-3.02</m></cell>
+            <cell><m>-50</m></cell>
+          </row>
+          <row>
+            <cell><m>-3.01</m></cell>
+            <cell><m>-100</m></cell>
+          </row>
+          <row>
+            <cell><m>-3</m></cell>
+            <cell>undefined</cell>
+          </row>
+          <row>
+            <cell><m>-2.99</m></cell>
+            <cell><m>100</m></cell>
+          </row>
+          <row>
+            <cell><m>-2.98</m></cell>
+            <cell><m>50</m></cell>
+          </row>
+          <row>
+            <cell><m>-2.97</m></cell>
+            <cell><m>33.333</m></cell>
+          </row>
+        </tabular>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -3^-} f(x)</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -3^+} f(x)</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -3} f(x)</m></p>
+        </statement>
+        <answer><p>DNE</p></answer>
+      </task>
+    </project>
+    <project xml:id="proj-inf-table-2">
+      <title>Another Infinite Limit from a Table (<m>\star</m>)</title>
+      <introduction>
+        <p>Use the table of values of <m>f</m> to find each limit.</p>
+        <tabular halign="center">
+          <col right="minor"/>
+          <col/>
+          <row bottom="minor">
+            <cell><m>x</m></cell>
+            <cell><m>f(x)</m></cell>
+          </row>
+          <row>
+            <cell><m>1.97</m></cell>
+            <cell><m>-4312</m></cell>
+          </row>
+          <row>
+            <cell><m>1.98</m></cell>
+            <cell><m>-9801</m></cell>
+          </row>
+          <row>
+            <cell><m>1.99</m></cell>
+            <cell><m>-39601</m></cell>
+          </row>
+          <row>
+            <cell><m>2</m></cell>
+            <cell>undefined</cell>
+          </row>
+          <row>
+            <cell><m>2.01</m></cell>
+            <cell><m>-40401</m></cell>
+          </row>
+          <row>
+            <cell><m>2.02</m></cell>
+            <cell><m>-10201</m></cell>
+          </row>
+          <row>
+            <cell><m>2.03</m></cell>
+            <cell><m>-4579</m></cell>
+          </row>
+        </tabular>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 2^-} f(x)</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 2^+} f(x)</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 2} f(x)</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+    </project>
+    <exercise xml:id="exer-inf-fill-table">
+      <title>Filling in a Table (<m>\star</m>)</title>
+      <statement>
+        <p>Fill in the table, and use it to find <m>\lim_{x\to 1} \frac{x+1}{(x-1)^2}</m>.</p>
+        <tabular halign="center">
+          <col right="minor"/>
+          <col right="minor"/>
+          <col right="minor"/>
+          <col/>
+          <row bottom="minor">
+            <cell><m>x</m></cell>
+            <cell><m>\frac{x+1}{(x-1)^2}</m></cell>
+            <cell><m>x</m></cell>
+            <cell><m>\frac{x+1}{(x-1)^2}</m></cell>
+          </row>
+          <row>
+            <cell><m>1.1</m></cell>
+            <cell></cell>
+            <cell><m>0.9</m></cell>
+            <cell></cell>
+          </row>
+          <row>
+            <cell><m>1.01</m></cell>
+            <cell></cell>
+            <cell><m>0.99</m></cell>
+            <cell></cell>
+          </row>
+          <row>
+            <cell><m>1.001</m></cell>
+            <cell></cell>
+            <cell><m>0.999</m></cell>
+            <cell></cell>
+          </row>
+          <row>
+            <cell><m>1.0001</m></cell>
+            <cell></cell>
+            <cell><m>0.9999</m></cell>
+            <cell></cell>
+          </row>
+        </tabular>
+      </statement>
+      <answer><p><m>\infty</m></p></answer>
+    </exercise>
+    <project xml:id="proj-inf-evaluate-1">
+      <title>Evaluating Infinite Limits (<m>\star</m>)</title>
+      <introduction>
+        <p>Evaluate each limit.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 0^+} \frac{1}{3x}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 3^+} \frac{2}{x-3}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 2^+} \frac{x}{x-2}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 8} \frac{1}{(x-8)^2}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 0} \frac{-4}{x}</m></p>
+        </statement>
+        <answer><p>DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 5^+} \frac{x+1}{x-5}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 1^-} \frac{3}{x-1}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -1} \frac{-2}{(x+1)^2}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -1^+} \frac{1}{x+1}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 2^+} \frac{x-4}{x-2}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 4} \frac{6}{(x-4)^2}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -3^+} \frac{x}{x+3}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 0^-} \frac{5}{2x}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 4^+} \frac{2}{4-x}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -3^-} \frac{x+2}{x+3}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 7} \frac{4}{(x-7)^2}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -3^-} \frac{1}{x+3}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 2^-} \frac{x}{x-2}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 2^-} \frac{-1}{x-2}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 1^-} \frac{-1}{(x-1)^2}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -5^+} \frac{x-5}{x+5}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 1^+} \frac{1}{1-x}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 1^+} \frac{3}{x-1}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -1^-} \frac{1}{(x+1)^3}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 2^-} \frac{x-4}{x-2}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -8^+} \frac{2x}{x+8}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+    </project>
+    <project xml:id="proj-inf-two-sided-1">
+      <title>Left, Right, and Two-Sided Limits (<m>\star</m>)</title>
+      <introduction>
+        <p>For each function, find the limit from the left, the limit from the right, and the two-sided limit.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{x-2}</m>, as <m>x \to 2</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x+2}{x-3}</m>, as <m>x \to 3</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{(x-1)^2}</m>, as <m>x \to 1</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{-1}{x-1}</m>, as <m>x \to 1</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (left), <m>-\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{2x}{x-3}</m>, as <m>x \to 3</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{4}{x-1}</m>, as <m>x \to 1</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{-1}{(x-3)^2}</m>, as <m>x \to 3</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x-5}{x}</m>, as <m>x \to 0</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (left), <m>-\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{x-3}</m>, as <m>x \to 3</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{8}{(x-2)^2}</m>, as <m>x \to 2</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{3x-1}{x-2}</m>, as <m>x \to 2</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{x+2}</m>, as <m>x \to -2</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{-2x}{x-3}</m>, as <m>x \to 3</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (left), <m>-\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{(x+1)^2}</m>, as <m>x \to -1</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{9}{x-3}</m>, as <m>x \to 3</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{2-5x}{x-3}</m>, as <m>x \to 3</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (left), <m>-\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{3}{x-2}</m>, as <m>x \to 2</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x+2}{(x-3)^2}</m>, as <m>x \to 3</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{8}{x-2}</m>, as <m>x \to 2</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2}{x+1}</m>, as <m>x \to -1</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{(x-3)^2}</m>, as <m>x \to 3</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2-3x}{x-1}</m>, as <m>x \to 1</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (left), <m>-\infty</m> (right), so DNE</p></answer>
+      </task>
+    </project>
+    <project xml:id="proj-inf-sign">
+      <title>Infinity or Negative Infinity (<m>\star</m>)</title>
+      <introduction>
+        <p>Determine whether <m>f(x)</m> approaches <m>\infty</m> or <m>-\infty</m>, from the left and from the right.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{x-4}</m>, as <m>x \to 4</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{-1}{x-4}</m>, as <m>x \to 4</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (left), <m>-\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{(x-4)^2}</m>, as <m>x \to 4</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{-1}{(x-4)^2}</m>, as <m>x \to 4</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{x-6}</m>, as <m>x \to 6</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{-1}{(x-6)^2}</m>, as <m>x \to 6</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=-\frac{1}{3+x}</m>, as <m>x \to -3</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (left), <m>-\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{x^2-9}</m>, as <m>x \to -3</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (left), <m>-\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x}{x^2-9}</m>, as <m>x \to -3</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2}{x^2-9}</m>, as <m>x \to -3</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (left), <m>-\infty</m> (right)</p></answer>
+      </task>
+    </project>
+    <project xml:id="proj-inf-asymptotes-1">
+      <title>Vertical Asymptotes (<m>\star</m>)</title>
+      <introduction>
+        <p>Find the vertical asymptotes of each function, if any, and the limits on each side.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{3}{x}</m></p>
+        </statement>
+        <answer><p><m>x=0</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{2x}</m></p>
+        </statement>
+        <answer><p><m>x=0</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{2}{x+1}</m></p>
+        </statement>
+        <answer><p><m>x=-1</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{3}{x-4}</m></p>
+        </statement>
+        <answer><p><m>x=4</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{2-x}</m></p>
+        </statement>
+        <answer><p><m>x=2</m>: <m>\infty</m> (left), <m>-\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{-x+3}</m></p>
+        </statement>
+        <answer><p><m>x=3</m>: <m>\infty</m> (left), <m>-\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x}{x-5}</m></p>
+        </statement>
+        <answer><p><m>x=5</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x+1}{x-2}</m></p>
+        </statement>
+        <answer><p><m>x=2</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x+3}{x+2}</m></p>
+        </statement>
+        <answer><p><m>x=-2</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x-1}{x+2}</m></p>
+        </statement>
+        <answer><p><m>x=-2</m>: <m>\infty</m> (left), <m>-\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{2+x}{x-3}</m></p>
+        </statement>
+        <answer><p><m>x=3</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{2x-3}{2x-4}</m></p>
+        </statement>
+        <answer><p><m>x=2</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{x^2}</m></p>
+        </statement>
+        <answer><p><m>x=0</m>: <m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{(x-1)^2}</m></p>
+        </statement>
+        <answer><p><m>x=1</m>: <m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{(x+3)^2}</m></p>
+        </statement>
+        <answer><p><m>x=-3</m>: <m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{3}{(x-6)^2}</m></p>
+        </statement>
+        <answer><p><m>x=6</m>: <m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{2}{(x-3)^2}</m></p>
+        </statement>
+        <answer><p><m>x=3</m>: <m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{-3}{(x+2)^2}</m></p>
+        </statement>
+        <answer><p><m>x=-2</m>: <m>-\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x}{(x+2)^2}</m></p>
+        </statement>
+        <answer><p><m>x=-2</m>: <m>-\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x}{(x-5)^2}</m></p>
+        </statement>
+        <answer><p><m>x=5</m>: <m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{2}{(x-3)^3}</m></p>
+        </statement>
+        <answer><p><m>x=3</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{5}{(x-2)^4}</m></p>
+        </statement>
+        <answer><p><m>x=2</m>: <m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2-4}{x}</m></p>
+        </statement>
+        <answer><p><m>x=0</m>: <m>\infty</m> (left), <m>-\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=2x+\frac{1}{x}</m></p>
+        </statement>
+        <answer><p><m>x=0</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+    </project>
+    <project xml:id="proj-inf-graph-3">
+      <title>Holes, Jumps, and an Asymptote (<m>\star\star</m>)</title>
+      <introduction>
+        <p>Use the graph of <m>f</m> to find each value.</p>
+        <image xml:id="img-inf-practice-3" width="80%">
+          <shortdescription>Graph of f from x = -4 to 6. Open circles at (-3, 2), (-1, 1), (1, 1), (3, -1). Dots at (-3, 0), (-1, -1), (3, 2).</shortdescription>
+          <latex-image>
+            \begin{tikzpicture}
+            \begin{axis}[limitgraph, ymin=-4.4, ymax=4.4, xmin=-4.4, xmax=6.4]
+                \draw[gray, dashed, thick] (axis cs:5,-4.4) -- (axis cs:5,4.4);
+                \addplot[niceblue, very thick, domain=-4.2:-1, samples=120] {2-1.5*(x+3)-0.3*(x+3)*(x+1)};
+                \addplot[niceblue, very thick, domain=-1:3, samples=120] {1+(x+1)*(x-1)*(0.25*x-0.625)};
+                \addplot[niceblue, very thick, domain=3:4.89, samples=120] {-1+0.6/(5-x)-0.3};
+                \addplot[niceblue, very thick, domain=5.13:6.3, samples=120] {1-0.7/(x-5)};
+                \addplot[niceblue, only marks, mark=*, mark size=2pt] coordinates {(-3,0) (-1,-1) (3,2)};
+                \addplot[niceblue, only marks, mark=*, mark size=2pt, mark options={fill=white, thick}] coordinates {(-3,2) (-1,1) (1,1) (3,-1)};
+            \end{axis}
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -3} f(x)</m></p>
+        </statement>
+        <answer><p><m>2</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(-3)</m></p>
+        </statement>
+        <answer><p><m>0</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -1^-} f(x)</m></p>
+        </statement>
+        <answer><p><m>-1</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -1^+} f(x)</m></p>
+        </statement>
+        <answer><p><m>1</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 1} f(x)</m></p>
+        </statement>
+        <answer><p><m>1</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(1)</m></p>
+        </statement>
+        <answer><p>Undefined</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 3} f(x)</m></p>
+        </statement>
+        <answer><p>DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(3)</m></p>
+        </statement>
+        <answer><p><m>2</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 5^-} f(x)</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 5^+} f(x)</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+    </project>
+    <project xml:id="proj-inf-graph-4">
+      <title>A Jump and Two Asymptotes (<m>\star\star</m>)</title>
+      <introduction>
+        <p>Use the graph of <m>f</m> to find each value.</p>
+        <image xml:id="img-inf-practice-4" width="80%">
+          <shortdescription>Graph of f from x = -4 to 6. Open circles at (-2, -1), (-2, 1) and (0, 2), and a dot at (3, 1).</shortdescription>
+          <latex-image>
+            \begin{tikzpicture}
+            \begin{axis}[limitgraph, ymin=-4.4, ymax=4.4, xmin=-4.4, xmax=6.4, yticklabel style={anchor=west, xshift=4pt}]
+                \draw[gray, dashed, thick] (axis cs:0,-4.4) -- (axis cs:0,4.4);
+                \draw[gray, dashed, thick] (axis cs:3,-4.4) -- (axis cs:3,4.4);
+                \addplot[niceblue, very thick, domain=-4.2:-2, samples=120] {-1-0.3*(x+2)^2};
+                \addplot[niceblue, very thick, domain=-2:-0.21, samples=120] {0.6-0.8/x};
+                \addplot[niceblue, very thick, domain=0:2.92, samples=120] {2.2-0.6/(3-x)+0.3*x};
+                \addplot[niceblue, very thick, domain=3.154:6.3, samples=120] {0.8-0.8/(x-3)};
+                \addplot[niceblue, only marks, mark=*, mark size=2pt] coordinates {(3,1)};
+                \addplot[niceblue, only marks, mark=*, mark size=2pt, mark options={fill=white, thick}] coordinates {(-2,-1) (-2,1) (0,2)};
+            \end{axis}
+            \end{tikzpicture}
+          </latex-image>
+        </image>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -2} f(x)</m></p>
+        </statement>
+        <answer><p>DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(-2)</m></p>
+        </statement>
+        <answer><p>Undefined</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 0^-} f(x)</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 0^+} f(x)</m></p>
+        </statement>
+        <answer><p><m>2</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 3} f(x)</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(3)</m></p>
+        </statement>
+        <answer><p><m>1</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 4} f(x)</m></p>
+        </statement>
+        <answer><p><m>0</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(4)</m></p>
+        </statement>
+        <answer><p><m>0</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p>Find the vertical asymptotes.</p>
+        </statement>
+        <answer><p><m>x=0</m> and <m>x=3</m></p></answer>
+      </task>
+    </project>
+    <project xml:id="proj-inf-evaluate-2">
+      <title>Evaluating Infinite Limits (<m>\star\star</m>)</title>
+      <introduction>
+        <p>Evaluate each limit.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 5} \frac{11}{x^2-25}</m></p>
+        </statement>
+        <answer><p>DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 1} \frac{2-x}{(x-1)^2}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -2^+} \frac{x}{x^2-4}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to {\frac{1}{2}}^+} \frac{x}{2x-1}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -3^+} \frac{10}{x^2-x-12}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 1^-} \frac{x^2+2x+1}{x-1}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -2} \frac{x}{(x+2)^2}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 3^-} \frac{x-4}{x^2-3x}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 3} \frac{1}{\abs{x-3}}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 7^+} \frac{x}{x^2-49}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 3^-} \frac{x^2}{x^2-9}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 4} \frac{2x}{(x-4)^2}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -2^+} \frac{x-1}{x^2-4}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -5^-} \frac{3x}{2x+10}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 0} \frac{-1}{x^2(x+1)}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 5^-} \frac{x+3}{x^2-4x-5}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 2^-} \frac{x^2}{x^2+4}</m></p>
+        </statement>
+        <answer><p><m>\frac{1}{2}</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 5^-} \frac{x^2}{x^2-25}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 1} \frac{x+2}{(x-1)^4}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 2^+} \frac{x^2-2x-8}{x^2-5x+6}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -2^-} \frac{x}{x^2-4}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 1^+} \frac{x^2-5x+6}{x-1}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -2^-} \frac{2x^2+1}{x^2+3x+2}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 5} \frac{x-7}{x(x-5)^2}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 7} \frac{x}{x^2-49}</m></p>
+        </statement>
+        <answer><p>DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{z \to 4} \frac{z-5}{(z^2-10z+24)^2}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+    </project>
+    <project xml:id="proj-inf-two-sided-2">
+      <title>Left, Right, and Two-Sided Limits (<m>\star\star</m>)</title>
+      <introduction>
+        <p>For each function, find the limit from the left, the limit from the right, and the two-sided limit.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{2}{(x-3)^3}</m>, as <m>x \to 3</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x-5}{(x-4)^2}</m>, as <m>x \to 4</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{(x-1)(x-2)}{x-3}</m>, as <m>x \to 3</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2-4x+3}{(x-2)^2}</m>, as <m>x \to 2</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x}{\abs{x-1}}</m>, as <m>x \to 1</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x-4}{x(x+2)}</m>, as <m>x \to -2</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1-x}{(x-4)(x+1)}</m>, as <m>x \to 4</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (left), <m>-\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2+4x-2}{x^2}</m>, as <m>x \to 0</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=2\abs{\frac{x}{x^2-4}}</m>, as <m>x \to -2</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2-1}{x^2-x-6}</m>, as <m>x \to 3</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{x^3-1}</m>, as <m>x \to 1</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), <m>\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2-11x+30}{x^3-4x^2-3x+18}</m>, as <m>x \to 3</m>.</p>
+        </statement>
+        <hint><p>The denominator factors as <m>(x-3)^2(x+2)</m></p></hint>
+        <answer><p><m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2+5x-36}{x^3-5x^2+3x+9}</m>, as <m>x \to 3</m>.</p>
+        </statement>
+        <hint><p>The denominator factors as <m>(x-3)^2(x+1)</m></p></hint>
+        <answer><p><m>-\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{\sqrt{x(x-2)}}</m>, as <m>x \to 2</m>.</p>
+        </statement>
+        <answer><p>Undefined (left), <m>\infty</m> (right), so DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x-3}{\sqrt{x^2-5x+4}}</m>, as <m>x \to 1</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m> (left), undefined (right), so DNE</p></answer>
+      </task>
+    </project>
+    <project xml:id="proj-inf-asymptotes-2">
+      <title>Vertical Asymptotes (<m>\star\star</m>)</title>
+      <introduction>
+        <p>Find the vertical asymptotes of each function, if any, and the limits on each side.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2}{x+2}</m></p>
+        </statement>
+        <answer><p><m>x=-2</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2-2x}{x+1}</m></p>
+        </statement>
+        <answer><p><m>x=-1</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2-1}{2x+4}</m></p>
+        </statement>
+        <answer><p><m>x=-2</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2-4}{3x+9}</m></p>
+        </statement>
+        <answer><p><m>x=-3</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{x^2-1}</m></p>
+        </statement>
+        <answer><p><m>x=-1</m>: <m>\infty</m> (left), <m>-\infty</m> (right); <m>x=1</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{x^2-4}</m></p>
+        </statement>
+        <answer><p><m>x=-2</m>: <m>\infty</m> (left), <m>-\infty</m> (right); <m>x=2</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{9-x^2}</m></p>
+        </statement>
+        <answer><p><m>x=-3</m>: <m>-\infty</m> (left), <m>\infty</m> (right); <m>x=3</m>: <m>\infty</m> (left), <m>-\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{20}{(x-4)(x+4)}</m></p>
+        </statement>
+        <answer><p><m>x=-4</m>: <m>\infty</m> (left), <m>-\infty</m> (right); <m>x=4</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{(x+2)(x-3)}</m></p>
+        </statement>
+        <answer><p><m>x=-2</m>: <m>\infty</m> (left), <m>-\infty</m> (right); <m>x=3</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x}{x^2-1}</m></p>
+        </statement>
+        <answer><p><m>x=-1</m>: <m>-\infty</m> (left), <m>\infty</m> (right); <m>x=1</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{2x}{x^2-4}</m></p>
+        </statement>
+        <answer><p><m>x=-2</m>: <m>-\infty</m> (left), <m>\infty</m> (right); <m>x=2</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{3x}{x^2-4}</m></p>
+        </statement>
+        <answer><p><m>x=-2</m>: <m>-\infty</m> (left), <m>\infty</m> (right); <m>x=2</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x+3}{x^2-4}</m></p>
+        </statement>
+        <answer><p><m>x=-2</m>: <m>\infty</m> (left), <m>-\infty</m> (right); <m>x=2</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2}{x^2-4}</m></p>
+        </statement>
+        <answer><p><m>x=-2</m>: <m>\infty</m> (left), <m>-\infty</m> (right); <m>x=2</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2}{1-x^2}</m></p>
+        </statement>
+        <answer><p><m>x=-1</m>: <m>-\infty</m> (left), <m>\infty</m> (right); <m>x=1</m>: <m>\infty</m> (left), <m>-\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^3}{x^2-9}</m></p>
+        </statement>
+        <answer><p><m>x=-3</m>: <m>-\infty</m> (left), <m>\infty</m> (right); <m>x=3</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{6x}{36-x^2}</m></p>
+        </statement>
+        <answer><p><m>x=-6</m>: <m>\infty</m> (left), <m>-\infty</m> (right); <m>x=6</m>: <m>\infty</m> (left), <m>-\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>h(s)=\frac{3s+4}{s^2-16}</m></p>
+        </statement>
+        <answer><p><m>s=-4</m>: <m>-\infty</m> (left), <m>\infty</m> (right); <m>s=4</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{3}{x^2+x-2}</m></p>
+        </statement>
+        <answer><p><m>x=-2</m>: <m>\infty</m> (left), <m>-\infty</m> (right); <m>x=1</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x}{x^2+x-2}</m></p>
+        </statement>
+        <answer><p><m>x=-2</m>: <m>-\infty</m> (left), <m>\infty</m> (right); <m>x=1</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x}{x^2-x-6}</m></p>
+        </statement>
+        <answer><p><m>x=-2</m>: <m>-\infty</m> (left), <m>\infty</m> (right); <m>x=3</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x}{x^2+4x+3}</m></p>
+        </statement>
+        <answer><p><m>x=-3</m>: <m>-\infty</m> (left), <m>\infty</m> (right); <m>x=-1</m>: <m>\infty</m> (left), <m>-\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{3x+2}{x^2-6x+9}</m></p>
+        </statement>
+        <answer><p><m>x=3</m>: <m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{2x-3}{x^2-6x+9}</m></p>
+        </statement>
+        <answer><p><m>x=3</m>: <m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x-1}{x^2+2x+1}</m></p>
+        </statement>
+        <answer><p><m>x=-1</m>: <m>-\infty</m> (both sides)</p></answer>
+      </task>
+    </project>
+    <project xml:id="proj-inf-evaluate-3">
+      <title>Evaluating Infinite Limits (<m>\star\star\star</m>)</title>
+      <introduction>
+        <p>Evaluate each limit.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 0^-} \brac{1+\frac{1}{x}}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 0^+} \brac{6-\frac{1}{x^3}}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 0^+} \brac{x-\frac{1}{x}+3}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 0^+} \brac{x-\frac{1}{x^3}}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -4^-} \brac{x^2+\frac{2}{x+4}}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 3^+} \brac{x+\frac{2-x}{x-3}}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to -4} \brac{1+\frac{2x}{(x+4)^6}}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 6} \brac{2-\frac{5}{(x-6)^2}}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 3^-} \frac{\sqrt{x}}{(x-3)^2}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 9^+} \frac{5-x}{\sqrt{x-9}}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 6^+} \frac{x-7}{\sqrt{x-6}}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 10^+} \frac{x}{\sqrt{x^2-100}}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 2^-} \frac{x-1}{\sqrt{(x-3)(x-2)}}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 2^-} \frac{1}{\sqrt[3]{x^2-4}}</m></p>
+        </statement>
+        <answer><p><m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 0} \frac{4}{x^{2/5}}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 0} \frac{1}{x^{2/3}}</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 0} \frac{\sqrt{x+16}+4}{x}</m></p>
+        </statement>
+        <answer><p>DNE</p></answer>
+      </task>
+    </project>
+    <project xml:id="proj-inf-many-values">
+      <title>One Function, Several Limits (<m>\star\star\star</m>)</title>
+      <introduction>
+        <p>Evaluate each limit, for each of the given values.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim \frac{1}{x^2-4}</m>, as <m>x \to 2^+</m>, <m>2^-</m>, <m>-2^+</m>, <m>-2^-</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m>, <m>-\infty</m>, <m>-\infty</m>, <m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim \frac{x}{x^2-1}</m>, as <m>x \to 1^+</m>, <m>1^-</m>, <m>-1^+</m>, <m>-1^-</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m>, <m>-\infty</m>, <m>\infty</m>, <m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim \frac{1}{x^2-x}</m>, as <m>x \to 0^-</m>, <m>0^+</m>, <m>1^-</m>, <m>1^+</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m>, <m>-\infty</m>, <m>-\infty</m>, <m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim \frac{x^2-1}{2x+4}</m>, as <m>x \to -2^+</m>, <m>-2^-</m>, <m>1^+</m>, <m>0^-</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m>, <m>-\infty</m>, 0, <m>-\frac{1}{4}</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim \frac{x}{(x^2-1)^2}</m>, as <m>x \to 1</m>, <m>-1</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m>, <m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim \frac{x}{(x^2-2x-3)^2}</m>, as <m>x \to -1</m>, <m>3</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m>, <m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim \brac{\frac{x^2}{2}-\frac{1}{x}}</m>, as <m>x \to 0^+</m>, <m>0^-</m>, <m>\sqrt[3]{2}</m>, <m>-1</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m>, <m>\infty</m>, 0, <m>\frac{3}{2}</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim \frac{e^{-x}}{x(x+2)^2}</m>, as <m>x \to -2^+</m>, <m>-2</m>, <m>0^-</m>, <m>0^+</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m>, <m>-\infty</m>, <m>-\infty</m>, <m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim \frac{2}{3x^{1/3}}</m>, as <m>x \to 0^+</m>, <m>0^-</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m>, <m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim \frac{2}{x^{1/5}}</m>, as <m>x \to 0^+</m>, <m>0^-</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m>, <m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim \brac{2-\frac{3}{t^{1/3}}}</m>, as <m>t \to 0^+</m>, <m>0^-</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m>, <m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim \brac{\frac{1}{t^{3/5}}+7}</m>, as <m>t \to 0^+</m>, <m>0^-</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m>, <m>-\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim \frac{1}{(x-3)(x-5)^2}</m>, as <m>x \to 3^-</m>, <m>3^+</m>, <m>5^-</m>, <m>5^+</m>.</p>
+        </statement>
+        <answer><p><m>-\infty</m>, <m>\infty</m>, <m>\infty</m>, <m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim \brac{\frac{1}{x^{2/3}}+\frac{2}{(x-1)^{2/3}}}</m>, as <m>x \to 0^+</m>, <m>0^-</m>, <m>1^+</m>, <m>1^-</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m>, <m>\infty</m>, <m>\infty</m>, <m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim \brac{\frac{1}{x^{1/3}}-\frac{1}{(x-1)^{4/3}}}</m>, as <m>x \to 0^+</m>, <m>0^-</m>, <m>1^+</m>, <m>1^-</m>.</p>
+        </statement>
+        <answer><p><m>\infty</m>, <m>-\infty</m>, <m>-\infty</m>, <m>-\infty</m></p></answer>
+      </task>
+    </project>
+    <project xml:id="proj-inf-piecewise">
+      <title>A Piecewise Function (<m>\star\star\star</m>)</title>
+      <introduction>
+        <p>Consider the function,
+        <md>f(x)=\begin{cases} 1-x^2 \amp  x\leq0 \\ \frac{1}{x} \amp  x\gt 0\end{cases}</md>
+        Find each value.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 0^-} f(x)</m></p>
+        </statement>
+        <answer><p><m>1</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 0^+} f(x)</m></p>
+        </statement>
+        <answer><p><m>\infty</m></p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>\lim_{x \to 0} f(x)</m></p>
+        </statement>
+        <answer><p>DNE</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(0)</m></p>
+        </statement>
+        <answer><p><m>1</m></p></answer>
+      </task>
+    </project>
+    <project xml:id="proj-inf-asymptotes-3">
+      <title>Vertical Asymptotes (<m>\star\star\star</m>)</title>
+      <introduction>
+        <p>Find the vertical asymptotes of each function, if any, and the limits on each side.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2+1}{x^2-3x-10}</m></p>
+        </statement>
+        <answer><p><m>x=-2</m>: <m>\infty</m> (left), <m>-\infty</m> (right); <m>x=5</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x^2}{x^2-3x+2}</m></p>
+        </statement>
+        <answer><p><m>x=1</m>: <m>\infty</m> (left), <m>-\infty</m> (right); <m>x=2</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{6x^3}{x^2+4x+3}</m></p>
+        </statement>
+        <answer><p><m>x=-3</m>: <m>-\infty</m> (left), <m>\infty</m> (right); <m>x=-1</m>: <m>\infty</m> (left), <m>-\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1-x}{2x^2-5x-3}</m></p>
+        </statement>
+        <answer><p><m>x=-\frac{1}{2}</m>: <m>\infty</m> (left), <m>-\infty</m> (right); <m>x=3</m>: <m>\infty</m> (left), <m>-\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{2-x}{3x^2-13x-10}</m></p>
+        </statement>
+        <answer><p><m>x=-\frac{2}{3}</m>: <m>\infty</m> (left), <m>-\infty</m> (right); <m>x=5</m>: <m>\infty</m> (left), <m>-\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>g(t)=\frac{t-1}{t^2+1}</m></p>
+        </statement>
+        <answer><p>None</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x-1}{x^2(x+2)}</m></p>
+        </statement>
+        <answer><p><m>x=-2</m>: <m>\infty</m> (left), <m>-\infty</m> (right); <m>x=0</m>: <m>-\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x-2}{(x-1)^2(x-3)}</m></p>
+        </statement>
+        <answer><p><m>x=1</m>: <m>\infty</m> (both sides); <m>x=3</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{3x}{x^2+9}</m></p>
+        </statement>
+        <answer><p>None</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{x^2(x+1)}</m></p>
+        </statement>
+        <answer><p><m>x=-1</m>: <m>-\infty</m> (left), <m>\infty</m> (right); <m>x=0</m>: <m>\infty</m> (both sides)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{3}{x^2+5}</m></p>
+        </statement>
+        <answer><p>None</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{x^4-4x^2}</m></p>
+        </statement>
+        <answer><p><m>x=-2</m>: <m>\infty</m> (left), <m>-\infty</m> (right); <m>x=0</m>: <m>-\infty</m> (both sides); <m>x=2</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{5}{x^2+9}</m></p>
+        </statement>
+        <answer><p>None</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{5x-4}{x^2-6x+12}</m></p>
+        </statement>
+        <answer><p>None</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x-5}{x^2+2x-4}</m></p>
+        </statement>
+        <answer><p><m>x=-1-\sqrt{5}</m>: <m>-\infty</m> (left), <m>\infty</m> (right); <m>x=-1+\sqrt{5}</m>: <m>\infty</m> (left), <m>-\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{1}{(x+4)^2+1}</m></p>
+        </statement>
+        <answer><p>None</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x-2}{x^2-12x+12}</m></p>
+        </statement>
+        <answer><p><m>x=6-2\sqrt{6}</m>: <m>-\infty</m> (left), <m>\infty</m> (right); <m>x=6+2\sqrt{6}</m>: <m>-\infty</m> (left), <m>\infty</m> (right)</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x-2}{x^4+8}</m></p>
+        </statement>
+        <answer><p>None</p></answer>
+      </task>
+      <task>
+        <statement>
+          <p><m>f(x)=\frac{x}{\sqrt{2-x}}+3</m></p>
+        </statement>
+        <answer><p><m>x=2</m>: <m>\infty</m> (left), undefined (right)</p></answer>
+      </task>
+    </project>
+  </subsection>
+
+</section>
