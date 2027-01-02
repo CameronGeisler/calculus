@@ -259,7 +259,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "1.2",
   "title": "Finding Limits Algebraically",
-  "body": " Finding Limits Algebraically   We can evaluate limits using algebraic techniques, which is more systematic than using a table of values.    Simple Limits (Direct Substitution)   Direct Substitution with a Linear Function  Consider, We know that the function is a line, and it is never undefined, in particular not at , because . Then, we expect that as approaches 3, gets closer to 7. Then, In other words, we can just plug in to get the limit value.   In general, for a linear function, you can just plug in the limit point that you're approaching.   Direct Substitution with a Quadratic Function  Consider We know that this function is a parabola. In a similar way, as approaches 2, the -value will approach the function's -value at , which we can get by just plugging in ,   In general, if you can plug in the value of the limit, and get a number (as opposed to something where you divide by 0), then that will be the limit value. This works almost always. These functions are nice in that there are no holes, asymptotes, jumps, or anything strange that would make the limits be more challenging to find.   Direct Substitution with a Rational Function  Consider . Again, let's see if we can plug in , This means the limit is just 2,   In general, the limit of a polynomial function can be found by just substituting the value that is approaching.    If is a polynomial function, then .    Also, for a rational function, the same rule applies, as long as you don't divide by 0 when you plug it in.    If is a rational function, then , as long as is in the domain of .     Direct Substitution   Evaluate each limit.                                    Limits in Indeterminate Form  Most limits will not be this simple. Instead, when you plug in the limit point, you will get an expression of the form , where the denominator is 0 (dividing by 0, which makes it undefined), and the numerator is also 0.    Factoring and Canceling   Factoring to Evaluate a Limit  Consider the limit, The function is undefined at , because plugging in leads to dividing by 0. However, it turns out that we can algebraically manipulate it, by factoring the numerator, Then, cancelling the common factor of , Then, since there is no denominator anymore, it turns out we can just plug in to get the answer. In total, This works because the simplified version is equal to the original expression, They are the same everywhere, except for (because then the left-hand side gives an error for dividing by 0, but the right-hand side gives ). Therefore, if you want to know what is doing near , you can instead just consider the simplified expression .  This is because a limit only cares about values of  near  , and doesn't care about what happens exactly at . Thus, in terms of limits, the expressions are equal.     To review factoring quadratics, see Factoring Quadratics Summary .    To review more advanced factoring techniques (like difference of cubes, and sum of cubes), see Advanced Polynomial Factoring .     Factoring and Canceling   Evaluate each limit.                                               More Advanced Factoring   Evaluate each limit, using more advanced factoring techniques.             Sum of cubes             Limits by Rationalizing (Removing Roots)   Rationalizing the Numerator  Consider the limit, If we try to plug in , we get , which is undefined. To simplify this expression, it turns out that we need to rationalize the numerator. To do this, multiply by the conjugate of the numerator, which is , in both the numerator and denominator, In the numerator, multiplying together the conjugates gives a difference of squares, which cancels out the square root, Now, we can plug in , Therefore, the limit is .   In general, rationalize by multiplying by the conjugate (the same expression, except the sign is flipped in the middle). This gets rid of the square root, because of the difference of squares pattern,   Rationalizing   Evaluate each limit.                                    Limits with Absolute Values (and Step Functions)   Absolute Value Limit at Zero  Consider the limit, Graphically, the function looks like: Graph of . Notice that the function jumps at , from a -value of to 1. This type of function is called a step function . As approaches 0 from the right, the function approaches 1, while as approaches 0 from the left, the function approaches -1. Therefore, the two-sided limit does not exist.  Algebraically, if you try to plug in , you get , which is indeterminate. To evaluate this limit, we need to consider the left-hand and right-hand limits separately, because the absolute value function behaves differently on each side of 0.  Recall that the absolute value function is defined as,    From the right, as , (because is positive), so,    From the left, as , (because is negative), so,    Since these one-sided limits are not equal, the limit does not exist.    The function is called the sign function , because it outputs a positive if your is positive, and a negative if your is negative, basically just giving the sign of your input. It can be written using piecewise notation as,    Absolute Value Limit at a Nonzero Point  Consider the limit, This is similar to the previous example, except the jump is at instead of . Graphically, the function looks like: Graph of .  Algebraically, For the left limit, Since these one-sided limits are not equal, the two-sided limit does not exist.    Absolute Value Limits   Find each limit, if it exists.       DNE            Limits with Simplifying Complex Fractions  For more about simplifying complex fractions, see my notes.   Complex Fractions   Find each limit.                        Practice Problems   Mixed Practice ( )   Evaluate each limit, if it exists.       Factoring        Direct substitution        Rationalizing        Factoring        Direct substitution        Factoring        Direct substitution        Factoring        Complex fractions        Factoring        Rationalizing        Direct substitution        Factoring        Factoring        Complex fractions      Mixed Practice ( )   Evaluate each limit, if it exists.       Factoring        Rationalizing        Factoring        Direct substitution        Factoring        Rationalizing        Factoring        Rationalizing        Complex fractions        Factoring        Direct substitution        Rationalizing        Factoring        Absolute value  DNE       Rationalizing        Factoring        Factoring      Mixed Practice ( )   Evaluate each limit, if it exists.       Rationalizing        Factoring        Factoring, absolute value  DNE       Factoring (difference of cubes, difference of squares)        Rationalizing, factoring        Complex fractions, factoring        Factoring        Rationalizing, factoring        Rationalizing        Rationalizing, factoring        Rationalizing, factoring        Complex fractions, factoring        Rationalizing, factoring        Factoring      "
+  "body": " Finding Limits Algebraically   We can evaluate limits using algebraic techniques, which is more systematic than using a table of values.    Simple Limits (Direct Substitution)   Direct Substitution with a Linear Function  Consider, We know that the function is a line, and it is never undefined, in particular not at , because . Then, we expect that as approaches 3, gets closer to 7. Then, In other words, we can just plug in to get the limit value.   In general, for a linear function, you can just plug in the limit point that you're approaching.   Direct Substitution with a Quadratic Function  Consider We know that this function is a parabola. In a similar way, as approaches 2, the -value will approach the function's -value at , which we can get by just plugging in ,   In general, if you can plug in the value of the limit, and get a number (as opposed to something where you divide by 0), then that will be the limit value. This works almost always. These functions are nice in that there are no holes, asymptotes, jumps, or anything strange that would make the limits be more challenging to find.   Direct Substitution with a Rational Function  Consider . Again, let's see if we can plug in , This means the limit is just 2,   In general, the limit of a polynomial function can be found by just substituting the value that is approaching.    If is a polynomial function, then .    Also, for a rational function, the same rule applies, as long as you don't divide by 0 when you plug it in.    If is a rational function, then , as long as is in the domain of .     Direct Substitution   Evaluate each limit.                                    Limits in Indeterminate Form  Most limits will not be this simple. Instead, when you plug in the limit point, you will get an expression of the form , where the denominator is 0 (dividing by 0, which makes it undefined), and the numerator is also 0.    Factoring and Canceling   Factoring to Evaluate a Limit  Consider the limit, The function is undefined at , because plugging in leads to dividing by 0. However, it turns out that we can algebraically manipulate it, by factoring the numerator, Then, cancelling the common factor of , Then, since there is no denominator anymore, it turns out we can just plug in to get the answer. In total, This works because the simplified version is equal to the original expression, They are the same everywhere, except for (because then the left-hand side gives an error for dividing by 0, but the right-hand side gives ). Therefore, if you want to know what is doing near , you can instead just consider the simplified expression .  This is because a limit only cares about values of  near  , and doesn't care about what happens exactly at . Thus, in terms of limits, the expressions are equal.     To review factoring quadratics, see Factoring Quadratics Summary .    To review more advanced factoring techniques (like difference of cubes, and sum of cubes), see Advanced Polynomial Factoring .     Factoring and Canceling   Evaluate each limit.                                               More Advanced Factoring   Evaluate each limit, using more advanced factoring techniques.             Sum of cubes             Limits by Rationalizing (Removing Roots)   Rationalizing the Numerator  Consider the limit, If we try to plug in , we get , which is undefined. To simplify this expression, it turns out that we need to rationalize the numerator. To do this, multiply by the conjugate of the numerator, which is , in both the numerator and denominator, In the numerator, multiplying together the conjugates gives a difference of squares, which cancels out the square root, Now, we can plug in , Therefore, the limit is .   In general, rationalize by multiplying by the conjugate (the same expression, except the sign is flipped in the middle). This gets rid of the square root, because of the difference of squares pattern,   Rationalizing   Evaluate each limit.                                    Limits with Absolute Values (and Step Functions)   Absolute Value Limit at Zero  Consider the limit, Graphically, the function looks like: Graph of . Notice that the function jumps at , from a -value of to 1. This type of function is called a step function . As approaches 0 from the right, the function approaches 1, while as approaches 0 from the left, the function approaches -1. Therefore, the two-sided limit does not exist.  Algebraically, if you try to plug in , you get , which is indeterminate. To evaluate this limit, we need to consider the left-hand and right-hand limits separately, because the absolute value function behaves differently on each side of 0.  Recall that the absolute value function is defined as,    From the right, as , (because is positive), so,    From the left, as , (because is negative), so,    Since these one-sided limits are not equal, the limit does not exist.    The function is called the sign function , because it outputs a positive if your is positive, and a negative if your is negative, basically just giving the sign of your input. It can be written using piecewise notation as,    Absolute Value Limit at a Nonzero Point  Consider the limit, This is similar to the previous example, except the jump is at instead of . Graphically, the function looks like: Graph of .  Algebraically, For the left limit, Since these one-sided limits are not equal, the two-sided limit does not exist.    Absolute Value Limits   Find each limit, if it exists.       DNE            One-Sided Limits (Piecewise Functions)  Most of the functions we've considered so far have been given by a single formula. However, many functions are defined by multiple formulas, where the formula that applies depends on the value of . You may know that this is called a piecewise function . For example, a function might be defined by one formula for , and a different formula for . In this case, we need to consider the left-hand and right-hand limits separately, because the function behaves differently on each side of .  This can also be done graphically, by sketching the function.   Two Pieces  Let, Find , if it exists.     A Square Root Piece  Let . Find , if it exists.     Three Pieces  Let, Find and , if they exist.  , and does not exist.    A Constant and a Line  Let, Find , , and , if they exist.  , 1, and does not exist.    A Parabola and a Line  Let, Find , , and , if they exist.  1, 1, and 1.    Two Lines and a Point  Let, Find , , and , if they exist.  1, , and does not exist.    Three Pieces, One-Sided Limits  Let, Find , , , and , if they exist.  , , 1, and 1.    Another Three Pieces  Let, Find and , if they exist.  Does not exist, and 1.    A One-Sided Limit with a Root  Evaluate .  It is a right-hand limit, because the expression is not defined for to the left of , i.e. it's undefined for .      Limits with Simplifying Complex Fractions  For more about simplifying complex fractions, see my notes.   Complex Fractions   Find each limit.                        Summary  In summary, to find a limit algebraically, first try plugging the value in.  If you get a number , that is the answer (probably).  If you get , try some algebraic technique, until you can plug the value in and just get a number .    A limit of the form is called an indeterminate form , because you can't figure out what the value is at first without analyzing the function further.    Practice Problems   Mixed Practice ( )   Evaluate each limit, if it exists.       Factoring        Direct substitution        Rationalizing        Factoring        Direct substitution        Factoring        Direct substitution        Factoring        Complex fractions        Factoring        Rationalizing        Direct substitution        Factoring        Factoring        Complex fractions      Mixed Practice ( )   Evaluate each limit, if it exists.       Factoring        Rationalizing        Factoring        Direct substitution        Factoring        Rationalizing        Factoring        Rationalizing        Complex fractions        Factoring        Direct substitution        Rationalizing        Factoring        Absolute value  DNE       Rationalizing        Factoring        Factoring      Mixed Practice ( )   Evaluate each limit, if it exists.       Rationalizing        Factoring        Factoring, absolute value  DNE       Factoring (difference of cubes, difference of squares)        Rationalizing, factoring        Complex fractions, factoring        Factoring        Rationalizing, factoring        Rationalizing        Rationalizing, factoring        Rationalizing, factoring        Complex fractions, factoring        Rationalizing, factoring        Factoring      "
 },
 {
   "id": "ex-direct-sub-linear",
@@ -397,20 +397,110 @@ var ptx_lunr_docs = [
   "body": " Absolute Value Limits   Find each limit, if it exists.       DNE         "
 },
 {
+  "id": "exer-piecewise-two-pieces",
+  "level": "2",
+  "url": "sec-calculating-limits.html#exer-piecewise-two-pieces",
+  "type": "Checkpoint",
+  "number": "1.2.16",
+  "title": "Two Pieces.",
+  "body": " Two Pieces  Let, Find , if it exists.   "
+},
+{
+  "id": "exer-piecewise-root-piece",
+  "level": "2",
+  "url": "sec-calculating-limits.html#exer-piecewise-root-piece",
+  "type": "Checkpoint",
+  "number": "1.2.17",
+  "title": "A Square Root Piece.",
+  "body": " A Square Root Piece  Let . Find , if it exists.   "
+},
+{
+  "id": "exer-piecewise-three-pieces",
+  "level": "2",
+  "url": "sec-calculating-limits.html#exer-piecewise-three-pieces",
+  "type": "Checkpoint",
+  "number": "1.2.18",
+  "title": "Three Pieces.",
+  "body": " Three Pieces  Let, Find and , if they exist.  , and does not exist.  "
+},
+{
+  "id": "exer-piecewise-jump",
+  "level": "2",
+  "url": "sec-calculating-limits.html#exer-piecewise-jump",
+  "type": "Checkpoint",
+  "number": "1.2.19",
+  "title": "A Constant and a Line.",
+  "body": " A Constant and a Line  Let, Find , , and , if they exist.  , 1, and does not exist.  "
+},
+{
+  "id": "exer-piecewise-meet",
+  "level": "2",
+  "url": "sec-calculating-limits.html#exer-piecewise-meet",
+  "type": "Checkpoint",
+  "number": "1.2.20",
+  "title": "A Parabola and a Line.",
+  "body": " A Parabola and a Line  Let, Find , , and , if they exist.  1, 1, and 1.  "
+},
+{
+  "id": "exer-piecewise-single-point",
+  "level": "2",
+  "url": "sec-calculating-limits.html#exer-piecewise-single-point",
+  "type": "Checkpoint",
+  "number": "1.2.21",
+  "title": "Two Lines and a Point.",
+  "body": " Two Lines and a Point  Let, Find , , and , if they exist.  1, , and does not exist.  "
+},
+{
+  "id": "exer-piecewise-three-meet",
+  "level": "2",
+  "url": "sec-calculating-limits.html#exer-piecewise-three-meet",
+  "type": "Checkpoint",
+  "number": "1.2.22",
+  "title": "Three Pieces, One-Sided Limits.",
+  "body": " Three Pieces, One-Sided Limits  Let, Find , , , and , if they exist.  , , 1, and 1.  "
+},
+{
+  "id": "exer-piecewise-three-one-jump",
+  "level": "2",
+  "url": "sec-calculating-limits.html#exer-piecewise-three-one-jump",
+  "type": "Checkpoint",
+  "number": "1.2.23",
+  "title": "Another Three Pieces.",
+  "body": " Another Three Pieces  Let, Find and , if they exist.  Does not exist, and 1.  "
+},
+{
+  "id": "exer-one-sided-root",
+  "level": "2",
+  "url": "sec-calculating-limits.html#exer-one-sided-root",
+  "type": "Checkpoint",
+  "number": "1.2.24",
+  "title": "A One-Sided Limit with a Root.",
+  "body": " A One-Sided Limit with a Root  Evaluate .  It is a right-hand limit, because the expression is not defined for to the left of , i.e. it's undefined for .   "
+},
+{
   "id": "proj-complex-fractions",
   "level": "2",
   "url": "sec-calculating-limits.html#proj-complex-fractions",
   "type": "Exercise Group",
-  "number": "1.2.16",
+  "number": "1.2.25",
   "title": "Complex Fractions.",
   "body": " Complex Fractions   Find each limit.                     "
+},
+{
+  "id": "subsec-calculating-limits-summary-3",
+  "level": "2",
+  "url": "sec-calculating-limits.html#subsec-calculating-limits-summary-3",
+  "type": "Paragraph (with a defined term)",
+  "number": "",
+  "title": "",
+  "body": "indeterminate form "
 },
 {
   "id": "proj-limits-practice-1",
   "level": "2",
   "url": "sec-calculating-limits.html#proj-limits-practice-1",
   "type": "Exercise Group",
-  "number": "1.2.17",
+  "number": "1.2.26",
   "title": "Mixed Practice (<span class=\"process-math\">\\(\\star\\)<\/span>).",
   "body": " Mixed Practice ( )   Evaluate each limit, if it exists.       Factoring        Direct substitution        Rationalizing        Factoring        Direct substitution        Factoring        Direct substitution        Factoring        Complex fractions        Factoring        Rationalizing        Direct substitution        Factoring        Factoring        Complex fractions    "
 },
@@ -419,7 +509,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#proj-limits-practice-2",
   "type": "Exercise Group",
-  "number": "1.2.18",
+  "number": "1.2.27",
   "title": "Mixed Practice (<span class=\"process-math\">\\(\\star\\star\\)<\/span>).",
   "body": " Mixed Practice ( )   Evaluate each limit, if it exists.       Factoring        Rationalizing        Factoring        Direct substitution        Factoring        Rationalizing        Factoring        Rationalizing        Complex fractions        Factoring        Direct substitution        Rationalizing        Factoring        Absolute value  DNE       Rationalizing        Factoring        Factoring    "
 },
@@ -428,7 +518,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-calculating-limits.html#proj-limits-practice-3",
   "type": "Exercise Group",
-  "number": "1.2.19",
+  "number": "1.2.28",
   "title": "Mixed Practice (<span class=\"process-math\">\\(\\star\\star\\star\\)<\/span>).",
   "body": " Mixed Practice ( )   Evaluate each limit, if it exists.       Rationalizing        Factoring        Factoring, absolute value  DNE       Factoring (difference of cubes, difference of squares)        Rationalizing, factoring        Complex fractions, factoring        Factoring        Rationalizing, factoring        Rationalizing        Rationalizing, factoring        Rationalizing, factoring        Complex fractions, factoring        Rationalizing, factoring        Factoring    "
 },
