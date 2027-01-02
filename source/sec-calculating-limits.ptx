@@ -348,6 +348,73 @@
     </project>
   </subsection>
 
+  <subsection xml:id="subsec-piecewise-limits">
+    <title>One-Sided Limits (Piecewise Functions)</title>
+
+    <p>Most of the functions we've considered so far have been given by a single formula. However, many functions are defined by multiple formulas, where the formula that applies depends on the value of <m>x</m>. You may know that this is called a <em>piecewise function</em>. For example, a function might be defined by one formula for <m>x \lt  1</m>, and a different formula for <m>x \geq 1</m>. In this case, we need to consider the left-hand and right-hand limits separately, because the function behaves differently on each side of <m>x=1</m>.</p>
+    <p>This can also be done graphically, by sketching the function.</p>
+    <exercise xml:id="exer-piecewise-two-pieces">
+      <title>Two Pieces</title>
+      <statement><p>Let,
+      <md>f(x)=\begin{cases} x^2 \amp  x \lt  1 \\ -x+2 \amp  x \geq 1 \end{cases}</md>
+      Find <m>\lim_{x \to 1} f(x)</m>, if it exists.</p></statement>
+      <answer><p><m>1</m></p></answer>
+    </exercise>
+    <exercise xml:id="exer-piecewise-root-piece">
+      <title>A Square Root Piece</title>
+      <statement><p>Let <m>f(x)=\begin{cases} 8-2x \amp  x \lt  4 \\ \sqrt{x-4} \amp  x \gt  4 \end{cases}</m>. Find <m>\lim_{x \to 4} f(x)</m>, if it exists.</p></statement>
+      <answer><p><m>0</m></p></answer>
+    </exercise>
+    <exercise xml:id="exer-piecewise-three-pieces">
+      <title>Three Pieces</title>
+      <statement><p>Let,
+      <md>f(x)=\begin{cases} -x-2 \amp  x\leq -1 \\ x \amp  -1\lt x\lt 1 \\ x^2-2x \amp  x \geq 1 \end{cases}</md>
+      Find <m>\lim_{x \to -1} f(x)</m> and <m>\lim_{x \to 1} f(x)</m>, if they exist.</p></statement>
+      <answer><p><m>-1</m>, and does not exist.</p></answer>
+    </exercise>
+    <exercise xml:id="exer-piecewise-jump">
+      <title>A Constant and a Line</title>
+      <statement><p>Let,
+      <md>f(x)=\begin{cases} -1 \amp  x\lt 0 \\ x+1 \amp  x\ge 0 \end{cases}</md>
+      Find <m>\lim_{x \to 0^-} f(x)</m>, <m>\lim_{x \to 0^+} f(x)</m>, and <m>\lim_{x \to 0} f(x)</m>, if they exist.</p></statement>
+      <answer><p><m>-1</m>, 1, and does not exist.</p></answer>
+    </exercise>
+    <exercise xml:id="exer-piecewise-meet">
+      <title>A Parabola and a Line</title>
+      <statement><p>Let,
+      <md>g(x)=\begin{cases} x^2 \amp  x\le 1 \\ 2-x \amp  x\gt 1 \end{cases}</md>
+      Find <m>\lim_{x \to 1^-} g(x)</m>, <m>\lim_{x \to 1^+} g(x)</m>, and <m>\lim_{x \to 1} g(x)</m>, if they exist.</p></statement>
+      <answer><p>1, 1, and 1.</p></answer>
+    </exercise>
+    <exercise xml:id="exer-piecewise-single-point">
+      <title>Two Lines and a Point</title>
+      <statement><p>Let,
+      <md>h(x)=\begin{cases} 1-x \amp  x\lt 0 \\ 0 \amp  x=0 \\ -x-1 \amp  x\gt 0 \end{cases}</md>
+      Find <m>\lim_{x \to 0^-} h(x)</m>, <m>\lim_{x \to 0^+} h(x)</m>, and <m>\lim_{x \to 0} h(x)</m>, if they exist.</p></statement>
+      <answer><p>1, <m>-1</m>, and does not exist.</p></answer>
+    </exercise>
+    <exercise xml:id="exer-piecewise-three-meet">
+      <title>Three Pieces, One-Sided Limits</title>
+      <statement><p>Let,
+      <md>f(x)=\begin{cases} -1 \amp  x\le -2 \\ \frac{1}{2}x \amp  -2\lt x\lt 2 \\ 1 \amp  x\ge 2 \end{cases}</md>
+      Find <m>\lim_{x \to -2^-} f(x)</m>, <m>\lim_{x \to -2^+} f(x)</m>, <m>\lim_{x \to 2^-} f(x)</m>, and <m>\lim_{x \to 2^+} f(x)</m>, if they exist.</p></statement>
+      <answer><p><m>-1</m>, <m>-1</m>, 1, and 1.</p></answer>
+    </exercise>
+    <exercise xml:id="exer-piecewise-three-one-jump">
+      <title>Another Three Pieces</title>
+      <statement><p>Let,
+      <md>f(x)=\begin{cases} (x+1)^2 \amp  x\lt -1 \\ x \amp  -1\le x\le 1 \\ 2x-x^2 \amp  x\gt 1 \end{cases}</md>
+      Find <m>\lim_{x \to -1} f(x)</m> and <m>\lim_{x \to 1} f(x)</m>, if they exist.</p></statement>
+      <answer><p>Does not exist, and 1.</p></answer>
+    </exercise>
+    <exercise xml:id="exer-one-sided-root">
+      <title>A One-Sided Limit with a Root</title>
+      <statement><p>Evaluate <m>\lim_{x \to 4+} \frac{x^2 - 16}{\sqrt{x - 4}}</m>.</p></statement>
+      <hint><p>It is a right-hand limit, because the expression is not defined for <m>x</m> to the left of <m>x = 4</m>, i.e. it's undefined for <m>x \lt  4</m>.</p></hint>
+      <answer><p><m>0</m></p></answer>
+    </exercise>
+  </subsection>
+
   <subsection xml:id="subsec-complex-fractions">
     <title>Limits with Simplifying Complex Fractions</title>
 
@@ -376,6 +443,18 @@
         <answer><p><m>-1</m></p></answer>
       </task>
     </project>
+  </subsection>
+
+  <subsection xml:id="subsec-calculating-limits-summary">
+    <title>Summary</title>
+
+    <p>In summary, to find a limit algebraically, first try plugging the <m>x</m> value in.
+      <ul>
+        <li><p>If you get a <em>number</em>, that is the answer (probably).</p></li>
+        <li><p>If you get <m>\frac{0}{0}</m>, try some algebraic technique, until you can plug the <m>x</m> value in and just get a <em>number</em>.</p></li>
+      </ul>
+    </p>
+    <p>A limit of the form <m>\frac{0}{0}</m> is called an <term>indeterminate form</term>, because you can't figure out what the value is at first without analyzing the function further.</p>
   </subsection>
 
   <subsection xml:id="subsec-calculating-limits-practice">
